@@ -1,0 +1,1 @@
+![iosControlsVisualEffectView demo screen](https://dl.dropboxusercontent.com/u/21200221/Xojo/iosControls%20VisualEffectView.png)
