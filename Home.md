@@ -10,8 +10,9 @@ iOSLib currently features:
 * [CoreGraphicsLib](https://github.com/UBogun/Xojo-iosLib/wiki/CoreGraphicsLib): A framework module containing CoreGraphics constants, external API calls and structures.
 
 ## Classes
-* [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject): An implementation of NSObject.  
-* [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder): An implementation of UIResponder.
+* [iOSLibColor](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibColor): An implementation of UIColor, the iOS native color class.
+* [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject): An implementation of NSObject, the base class of iOS Objects.  
+* [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder): An implementation of UIResponder, base class of objects reacting to user input.
 
 ## Extension Modules
 * [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
