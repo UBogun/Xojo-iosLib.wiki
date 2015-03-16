@@ -69,4 +69,51 @@ _The following methods follow the same scheme and are all block animation implem
 **AnimateCenter** (NewCenter as NSPoint, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Center_.  
 **AnimateColor** (NewColor as iOSLibColor, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Backgroundcolor_.  
 **AnimateFrame** (NewFrame as NSRect, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Frame_.  
-**AnimateTransform** (NewTransform as CGAffineTransform, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Transform_.
+**AnimateTransform** (NewTransform as CGAffineTransform, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Transform_.  
+  
+**BringSubviewToFront** (aView as iOSLibView): brings the subview to the furthermost layer of the view hierarchy.  
+  
+**CombineTransformations** (Transform1 as CGAffineTransform, Transform2 as CGAffineTransform): Sets the _Transform_ property to the concatenation of both supplied CGAffineTransforms.  
+  
+**Copy**() As iOSLibView: Returns a copy of the current view.  
+  
+**ExchangeSubviewsAtIndices** (Index1 As Integer, Index2 As Integer): Swaps the subviews at view hierarchy position index1 with that from index2.  
+  
+**InsertSubviewAbove** (aView as iOSLibView, aboveView as iOSLibView): Inserts aView above the view hierarchy position of aboveView.  
+  
+**InsertSubviewAtIndex** (aView as iOSLibView, Index as integer): Inserts aView into view hierarchy position Index.  
+
+**InsertSubviewBelow** (aView as iOSLibView, BelowView as iOSLibView): Inserts aView below the view hierarchy position of BelowView.  
+  
+**InvertTransform**(): Performs a CGAffineTransformationInvert call on _Transform_, in other words, inverts it.  
+  
+**LayoutIfNeeded**(): Very similar to a Xojo redraw call.  
+  
+**RemoveFromSuperview**(): Removes the view from its superview. If it is not held by another owner (or is treated with a _Retain_ call), it will go out of scope. 
+  
+**ResetTransform**(): Resets the _Transform_ property (sets it to CGAffineTransform.Identity).  
+  
+**Rotate** (Radians As Double): Performs a CGAffineTransformRotate method call on _Transform_. _Please note this method expects the angle in radians. If you prefer to use degrees, use the **MathExtension.RadianToDegree** method on a Double._  
+  
+**Scale** (Xfactor as Double, _opt._ YFactor as Double = 0): Performs a CGAffineTransformScale method call on _Transform_. If YFactor is 0, uses XFactor for both dimensions, in other words, scales proportionally.  
+  
+**SendSubviewToBack** (Aview As iOSLibView): Sends aView straight down the view hierarchy.  
+  
+**SetNeedsLayout**: The equivalent of a Xojo invalidate method call.  
+  
+**SetRotation** (Radians As Double): Performs a CGAffineMakeRotate method call on _Transform_. _Please note this method expects the angle in radians. If you prefer to use degrees, use the **MathExtension.RadianToDegree** method on a Double._  
+_All 3 following Set… methods are similar. The difference between the _Rotate, Scale_ etc. calls is these methods do not modify the existing _Transform_ property but overwrite it with a new one.  
+  
+**SetScale** (Xfactor as Double, _opt._ YFactor as Double = 0): See _Scale_ and the sentence above.  
+  
+**SetTranslation** (DeltaX as Double, DeltaY as Double): Moves the visual representation of the view by adding a CGAffineTransform. See _Translate_.  
+  
+**SizeToFIt**(): Modifies the frame of the view to display its contents fully. Very useful for localized buttons!  
+  
+**Snapshot** (_opt._ AfterUpdate As Boolean = False) As iOSLibView: Creates a snapshot of the current visual appearance of the view. If AfterUpdate is true, does so after the next redraw to make sure to capture recent changes to it.  
+  
+**TransitionWithAlpha** (NewAlpha as Double, Transition as UIViewAnimationTransition, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): This, like all the _TransitionWith_ methods, is a function very similar to the _Animate…_ methods. They all use a block animation too and the passed properties are almost identical. The differences are:
+* You can use one of the _UIViewAnimationTransition_ enumeration values to make the view flip from one side to the other or use a curl up/down effect on it.
+* There is no Delay value, therefore the animation starts instantaneously.  
+Please refer to the _Animate_ methods for a description.  
+The other TransitionWith methods are:  
