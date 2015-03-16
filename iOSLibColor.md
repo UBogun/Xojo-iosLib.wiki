@@ -8,7 +8,7 @@ This is an implementation of UIColor, the iOS native color class. It is currentl
 **Constructor** (AColor As Color): Returns an iOSLibColor with the values of a Xojo color.  
   
 ## Properties
-**AlphaValue, RedValue, GreenValue, BlueValue* As Double (read-only): Returns the values of the alpha channel and the Red, Green and Blue values if applicable.  
+**AlphaValue, RedValue, GreenValue, BlueValue** As Double (read-only): Returns the values of the alpha channel and the Red, Green and Blue values if applicable.  
   
 **ConvertibleToRGB** As Boolean: Returns True if the color can be converted (or is defined in) RGB values.  
   
