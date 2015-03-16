@@ -24,5 +24,3 @@ This is an implementation of NSObject, the core class of objects in iOS. In most
   
 ## Methods
 **Copy**() As iOSObject: Returns a copy of the object.  
-  
- 
