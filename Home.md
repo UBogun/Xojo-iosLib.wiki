@@ -13,6 +13,7 @@ iOSLib currently features:
 * [iOSLibColor](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibColor): An implementation of UIColor, the iOS native color class.
 * [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject): An implementation of NSObject, the base class of iOS Objects.  
 * [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder): An implementation of UIResponder, base class of objects reacting to user input.
+* [iOSLibView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibView): An implementation of UIView, the base class of visible objects in iOS. Features animations and layer possibilities.
 
 ## Extension Modules
 * [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
