@@ -7,6 +7,7 @@ That's all you need to get started. You do not have to care about iOS classes an
 iOSLib currently features:
 
 ## Frameworks
+* [CoreGraphicsLib](https://github.com/UBogun/Xojo-iosLib/wiki/CoreGraphicsLib): A framework module containing CoreGraphics constants, external API calls and structures.
 
 ## Classes
 
