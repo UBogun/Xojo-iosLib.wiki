@@ -64,7 +64,7 @@ _All Animate… and TransitionWith… Methods are just examples for what can be 
   
 **AnimateAlpha** (Alpha as Double, Options as iOSlibViewAnimationOption, _opt._ Seconds as Double = 0.2, _opt._ Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut,_opt._ Delay as double = 0): Animates the alpha value with a duration of _Seconds_, a chosen UIViewAnimationCurve and after a delay of _Delay_ seconds. Uses a block animation for this, enabling you to catch the _AnimationFinished_ Event.  
   
-_The following methods follow the same scheme and are all block animation implementations:_
+_The following methods follow the same scheme and are all block animation implementations:_  
 **AnimateBounds** (NewBounds as NSRect, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Bounds_.  
 **AnimateCenter** (NewCenter as NSPoint, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Center_.  
 **AnimateColor** (NewColor as iOSLibColor, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Backgroundcolor_.  
