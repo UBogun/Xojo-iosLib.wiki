@@ -11,6 +11,7 @@ iOSLib currently features:
 ## Classes
 
 ## Extension Modules
+* [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
 
 ## Conversion Modules
  
