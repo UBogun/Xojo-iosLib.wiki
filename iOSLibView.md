@@ -58,7 +58,7 @@ This is an implementation of UIView, a base class for most of the visible object
   
 ## Methods
 ### Important: Note on block animations
-_All animation and Translation Methods are just examples for what can be done. Plase not that the animation and translation methods in itself are class methods. I only implemented them to work like instance methods which will mostly be the wanted thing. But you can implement you own animationblocks in which you assign properties to every view instance you like and have them perform together in only one method call._  
+_All animation and Translation Methods are just examples for what can be done. Plase note that the animation and translation methods in itself are **class methods**. I only implemented them to work like instance methods which will mostly be the wanted thing. But you can implement you own animationblocks in which you assign properties to every view instance you like and have them perform together in only one method call._  
   
 **AddSubview** (aView As iOSLibView): Adds a view layer to the view (on the deepest layer, which means, behind other existing subviews.  
   
