@@ -1,4 +1,4 @@
-**Inherits from ./.**
+**Inherits from ./.**  
 **Memory leak check passed**
 
 This is an implementation of NSObject, the core class of objects in iOS. In most cases you will not use iOSObject directly but one of its heirs. 
