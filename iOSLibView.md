@@ -56,3 +56,7 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **UserInteractionEnabled** As Boolean: If True, lets the object react to touch events. During an animation this value is disregarded. See the _AnimationOptions_ description in the _Animate_ methods.  
   
+## Methods
+**AddSubview** (aView As iOSLibView): Adds a view layer to the view (on the deepest layer, which means, behind other existing subviews.  
+  
+**AnimateAlpha** (Alpha as Double, Options as iOSlibViewAnimationOption, _opt._ Seconds as Double = 0.2, _opt._ Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut,_opt._ Delay as double = 0): Animates the alpha value with a duration of _Seconds_, a chosen UIVewAnimationCurve and after a delay of _Delay_ seconds. uses a block animation for this, enabling you to catch the _AnimationFinished_ Event.
