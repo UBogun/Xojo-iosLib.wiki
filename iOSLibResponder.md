@@ -1,4 +1,4 @@
-**Inherits from iOSLibObject**  
+**Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
 **Memory leak check: N/A**  
 **Status: Very incomplete**
 
