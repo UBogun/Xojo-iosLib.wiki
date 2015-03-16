@@ -48,3 +48,11 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **Tag** As Integer: An optional identifier you can use to easily find a view. See _ViewWithTag_ method.  
   
+**TintAdjustmentMode** As UIVIewTintAdjustmentmode: Lets you change between no, always and automatic dimming of the tintColor if the view is deactivated.  
+  
+**TintColor** As iOSLibColor: Exactly that.  
+  
+**Transform** As CGAffineTransform: A CGAffineTransform is a transformation matrix that is used to calculate the visual appaerance of a view's content. When you assign a CGAffineTransform that is not CGAffineTransformidentity, the system uses this structure to add rotation, scale and other calculations before the view is displayed. Check out the _iOSControExtension_ convenience methods and the CoreGraphicsLib framework module (in the latter case the methods starting with "CGAffineTransform") for hints on its use.  
+  
+**UserInteractionEnabled** As Boolean: If True, lets the object react to touch events. During an animation this value is disregarded. See the _AnimationOptions_ description in the _Animate_ methods.  
+  
