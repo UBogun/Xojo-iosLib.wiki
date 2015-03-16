@@ -20,9 +20,9 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **Center** As NSPoint: A normalized point that defines the center on which image manipulations or _Transform_ changes are centered. Normalized means the value is between (0,0) and (1,1) with a default of (0.5,0.5).  
   
-**ClearsContextBeforeDrawing* As Boolean: If True, the view's content is cleared before redrawing it. Setting this property to False may speed up performance but cause redraw errors.  
+**ClearsContextBeforeDrawing** As Boolean: If True, the view's content is cleared before redrawing it. Setting this property to False may speed up performance but cause redraw errors.  
   
-**ClipsToBounds* As Boolean: If True, the contents will not overlap the view's bounds.  
+**ClipsToBounds** As Boolean: If True, the contents will not overlap the view's bounds.  
   
 **ContentMode** As UIViewContentMode: Exactly the same as the Xojo contentmode property but with the addition of a _Redraw_ value that causes the view to call the Invalid (_setNeedsDisplay_) method when its bounds change.  
   
