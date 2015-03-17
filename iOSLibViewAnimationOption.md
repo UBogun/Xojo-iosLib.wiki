@@ -19,7 +19,7 @@ iOSLibView animation method calls demand an option value, basically just an UInt
   
 **LayoutSubviews**: If True, subviews are animated along with their parent.  
   
-*OverrideInheritedCurve**: If another animation is running, its curve is picked up if this value is false. If true, the iOSLibViewAnimationCurve that was sent with the new animation call is used.  
+**OverrideInheritedCurve**: If another animation is running, its curve is picked up if this value is false. If true, the iOSLibViewAnimationCurve that was sent with the new animation call is used.  
   
 **OverrideInheritedDuration**: Same as above but for the duration.  
   
