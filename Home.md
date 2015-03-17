@@ -25,6 +25,7 @@ iOSLib currently features:
 
 ## Conversion Modules
 * [BitwiseExtension](https://github.com/UBogun/Xojo-iosLib/wiki/BitwiseExtension): Bitwise manipulation for Integers.
+* [ColorExtension](https://github.com/UBogun/Xojo-iosLib/wiki/ColorExtension): Conversions between Color types and objects.
 * [MathExtension](https://github.com/UBogun/Xojo-iosLib/wiki/MathExtension): Mathematical conversions and constants.
 * [PointExtension](https://github.com/UBogun/Xojo-iosLib/wiki/PointExtension): Conversions between different Point structures.  
 * [RectExtension](https://github.com/UBogun/Xojo-iosLib/wiki/RectExtension): Conversions between different Rect structures.  
