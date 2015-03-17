@@ -30,3 +30,21 @@ iOSLib currently features:
 * [PointExtension](https://github.com/UBogun/Xojo-iosLib/wiki/PointExtension): Conversions between different Point structures.  
 * [RectExtension](https://github.com/UBogun/Xojo-iosLib/wiki/RectExtension): Conversions between different Rect structures.  
 * [SizeExtension](https://github.com/UBogun/Xojo-iosLib/wiki/SizeExtension): Conversions between different Size structures.  
+
+## Disclaimer
+This software is delivered AS IS. You are free to use it in your project, modify it according to your needs and you are very welcome to share your contributions too.
+I can not guarantee for data loss, computer problems and all that stuff that may arise from using the classes and methods, but I do guarantee that I use them myself
+in my projects and have not experienced such. Therefore the usual legal warning: Use at your own risk!
+
+
+## Copyright & License
+Written 2015 by Ulrich Bogun, xojoblog.me. This is a private project not connected to my job as german Xojo evangelist.
+This all is only possible because of the tremendous help of some extraordinary gurus sharing their wisdom on forum.xojo.com and, of course, the guys behind MacOSLib – without looking into it iOS declares would still be foreign to me.
+Therefore a copyright would be very stange and wrong. Again: iOSLib is free to use.
+
+However, you surely can imagine this took me (and will probably take) a lot of time, and I want to continue refining the classes and adding more to them.
+If you use the classes and find them useful, feel absolutely free to send me a "keep it up"-contribution via PayPal to bogun@satzservice.de.
+The amount is completely up to you and every sum will be appreciated regardless of its height.
+If you cannot afford a few bucks or don't want to: Hey, that's still ok!
+Maybe you like to send me a line abot their use or add a "Uses iOSLib …" line to your splashscreen.
+And if not you’re still not a bad guy. Enjoy, share, contribute.
