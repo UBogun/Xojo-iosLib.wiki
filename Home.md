@@ -24,4 +24,6 @@ iOSLib currently features:
 * [iOSViewExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSViewExtension): Frequently used UIViewController features and access to the UIVIewcontroller/iosLibViewController object and the UIView/iOSLibView object of a iOSView.
 
 ## Conversion Modules
- 
+* [PointExtension](https://github.com/UBogun/Xojo-iosLib/wiki/PointExtension): Conversions between different Point structures.  
+* [RectExtension](https://github.com/UBogun/Xojo-iosLib/wiki/RectExtension): Conversions between different Rect structures.  
+* [SizeExtension](https://github.com/UBogun/Xojo-iosLib/wiki/SizeExtension): Conversions between different Size structures.  
