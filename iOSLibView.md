@@ -78,6 +78,8 @@ _The following methods follow the same scheme and are all block animation implem
 **Copy**() As iOSLibView: Returns a copy of the current view.  
   
 **ExchangeSubviewsAtIndices** (Index1 As Integer, Index2 As Integer): Swaps the subviews at view hierarchy position index1 with that from index2.  
+
+**IsDescendantOfView** (aView As iOSLibView) as Boolean (read-only): Returns True if the object is a subview of aView.
   
 **InsertSubviewAbove** (aView as iOSLibView, aboveView as iOSLibView): Inserts aView above the view hierarchy position of aboveView.  
   
