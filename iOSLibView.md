@@ -115,5 +115,15 @@ _All 3 following Set… methods are similar. The difference between the _Rotate,
 **TransitionWithAlpha** (NewAlpha as Double, Transition as UIViewAnimationTransition, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): This, like all the _TransitionWith_ methods, is a function very similar to the _Animate…_ methods. They all use a block animation too and the passed properties are almost identical. The differences are:
 * You can use one of the _UIViewAnimationTransition_ enumeration values to make the view flip from one side to the other or use a curl up/down effect on it.
 * There is no Delay value, therefore the animation starts instantaneously.  
+
 Please refer to the _Animate_ methods for a description.  
 The other TransitionWith methods are:  
+**TransitionWithBounds** (newBounds as NSRect, transition as uiviewanimationtransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Bounds animation with transition.  
+**TransitionWithCenter** (NewCenter as NSPoint, Transition as UIViewAnimationTransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Center animation.  
+**TransitionWithColor** (newColor as iosLibColor, Transition As UIViewAnimationTransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Backgroundcolor animation.  
+**TransitionWithFrame** (newFrame as NSRect, Transition as uiviewanimationtransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Frame animation.  
+**TransitionWithTransform** (NewTransform as CGAffineTransform, Transition as uiviewanimationtransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Transform animation.  
+  
+**Translate** (DeltaX as Double, DeltaY as Double): Performs a CGAffineTransformTranslate operation on _Transform_, in other words, moves the visual appearance.  
+  
+**ViewWithTag** (Tag As Integer) As iOSLibView: Returns the you you tagged with the matching _Tag_ property value.  
