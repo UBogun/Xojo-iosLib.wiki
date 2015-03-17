@@ -65,11 +65,11 @@ _All Animate… and TransitionWith… Methods are just examples for what can be 
 **AnimateAlpha** (Alpha as Double, Options as iOSlibViewAnimationOption, _opt._ Seconds as Double = 0.2, _opt._ Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut,_opt._ Delay as double = 0): Animates the alpha value with a duration of _Seconds_, a chosen UIViewAnimationCurve and after a delay of _Delay_ seconds. Uses a block animation for this, enabling you to catch the _AnimationFinished_ Event.  
   
 _The following methods follow the same scheme and are all block animation implementations:_  
-**AnimateBounds** (NewBounds as NSRect, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Bounds_.  
-**AnimateCenter** (NewCenter as NSPoint, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Center_.  
-**AnimateColor** (NewColor as iOSLibColor, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Backgroundcolor_.  
-**AnimateFrame** (NewFrame as NSRect, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Frame_.  
-**AnimateTransform** (NewTransform as CGAffineTransform, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Transform_.  
+**AnimateBounds** (NewBounds as NSRect, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Bounds_.  
+**AnimateCenter** (NewCenter as NSPoint, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Center_.  
+**AnimateColor** (NewColor as iOSLibColor, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Backgroundcolor_.  
+**AnimateFrame** (NewFrame as NSRect, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Frame_.  
+**AnimateTransform** (NewTransform as CGAffineTransform, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Transform_.  
   
 **BringSubviewToFront** (aView as iOSLibView): brings the subview to the furthermost layer of the view hierarchy.  
   
@@ -112,17 +112,17 @@ _All 3 following Set… methods are similar. The difference between the _Rotate,
   
 **Snapshot** (_opt._ AfterUpdate As Boolean = False) As iOSLibView: Creates a snapshot of the current visual appearance of the view. If AfterUpdate is true, does so after the next redraw to make sure to capture recent changes to it.  
   
-**TransitionWithAlpha** (NewAlpha as Double, Transition as UIViewAnimationTransition, Options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): This, like all the _TransitionWith_ methods, is a function very similar to the _Animate…_ methods. They all use a block animation too and the passed properties are almost identical. The differences are:
+**TransitionWithAlpha** (NewAlpha as Double, Transition as UIViewAnimationTransition, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): This, like all the _TransitionWith_ methods, is a function very similar to the _Animate…_ methods. They all use a block animation too and the passed properties are almost identical. The differences are:
 * You can use one of the _UIViewAnimationTransition_ enumeration values to make the view flip from one side to the other or use a curl up/down effect on it.
 * There is no Delay value, therefore the animation starts instantaneously.  
 
 Please refer to the _Animate_ methods for a description.  
 The other TransitionWith methods are:  
-**TransitionWithBounds** (newBounds as NSRect, transition as uiviewanimationtransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Bounds animation with transition.  
-**TransitionWithCenter** (NewCenter as NSPoint, Transition as UIViewAnimationTransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Center animation.  
-**TransitionWithColor** (newColor as iosLibColor, Transition As UIViewAnimationTransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Backgroundcolor animation.  
-**TransitionWithFrame** (newFrame as NSRect, Transition as uiviewanimationtransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Frame animation.  
-**TransitionWithTransform** (NewTransform as CGAffineTransform, Transition as uiviewanimationtransition, options as ioslibViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Transform animation.  
+**TransitionWithBounds** (newBounds as NSRect, transition as uiviewanimationtransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Bounds animation with transition.  
+**TransitionWithCenter** (NewCenter as NSPoint, Transition as UIViewAnimationTransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Center animation.  
+**TransitionWithColor** (newColor as iosLibColor, Transition As UIViewAnimationTransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Backgroundcolor animation.  
+**TransitionWithFrame** (newFrame as NSRect, Transition as uiviewanimationtransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Frame animation.  
+**TransitionWithTransform** (NewTransform as CGAffineTransform, Transition as uiviewanimationtransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Transform animation.  
   
 **Translate** (DeltaX as Double, DeltaY as Double): Performs a CGAffineTransformTranslate operation on _Transform_, in other words, moves the visual appearance.  
   
