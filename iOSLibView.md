@@ -30,7 +30,7 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **Frame** As NSRect: The outer dimensions of the object.  
   
-**HasAmbiguousLayout** As Boolean (read-only): very helpful property for debugging you view layouts. Returns True if the constraints attached are conflicting or incomplete.  
+**HasAmbiguousLayout** As Boolean (read-only): very helpful property for debugging your view layouts. Returns True if the constraints attached are conflicting or incomplete. see _ExerciseAmbiguityInLayout_ method.
   
 **Hidden** As Boolean: If True, the receiver is hidden and disabled.  
   
@@ -83,6 +83,8 @@ _The following methods follow the same scheme and are all block animation implem
   
 **ExchangeSubviewsAtIndices** (Index1 As Integer, Index2 As Integer): Swaps the subviews at view hierarchy position index1 with that from index2.  
 
+**ExerciseAmbiguityInLayout**(): If your object has an ambigous layout (see respective property), this method call changes the conflicting constraints so you can easily see where the constraint problems are. Very useful for debugging.  
+  
 **IsDescendantOfView** (aView As iOSLibView) as Boolean (read-only): Returns True if the object is a subview of aView.
   
 **InsertSubviewAbove** (aView as iOSLibView, aboveView as iOSLibView): Inserts aView above the view hierarchy position of aboveView.  
