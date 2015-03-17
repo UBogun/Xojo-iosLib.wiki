@@ -30,6 +30,8 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **Frame** As NSRect: The outer dimensions of the object.  
   
+**HasAmbiguousLayout** As Boolean (read-only): very helpful property for debugging you view layouts. Returns True if the constraints attached are conflicting or incomplete.  
+  
 **Hidden** As Boolean: If True, the receiver is hidden and disabled.  
   
 **LayerClass** As Ptr: A Ptr to the class of the used CALayer.  
