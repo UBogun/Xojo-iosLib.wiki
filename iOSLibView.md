@@ -53,6 +53,8 @@ This is an implementation of UIView, a base class for most of the visible object
 **TintColor** As iOSLibColor: Exactly that.  
   
 **Transform** As CGAffineTransform: A CGAffineTransform is a transformation matrix that is used to calculate the visual appaerance of a view's content. When you assign a CGAffineTransform that is not CGAffineTransformidentity, the system uses this structure to add rotation, scale and other calculations before the view is displayed. Check out the _iOSControExtension_ convenience methods and the CoreGraphicsLib framework module (in the latter case the methods starting with "CGAffineTransform") for hints on its use.  
+
+**TranslatesAutoresizingMaskIntoConstraints** As Boolan: If you set this property to True, the AutoresizingMask is analyzed by the object and constraints built from it and added to the iOSLibView.  
   
 **UserInteractionEnabled** As Boolean: If True, lets the object react to touch events. During an animation this value is disregarded. See the _AnimationOptions_ description in the _Animate_ methods.  
   
