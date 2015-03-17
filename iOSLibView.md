@@ -12,7 +12,7 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **AutoResizesSubviews** As Boolean: If True, the view resizes its sublayers when its bounds change. Default is True.  
   
-**AutoResizingMask** As iOSLibAutoreszingMask: The AutoresizingMask determines how a view changes its bounds when its superview’s bound change.  
+**AutoResizingMask** As [iOSLibAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibAutoResizingMask): The AutoresizingMask determines how a view changes its bounds when its superview’s bound change.  
   
 **BackgroundColor** As iOSLibColor: The BackgroundColor of the view if it is not filled completely with opaque image data.  
   
