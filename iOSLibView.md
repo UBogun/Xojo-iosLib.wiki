@@ -129,3 +129,6 @@ The other TransitionWith methods are:
 **Translate** (DeltaX as Double, DeltaY as Double): Performs a CGAffineTransformTranslate operation on _Transform_, in other words, moves the visual appearance.  
   
 **ViewWithTag** (Tag As Integer) As iOSLibView: Returns the you you tagged with the matching _Tag_ property value.  
+
+## Shared Properties
+**RequiresConstraintBasedLayout** As Boolean (read-only): True if the object must be child of a ViewController/Window using constaint based layout to funtion properly.  
