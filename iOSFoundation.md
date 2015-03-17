@@ -20,4 +20,4 @@ Many of the external methods are currently unused but will come into use once th
   
 **NSSize**: A structure for handling Size values in iOS API calls.  
   
-_Please note that many of these structures exist in a 32bit definition too. You will generally use the 64bit declaration (the one without the extension **32Bit**) for iOSLib calls. Internally they are converted if needed. See the Conversion Modules section.
+_Please note that many of these structures exist in a 32bit definition too. You will generally use the 64bit declaration (the one without the extension **32Bit**) for iOSLib calls. Internally they are converted if needed. See the Conversion Modules section._
