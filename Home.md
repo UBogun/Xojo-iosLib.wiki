@@ -8,6 +8,7 @@ iOSLib currently features:
 
 ## Frameworks
 * [CoreGraphicsLib](https://github.com/UBogun/Xojo-iosLib/wiki/CoreGraphicsLib): A framework module containing CoreGraphics constants, external API calls and structures.  
+* [iOSFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSFoundation): A framework module containing Foundation and Core Foundation constants, methods and structures for API calls.
 * [ObjectiveCRuntime](https://github.com/UBogun/Xojo-iosLib/wiki/ObjectiveCRuntime): A framework module holding external methods and constants for Objective C Runtime calls.
 
 ## Classes
