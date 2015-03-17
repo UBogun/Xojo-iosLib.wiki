@@ -1,0 +1,23 @@
+This is a module holding constants and external methods for Foundation and CoreFoundation calls. It is used internally by iOSLib classes.  
+
+Many of the external methods are currently unused but will come into use once this library grows. It is a direct copy of a MacOSX library and the methods need to be checked for existence in iOS yet. Further documentation will follow.  
+  
+## Public Methods
+**NSClassFromString** (aClass As CFStringRef) As Ptr: Returns the ptr to a class.  
+  
+**NSProtocolFromString** (aProtocol As CFStringRef) As Ptr: Returns a Protocol ptr for a protocol name.  
+  
+**NSSelectorFromString** (aSelector As CFStringRef) As Ptr: Returns a method ptr for a selector string.  
+  
+**NSStringFromSelector** (ASelector As Ptr) As CFStringRef: Does the opposite.  
+  
+## Structures  
+**NSPoint**: A structure for handling point values in iOS API calls.  
+  
+**NSRange**: A structure for range limits in iOS API calls.  
+  
+**NSRect**: A structure for handling Rect values in iOS API calls.  
+  
+**NSSize**: A structure for handling Size values in iOS API calls.  
+  
+_Please note that many of these structures exist in a 32bit definition too. You will generally use the 64bit declaration (the one without the extension **32Bit**) for iOSLib calls. Internally they are converted if needed. See the Conversion Modules section.
