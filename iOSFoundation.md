@@ -2,6 +2,9 @@ This is a module holding constants and external methods for Foundation and CoreF
 
 Many of the external methods are currently unused but will come into use once this library grows. It is a direct copy of a MacOSX library and the methods need to be checked for existence in iOS yet. Further documentation will follow.  
   
+## Public Properties
+**IntegerSize** As UInteger (read-only): Returns the size of an Integer in Bytes – 4 on a 32bit and 8 on a 64bit system.  
+  
 ## Public Methods
 **NSClassFromString** (aClass As CFStringRef) As Ptr: Returns the ptr to a class.  
   
