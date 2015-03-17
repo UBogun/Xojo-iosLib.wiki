@@ -43,7 +43,7 @@ This all is only possible because of the tremendous help of some extraordinary g
 Therefore a copyright would be very stange and wrong. Again: iOSLib is free to use.
 
 However, you surely can imagine this took me (and will probably take) a lot of time, and I want to continue refining the classes and adding more to them.
-If you use the classes and find them useful, feel absolutely free to send me a "keep it up"-contribution via PayPal to bogun@satzservice.de.
+If you use the classes and find them useful, feel absolutely free to send me a "keep it up"-contribution via PayPal to bogun (insert at sign) satzservice.de.
 The amount is completely up to you and every sum will be appreciated regardless of its height.
 If you cannot afford a few bucks or don't want to: Hey, that's still ok!
 Maybe you like to send me a line abot their use or add a "Uses iOSLib …" line to your splashscreen.
