@@ -144,7 +144,7 @@ The other TransitionWith methods are:
   
 **Translate** (DeltaX as Double, DeltaY as Double): Performs a CGAffineTransformTranslate operation on _Transform_, in other words, moves the visual appearance.  
   
-**ViewWithTag** (Tag As Integer) As iOSLibView: Returns the you you tagged with the matching _Tag_ property value.  
+**ViewWithTag** (Tag As Integer) As iOSLibView: Returns the view you tagged with the matching _Tag_ property value.  
 
 ## Shared Properties
 **EnableAnimations** As Boolean: If Set to False, following block animations will not be animated anymore.  
