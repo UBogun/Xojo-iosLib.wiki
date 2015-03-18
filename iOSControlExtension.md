@@ -44,4 +44,12 @@ iOSCOntrolExtension extends every iOSControl with some frequently used UIView me
   
 **SizeToFit** Resizes the control to its minimum value with respect to its contents. Very useful for resizing buttons!  
   
+**SpringAnimateBackgroundColor** (newcolor as color, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the _BackgroundColor_ property.  
+  
+**SpringAnimateSize** (width as Double, height as Double, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the control's _Bounds_.  
+   
+**SpringAnimateTransform** (aTransform as CGAffineTransform, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the _Transform_ property.  
+  
+**SpringMoveTo** (x as Double, y as Double, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a Springanimation on the control's bounds – in other words, moves it.  
+  
 **Translate** (DeltaX As Double, DeltaY As Double): Transforms the _Transform_ property with a translation (move) in DeltaX, DeltaY distance.
