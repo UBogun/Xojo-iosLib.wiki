@@ -14,7 +14,7 @@ This is an implementation of UIWebView, the iOS class Xojo uses for a HTMLViewer
   
 **CanGoForward** As Boolean (read-only): True if you cn use the _GoForward_ method.  
   
-**DataDetectors** As iOSLibDataDetectorType: Allows you to toggle the internal HTML data detectors.  
+**DataDetectors** As [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): Allows you to toggle the internal HTML data detectors.  
   
 **GapBetweenPages** As Double: The gap in points between pages.  
   
