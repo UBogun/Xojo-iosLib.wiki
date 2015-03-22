@@ -22,7 +22,7 @@ iOSLib currently features:
 
 ## Extension Modules
 * [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
-* [https://github.com/UBogun/Xojo-iosLib/wiki/iOSHTMLViewerExtension](iOSHTMLViewerExtension): Easy access for UIWebView features for every iOSHTMLViewer.
+* [iOSHTMLViewerExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSHTMLViewerExtension): Easy access for UIWebView features for every iOSHTMLViewer.
 * [iOSViewExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSViewExtension): Frequently used UIViewController features and access to the UIVIewcontroller/iosLibViewController object and the UIView/iOSLibView object of a iOSView.
 
 ## Conversion Modules
