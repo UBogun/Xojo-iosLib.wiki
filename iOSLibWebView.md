@@ -34,7 +34,7 @@ This is an implementation of UIWebView, the iOS class Xojo uses for a HTMLViewer
   
 **PaginationMode** As UIWebPaginationMode: Determines how and if the web contents are broken into pages.  
   
-**ScalesPageToFit** As Boolean: If True, the website is caled to fit the view and the user can zoom in and out.  
+**ScalesPageToFit** As Boolean: If True, the website is scaled to fit the view and the user can zoom in and out.  
   
 **SuppressesIncrementalRendering** As Boolean: If True, website content is not rendered while it is being loaded.  
   
