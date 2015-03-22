@@ -20,7 +20,7 @@ This extension brings back some missing features the desktop HTML viewers offer 
 **SuppressRenderWhileLoad** As Boolean: If true, will not render content while it is being loaded.  
   
 ## Methods
-**Goback**(): Goes to the site visited previously.  
+**GoBack**(): Goes to the site visited previously.  
   
 **GoForward**(): If _GoBack_ was used before, lets you return to the previously watched content.  
   
