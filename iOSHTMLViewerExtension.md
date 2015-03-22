@@ -9,9 +9,9 @@ This extension brings back some missing features the desktop HTML viewers offer 
   
 **CanGoForward** As Boolean (read-only): True if you can use the _GoForward_ method.  
   
-**iOSLibWebView** As iOSLibWebView: Lets you address the [iOSLibWebView / UIWebView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibWebView) instance of the HTLViwer for full access to its features.
+**iOSLibWebView** As iOSLibWebView: Lets you address the [iOSLibWebView / UIWebView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibWebView) instance of the HTLViewer for full access to its features.
   
-**IsLoading** As Boolean (read-only): True if the Viwer is currently loading data.  
+**IsLoading** As Boolean (read-only): True if the Viewer is currently loading data.  
   
 **PlayMediaAutomatically** As Boolean: If True, starts videos without user interaction.  
   
