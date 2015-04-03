@@ -40,6 +40,8 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **LayerClassName** As CString (read-only): The name of the LayerClass.  
   
+**LayoutMargins** As UIEdgeInsets: The distance from the edge of the view to its subviews.  
+  
 **Mask** As iOSLibView: A optional view that is used for masking out content.  
   
 **MultipleTouchEnabled** As Boolean: If True, the object receives all touch events of a multipleTouch. Otherwiese it gets only the first event. Default is False.  
