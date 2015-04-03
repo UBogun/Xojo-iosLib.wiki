@@ -34,6 +34,8 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **Hidden** As Boolean: If True, the receiver is hidden and disabled.  
   
+**Layer** As iOSLibCALayer (read-only): Gives you access to the CoreAnimation Layer of the view. Unlike on OS X’ NSView, a UIView has always a layer that is attached during initialization of the instance. So you can only change this property by subclassing a UIView; see _iOSLibGradientView_ for an example.  
+  
 **LayerClass** As Ptr: A Ptr to the class of the used CALayer.  
   
 **LayerClassName** As CString (read-only): The name of the LayerClass.  
