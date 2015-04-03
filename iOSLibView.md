@@ -85,6 +85,12 @@ _The following methods follow the same scheme and are all block animation implem
   
 **CombineTransformations** (Transform1 as CGAffineTransform, Transform2 as CGAffineTransform): Sets the _Transform_ property to the concatenation of both supplied CGAffineTransforms.  
   
+**ConvertPointfromView** (aPoint As NSPoint, aView As iOSLibView) As NSPoint: Converts a Point from the coodinate system of aView to the coordinate system of the current iOSLibView.  The same, just vice versa, is  
+**ConvertPointfromView** (aPoint As NSPoint, aView As iOSLibView) As NSPoint  
+  
+**ConvertRectfromView** (aRect As NSRect, aView As iOSLibView) As NSRect: This is the same as above, just for NSRects. And there is Also the counterpart  
+**ConvertRecttoView** (aRect As NSRect, aView As iOSLibView) As NSRect  
+
 **Copy**() As iOSLibView: Returns a copy of the current view.  
   
 **ExchangeSubviewsAtIndices** (Index1 As Integer, Index2 As Integer): Swaps the subviews at view hierarchy position index1 with that from index2.  
