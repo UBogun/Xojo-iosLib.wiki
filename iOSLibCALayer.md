@@ -1,6 +1,6 @@
 **Inherits from iOSLibResponder**  
 **Status: Partially completed**  
-**Memoryleak test: not yet tested.**  
+**Memoryleak test: passed**  
   
 This is an implementation of CALayer, the CoreAnimation layer behind every view.  While you have to install a CALayer on OSX explicitely, under iOS no view comes without one. On iOS, you can imagine a CALayer being the core of a view, while the view itself is a delegate for the layer. While you can influence some of the layer properties via view properties and methods, the CALayer class itself offers many more very powerful features for transforming the visual representation of the view's content without changing the content itself, including transformations in 3D space and a lot of GPU driven animations.  
 You can always create further sublayers for an existing layer, therefore a constructor exists.
