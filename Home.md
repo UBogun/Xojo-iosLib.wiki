@@ -14,6 +14,7 @@ iOSLib currently features:
 * [QuartzCoreLib](https://github.com/UBogun/Xojo-iosLib/wiki/QuartzCoreLib): A framework module holding constants, external methods and strtures for QuartzCore API calls, especially for CATransform3D structures.
 
 ## Classes
+* [iOSLibCFObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCFObject): Core class for handling Core Foundation objects just like NSObjects.
 * [iOSLibColor](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibColor): An implementation of UIColor, the iOS native color class.
 * [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.
 * [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject): An implementation of NSObject, the base class of iOS Objects.  
