@@ -6,7 +6,7 @@ This is an implementation of NSMutableArray, the iOS native mutable class for ar
 _iOSLibMutableArray is interchangeable with **iOSLibCFMutableArray**_ 
 
 ## Constructors
-**Constructor** (): Returns an empty unchangeable array.  
+**Constructor** (): Returns an empty array.  
   
 **Constructor** (Capacity as UInteger): Returns an empty array prepared for Capacity items.  
  
