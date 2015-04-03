@@ -16,6 +16,7 @@ iOSLib currently features:
 ## Classes
 * [iOSLibArray](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibArray): Implementation of NSArray, the immutable iOS class for arrays.
 * [iOSLibAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibAutoResizingMask): A helper class for the _AutoResizingMask_ property of iOSLibViews.  
+* [iOSLibCALayer](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCALayer): Implementation of CALayer, the CoreAnimationLayer behind each view.  
 * [iOSLibCAMediaTimingFunction](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAMediaTimingFunction): Implementation of CAMediaTimingFunction, a helper class for Core Animations.
 * [iOSLibCFObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCFObject): Core class for handling Core Foundation objects just like NSObjects.
 * [iOSLibCGColor](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCGColor): Implementation of Core Graphics Color aka QuartzColor.
