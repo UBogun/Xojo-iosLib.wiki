@@ -1,6 +1,6 @@
 **Inherits from [iOSLibCFObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCFObject)**  
 **Memory leak check: passed**  
-**Status: incomplete**
+**Status: incomplete, pattern methods not yet implemented**
 
 This is an implementation of CGColor, a Core Foundation type for handling colors, sometimes being referred to as QuartzColor. Please see the notes on CFTypeObject.  
 
