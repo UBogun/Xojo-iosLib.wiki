@@ -1,6 +1,6 @@
 **Inherits from ./.**  
 **Memory leak check: n/a**  
-**Status: incomplete**
+**Status: complete**
 
 Many core classes used by Apple that come in NS… shape like NSArray, NSColor have their Core Foundation counterparts. Often these classes are even interchangeable with their counterparts, see tollfree bridging in Apple's docs, which means you can use for example the CFArray methods on the same id Ptr you use the NSArray methods.  
 Core Foundation objects were not built as object classes. Usually only the ptr – the CFTypeRef – is handled and appropriate external methods are cast on this.  
@@ -30,5 +30,7 @@ iOSLibCFObject is the core class of CFObject subclasses. You will usually not wa
 **TypeID** As UInteger (read-only): The _ClassPtr_ of a CFObject.  
   
 ## Methods
+**Equals** (AnotherCFObject AS CFObject) As Boolean: True if both have the same properties.  
+  
 **PrintInDebugLog**(): Prints the _Description_ to console.  
   
