@@ -2,7 +2,7 @@
 **Memory leak check: untested**  
 **Status: incomplete**
 
-This is an implementation of CGColor, a Core Foundation type for handling colors, sometims being referred to as QuartzColor. Please see the notes on CFTypeObject.  
+This is an implementation of CGColor, a Core Foundation type for handling colors, sometimes being referred to as QuartzColor. Please see the notes on CFTypeObject.  
 
 ## Constructors
 **Constructor** (AColor As Color): Returns an iOSLibCGColor with the values of a Xojo color.  
