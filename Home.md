@@ -26,7 +26,7 @@ iOSLib currently features:
 * [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder): An implementation of UIResponder, base class of objects reacting to user input.
 * [iOSLibView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibView): An implementation of UIView, the base class of visible objects in iOS. Features animations and layer possibilities.  
 * [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption): A helper class for iOSLibView animations.  
-* [iOSLibWebView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibWebView): Implementation of UIWebView, the base class of iOSHMLViewers.
+* [iOSLibWebView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibWebView): Implementation of UIWebView, the base class of iOSHTMLViewers.
 
 
 ## Extension Modules
