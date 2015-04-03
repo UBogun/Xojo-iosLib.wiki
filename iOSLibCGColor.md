@@ -1,5 +1,5 @@
 **Inherits from [iOSLibCFObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCFObject)**  
-**Memory leak check: untested**  
+**Memory leak check: passed**  
 **Status: incomplete**
 
 This is an implementation of CGColor, a Core Foundation type for handling colors, sometimes being referred to as QuartzColor. Please see the notes on CFTypeObject.  
@@ -23,4 +23,7 @@ This is an implementation of CGColor, a Core Foundation type for handling colors
 **toColor** As Color (read-only): Returns a Xojo Color if the color is convertible to RGB(A).
   
 ## Shared Methods
-**FromColor** (aColor As Color) As iOSLibCGColor: A convenience class method implementation for the Acolor As Color constructor to emulate Xojo new Framework behavior.
+**FromColor** (aColor As Color) As iOSLibCGColor: A convenience class method implementation for the Acolor As Color constructor to emulate Xojo new Framework behavior.  
+  
+##Shared Properties
+**BlackColor, ClearColor, WhiteColor** As iOSLibCGColor 8read-only): predefined color constants.
