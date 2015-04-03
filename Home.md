@@ -10,7 +10,8 @@ iOSLib currently features:
 * [CoreGraphicsLib](https://github.com/UBogun/Xojo-iosLib/wiki/CoreGraphicsLib): A framework module containing CoreGraphics constants, external API calls and structures.  
 * [iOSFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSFoundation): A framework module containing Foundation and Core Foundation constants, methods and structures for API calls.  
 * [iOSLibSystem](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibSystem): Low level C functions, mainly for handling frameworks, and a few global convenience methods.
-* [ObjectiveCRuntime](https://github.com/UBogun/Xojo-iosLib/wiki/ObjectiveCRuntime): A framework module holding external methods and constants for Objective C Runtime calls.
+* [ObjectiveCRuntime](https://github.com/UBogun/Xojo-iosLib/wiki/ObjectiveCRuntime): A framework module holding external methods and constants for Objective C Runtime calls.  
+* [QuartzCoreLib](https://github.com/UBogun/Xojo-iosLib/wiki/QuartzCoreLib): A framework module holding constants, external methods and strtures for QuartzCore API calls, especially for CATransform3D structures.
 
 ## Classes
 * [iOSLibColor](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibColor): An implementation of UIColor, the iOS native color class.
