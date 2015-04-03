@@ -14,6 +14,7 @@ iOSLib currently features:
 * [QuartzCoreLib](https://github.com/UBogun/Xojo-iosLib/wiki/QuartzCoreLib): A framework module holding constants, external methods and strtures for QuartzCore API calls, especially for CATransform3D structures.
 
 ## Classes
+* [iOSLibAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibAutoResizingMask): A helper class for the _AutoResizingMask_ property of iOSLibViews.  
 * [iOSLibCAMediaTimingFunction](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAMediaTimingFunction): Implementation of CAMediaTimingFunction, a helper class for Core Animations.
 * [iOSLibCFObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCFObject): Core class for handling Core Foundation objects just like NSObjects.
 * [iOSLibCGColor](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCGColor): Implementation of Core Graphics Color aka QuartzColor.
@@ -24,7 +25,7 @@ iOSLib currently features:
 * [iOSLibView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibView): An implementation of UIView, the base class of visible objects in iOS. Features animations and layer possibilities.  
 * [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption): A helper class for iOSLibView animations.  
 * [iOSLibWebView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibWebView): Implementation of UIWebView, the base class of iOSHMLViewers.
-* [iOSLibAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibAutoResizingMask): A helper class for the _AutoResizingMask_ property of iOSLibViews.
+
 
 ## Extension Modules
 * [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
