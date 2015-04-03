@@ -1,5 +1,5 @@
 **Inherits from [iOSLibArray](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibArray)**  
-**Memory leak check: not yet done**  
+**Memory leak check: failed, this class leaks some memory depending on its number of elements.**  
 **Status: Very incomplete**
 
 This is an implementation of NSMutableArray, the iOS native mutable class for arrays.  
