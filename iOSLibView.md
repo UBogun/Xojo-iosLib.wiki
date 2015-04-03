@@ -48,6 +48,8 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **Opaque** As Boolean: If your view uses no transparency or mask, you can set this property to True to speed up drawing.  
   
+**PreservesSuperviewLayoutMargins** As Boolean: If True, the superview's margins are also considered when laying out content.  
+  
 **SizeThatFits** As NSSize (read-only): The calculated size that is needed to display the full content of the view.  See _SizeToFit._  
   
 **SuperView** As iOSLibView (read-only): The object's superview if it has one. You attach a view to another by using one of the _addSubview_ methods.  
