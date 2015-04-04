@@ -2,8 +2,8 @@
 **Status: complete**  
 **Memoryleak test: very tiny leak**
   
-You use this implementation of CAAnimationGroup to group together single CAAnimations. 
-_Please note the Events of the included animations will not fire but a single event for the group will.  
+You use this implementation of CAAnimationGroup to group together single CAAnimations.  
+_Please note the Events of the included animations will not fire but a single event for the group will._  
 
  
 ##Constructors  
