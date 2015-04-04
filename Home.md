@@ -17,6 +17,7 @@ iOSLib currently features:
 * [iOSLibArray](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibArray): Implementation of NSArray, the immutable iOS class for arrays.
 * [iOSLibAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibAutoResizingMask): A helper class for the _AutoResizingMask_ property of iOSLibViews.  
 * [iOSLibCAAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAAnimation): CAAnimation, the base class for CoreAnimations. Not useful by itself.  
+* [iOSLibCAAnimationGroup](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAAnimationGroup): Implementation of CAAnimationGroup, a class to collect several CoreAnimations into one.
 * [iOSLibCABasicAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCABasicAnimation): Implementation of CABasicAnimation, a CoreAnimation class for animating CALayer properties.
 * [iOSLibCAPropertyAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAPropertyAnimation): A subclass of CAAnimation which is itself the subclass for the Core Animations you will be able to use.
 * [iOSLibCALayer](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCALayer): Implementation of CALayer, the CoreAnimationLayer behind each view.  
