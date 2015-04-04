@@ -1,6 +1,6 @@
 **Inherits from [iOSLibCAPropertyAnimation](https://github.com/UBogun/iOSLib/wiki/iOSLibCAPropertyAnimation)**  
 **Status:  incomplete, a few more animatable properties are missing**  
-**Memoryleak test: Passed**
+**Memoryleak test: very tiny leak**
   
 CABasicAnimation is the CAAnimation subclass you will use most often of all types. It is meant for animating a single property of a CoreAnimationLayer. You create it with one of the Constructors and attach it to a iOSLibCALayer with its _AddAnimation_ method, or you stack them up in an _iOSLibAnimationGroup_ and add this one.
 
