@@ -1,7 +1,7 @@
 **Inherits from [iOSLibObject](https://github.com/UBogun/iOSLib/wiki/iOSLibObject)**  
 **Status: Partially completed**  
 **Missing:** SceneKit methods missing .  
-**Memoryleak test: Failed!!** Memory gets released but not fully. Anyway, you will usually create a subclass!
+**Memoryleak test: Failed!!** Memory gets released but not fully. Anyway, you will usually create a subclass! Just creating animations without using them is a sure way to crash the system. 
   
 This is an implementation of CAAnimation, a base class for animation features on layers. You will usually not call this class but one if its subclasses.
 
