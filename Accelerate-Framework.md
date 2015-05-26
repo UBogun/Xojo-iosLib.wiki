@@ -9,9 +9,12 @@ Accelerate is Apple’s framework with highly optimized math routines for vector
   
 **vDSP_fft_zrip** (Setup As Ptr, C As Ptr, IC As Int32, Log2N As Int32, Direction As Integer): Computes an in-place single-precision real discrete Fourier transform, either from the time domain to the frequency domain (forward) or from the frequency domain to the time domain (inverse). Setup must be of type FFT_Setup and C a Complex.  
   
+**vDSP_vsq** (vDSP_input as Ptr, vDSP_strideInput as Int32, vDSP_Result as Ptr, vDSP_StrideResult As Int32, vDSP_Size as Uint32): Computes the squared values of vector vDSP_input and leaves the result in vector vDSP_result; single precision. See Vector_Square for a use example.  
+  
 **vDSP_vsqD** (vDSP_input as Ptr, vDSP_strideInput as Int32, vDSP_Result as Ptr, vDSP_StrideResult As Int32, vDSP_Size as Uint32): Computes the squared values of vector vDSP_input and leaves the result in vector vDSP_result; double precision. See Vector_Square for a use example.  
   
 **Vector_Square** (aPoint As NSPoint) As NSPoint: Builds the vector square of a NSPoint using _vDSP_vsqD_. Please note this is just an example and I would rather recommend to use the NSPoint Vector_Square extension method which is faster. Conversions between NSPoint and Memoryblock eat up too much time although the DSP function in general is quite fast.  
-
+  
+**Vector_SquareSingle** (aPoint As NSPoint) As NSPoint: Builds the vector square of a NSPoint using _vDSP_vsq_. Please note this is just an example and I would rather recommend to use the NSPoint Vector_Square extension method which is faster. Conversions between NSPoint and Memoryblock eat up too much time although the DSP function in general is quite fast.  
 
 
