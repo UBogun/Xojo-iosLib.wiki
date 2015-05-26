@@ -7,6 +7,7 @@ That's all you need to get started. You do not have to care about iOS classes an
 iOSLib currently features:
 
 ## Frameworks
+* [Accelerate](https://github.com/UBogun/Xojo-iosLib/wiki/Accelerate-Framework): A framework for fast DSP, FFT and vector calculations.  
 * [CoreGraphicsLib](https://github.com/UBogun/Xojo-iosLib/wiki/CoreGraphicsLib): A framework module containing CoreGraphics constants, external API calls and structures.  
 * [iOSFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSFoundation): A framework module containing Foundation and Core Foundation constants, methods and structures for API calls.  
 * [iOSLibSystem](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibSystem): Low level C functions, mainly for handling frameworks, and a few global convenience methods.
