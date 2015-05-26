@@ -11,7 +11,7 @@ Accelerate is Apple’s framework with highly optimized math routines for vector
   
 **vDSP_vsqD** (vDSP_input as Ptr, vDSP_strideInput as Int32, vDSP_Result as Ptr, vDSP_StrideResult As Int32, vDSP_Size as Uint32): Computes the squared values of vector vDSP_input and leaves the result in vector vDSP_result; double precision. See Vector_Square for a use example.  
   
-**Vector_Square** (aPoint As NSPoint) As NSPoint: Builds the vector square of a NSPoint using _vDSP_vsqD_. Please note this is just an example and I would rather recommend to use the NSPoint Vector_Square extension method which is faster. Conversions between NSPoint and Memoryblock eat up too much time although the DSP function in general in quite fast.  
+**Vector_Square** (aPoint As NSPoint) As NSPoint: Builds the vector square of a NSPoint using _vDSP_vsqD_. Please note this is just an example and I would rather recommend to use the NSPoint Vector_Square extension method which is faster. Conversions between NSPoint and Memoryblock eat up too much time although the DSP function in general is quite fast.  
 
 
 
