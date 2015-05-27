@@ -1,6 +1,6 @@
-**Inherits from CFObject**
-**Memory leak check: not yet done**
-**Status: Find, GetBytes and CreateWithBytesNoCopy not yet implemented**
+**Inherits from CFObject**  
+**Memory leak check: not yet done**  
+**Status: Find, GetBytes and CreateWithBytesNoCopy not yet implemented**  
   
 CFData can be seen as an iOS memoryblock class. CFData can be toll-free bridged with NSData objects.  
   
