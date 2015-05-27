@@ -2,4 +2,5 @@ CoreFoundation contains basic iOS classes. Many objects can be replaced with the
   
 ##Classes
 * [AppleCFObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFObject): Base definitions for CoreFoundation and similar classes.  
-* [AppleCFData](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFData): A CoreFoundation class holding data in form of a memory block.
+* [AppleCFData](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFData): A CoreFoundation class holding data in form of a memory block.  
+* [AppleCFString](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFString): The class behind a CFStringRef.
