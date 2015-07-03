@@ -2,7 +2,7 @@
 **Memory leak check: not yet done**  
 **Status: Find, GetBytes and CreateWithBytesNoCopy not yet implemented**  
   
-CFData can be seen as an iOS memoryblock class. CFData can be toll-free bridged with NSData objects.  
+CFData can be seen as an iOS memoryblock class. Like it, it is immutable. Its mutable form is CFMutableData - or here AppleCFMutableData of course. CFData can be toll-free bridged with NSData objects.  
   
 ##Constructors
 **Constructor** (Bytes as Ptr, length as Integer): Creates a new CFData object holding length bytes of a memory block starting at bytes.  
