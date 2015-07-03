@@ -15,9 +15,15 @@ X and Y define the center point of the arc in path coordinates, Radius being the
   
 **AddArcToPoint** (x1 as double, y1 as double, x2 as double, y2 as double, radius as double, _opt._ aTransform As CGAffineTransform): Another way to add an arc,  using a sequence of cubic Bézier curves to create an arc that is tangent to the line from the current point to (x1,y1) and to the line from (x1,y1) to (x2,y2). The start and end points of the arc are located on the first and second tangent lines, respectively. The start and end points of the arc are also the “tangent points” of the lines.
      
-**AddCurveToPoint** (cp1x as double, cp1y as double, cp2x as double, cp2y as double, x as double, y as double, _opt._ Transform as CGAffineTransform) As Boolean: Appends a cubic Bézier curve to the path using the two control points cp1 and cp2. x and y are the coordinates of the endpoint.   
- 
-**Copy**(_opt._ Transform as CGAffineTransform): Returns a copy of the path. If you supply a CGAfiineTransform structure, the path copy is transformed.  
+**AddCurveToPoint** (cp1x as double, cp1y as double, cp2x as double, cp2y as double, x as double, y as double, _opt._ Transform as CGAffineTransform): Appends a cubic Bézier curve to the path using the two control points cp1 and cp2. x and y are the coordinates of the endpoint.   
+
+**AddEllipse** (Rect As NSRect, _opt._ Transform as CGAffineTransform): Appends an ellipse to the path that bounds are defined by the Rect.  
+  
+**AddLineToPoint** (X as double, Y as double, _opt._ aTransform As CGAffineTransform): Appends a line segment from _CurrentPoint_ to the position defined by x and y.  
+  
+**AddLines** (PointArray As AppleArray, _opt_ count as Uinteger, _opt. Transform as CGAFFineTransform): A conveneince method for adding a whole Array of points to the path. Count is an optional value defining how many points to retrieve from the array, starting at index 0.  
+   
+**Copy**(_opt._ Transform as CGAffineTransform): Returns a copy of the path. If you supply a CGAfineTransform structure, the path copy is transformed.  
   
 **DefineCallBackFunction** (InfoPtr As Ptr, PathElement As CGPathElement): See _Apply._ In this case, lets you perform the method on a selected element.  
   
