@@ -5,5 +5,5 @@ This is a module holding constants and external methods for CoreGraphics API cal
   
 ## Structures
 **CGAffineTransform** is a transformation matrix that is used for claculating optical transformations to the display of a UIView's/iOSLibView's contents. When it is assigned to the _Transform_ property of a UIView/iOSLibView, the matrix is taken for calculations like scale, rotation or translation that is applied to the display before the content is drawn on screen.
-The _CGAffineTransform32Bit_ structure is an internal helper structure because this structure is different on 32 and 64 bit systems. It is only used internally. You will only need to handle the 64bit structure always.  
-For a definition of the external methods, refer to Apple developer docs.
+The _CGAffineTransform32Bit_ structure is an internal helper structure because this structure is different on 32 and 64 bit systems. It is only used internally by some of the CGPath classes and others. You will only need to handle the 64bit structure always.  
+For a definition of the external methods, refer to Apple developer docs. You will find them under their names beginning with "CGAffineTransform…"  
