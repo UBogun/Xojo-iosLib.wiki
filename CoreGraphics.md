@@ -1,4 +1,4 @@
-This is a module holding constants and external methods for CoreGraphics API calls. It is used internally by iOSLib classes.  
+This is a module holding constants and external methods for CoreGraphics API calls. It is used internally by iOSLib classes. The classes used by CoreGraphics follow the CoreFoundation scheme, that's why they have _AppleCFObject_ as their super class.    
 
 ##Classes
 
