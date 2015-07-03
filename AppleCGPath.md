@@ -19,5 +19,13 @@ Creating an immutable path would be quite senseless if you couldn't define it af
 
   
 ##Methods
-**PtrAtIndex** (Index As Integer) As Ptr: Returns the element at array position Index in form of a pointer.  
+**ContainsPoint** (aPoint as NSPoint, _opt._ EvenOddFill As Boolean = True, _opt._ Transform as CGAffineTransform) As Boolean: Returns True if the path contains aPoint. If _EvenOddFill_ Is False, the Winding Fill rule is used for determining the path content. If you supply the Function with a CGAffine property, aPoint is transformed before calclulating the result.  
+ 
+**Copy**(_opt._ Transform as CGAffineTransform): Returns a copy of the path. If you supply a CGAfiineTransform structure, the path copy is transformed.  
+
+**Equals** (anotherPath As AppleCGPath) As Boolean: Returns true if both paths are equal.  
+  
+**isRectangle** (aRect as NSRect) As Boolean: Like the _isRect_ property, but returns a cgpath rectangle too if the path is a rectangle.  
+  
+
  
