@@ -5,6 +5,7 @@ _Please note you will find no respective classes in iOS. Foundation and CoreFoun
 * [AppleCFObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFObject): Base definitions for CoreFoundation and similar classes. Other CF classes inherit from CFObject.  
 
 ***  
+* [AppleCFArray](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFArray): CoreFoundation class for immutable arrays.  
 * [AppleCFData](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFData): A CoreFoundation class holding data in form of a memory block.  
 * [AppleCFString](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFString): The class behind a CFStringRef.  
 * [AppleCFURL](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFURL): The CoreFoundation class for handling URLs.  
