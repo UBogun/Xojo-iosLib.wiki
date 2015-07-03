@@ -8,6 +8,7 @@ Currently, many CFObject classes are only fragments. I built them mainly because
 
 ***  
 * [AppleCFArray](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFArray): CoreFoundation class for immutable arrays.  
+* [AppleCFBundle](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFBundle): Core Foundation representation of the app*s bundle, giving you access to included files and other frameworks.  
 * [AppleCFData](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFData): A CoreFoundation class holding data in form of an immutable memory block.  
 * [AppleCFRunLoop](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFRunLoop): A CF class for controlling RunLoops like in threads and timers.  
 * [AppleCFString](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFString): The class behind a CFStringRef.  
