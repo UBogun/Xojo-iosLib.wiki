@@ -1,6 +1,6 @@
 **Inherits from CFObject**  
 **Memory leak check: not yet done**  
-**Status: About a quarter done**  
+**Status: Complete, callback functions untested**  
   
 CGPath, also referred to as QuartzPath, is the immutable form of a vector path, much like Xojo's iOSPath (but this is mutable). iOSPath implements UIBezierPath, therefore it is very probable CGPath and its subclasses give you faster methods (but this is an untested statement).  
   
