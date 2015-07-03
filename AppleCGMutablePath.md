@@ -19,7 +19,7 @@ X and Y define the center point of the arc in path coordinates, Radius being the
 
 **AddEllipse** (Rect As NSRect, _opt._ Transform as CGAffineTransform): Appends an ellipse to the path that bounds are defined by the Rect.  
   
-**AddLines** (PointArray As AppleArray, _opt_ count as Uinteger, _opt. Transform as CGAFFineTransform): A conveneince method for adding a whole Array of points to the path. Count is an optional value defining how many points to retrieve from the array, starting at index 0.  
+**AddLines** (PointArray As AppleArray, _opt._ count as Uinteger, _opt._ Transform as CGAFFineTransform): A conveneince method for adding a whole Array of points to the path. Count is an optional value defining how many points to retrieve from the array, starting at index 0.  
    
 **AddLineToPoint** (X as double, Y as double, _opt._ aTransform As CGAffineTransform): Appends a line segment from _CurrentPoint_ to the position defined by x and y.  
   
