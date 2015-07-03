@@ -25,7 +25,9 @@ See _PathApplyTemplate_ in the library for a method template that you could call
 **ContainsPoint** (aPoint as NSPoint, _opt._ EvenOddFill As Boolean = True, _opt._ Transform as CGAffineTransform) As Boolean: Returns True if the path contains aPoint. If _EvenOddFill_ Is False, the Winding Fill rule is used for determining the path content. If you supply the Function with a CGAffine property, aPoint is transformed before calclulating the result.  
  
 **Copy**(_opt._ Transform as CGAffineTransform): Returns a copy of the path. If you supply a CGAfiineTransform structure, the path copy is transformed.  
-
+  
+**DefineCallBackFunction** (InfoPtr As Ptr, PathElement As CGPathElement): See _Apply._ In this case, lets you perform the method on a selected element.  
+  
 **Equals** (anotherPath As AppleCGPath) As Boolean: Returns true if both paths are equal.  
   
 **isRectangle** (aRect as NSRect) As Boolean: Like the _isRect_ property, but returns a cgpath rectangle too if the path is a rectangle.  
