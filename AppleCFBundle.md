@@ -38,7 +38,7 @@ This method is useful for getting the real names for constants. Check _AppleLibS
   
 **Unload**(): Unloads thebundle's main executable. _Apple discourages using this method!_     
   
-**ValueForInforDictionaryKey** (aKey As CFStringRef) As Text: Returns the localized value for a key from the bundles _InfoDictionary_.  
+**ValueForInfoDictionaryKey** (aKey As CFStringRef) As Text: Returns the localized value for a key from the bundles _InfoDictionary_.  
   
 ##Shared Properties
 **MainBundle** As AppleCFBundle (read-only): Returns the app's main bundle.  
