@@ -6,6 +6,7 @@ This is a module holding constants and external methods for CoreGraphics API cal
  * [AppleCGPathEllipse](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPathEllipse): Immutable Ellipse path subclass.  
  * [AppleCGPathRect](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPathRect): Immutable Rectangle path subclass.  
  * [AppleCGPathRoundedRect](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPathRoundedRect): Immutable Rounded Rectangle path subclass.  
+* [AppleCGColor](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGColor): Core Grapchic's immutable color class, also known as QuartzColor.  
 
 
 ## Structures
