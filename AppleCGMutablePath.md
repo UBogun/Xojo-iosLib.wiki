@@ -23,6 +23,10 @@ X and Y define the center point of the arc in path coordinates, Radius being the
    
 **AddLineToPoint** (X as double, Y as double, _opt._ aTransform As CGAffineTransform): Appends a line segment from _CurrentPoint_ to the position defined by x and y.  
   
+**AddPath** (Path As AppleCGPath, _opt._ aTransform As CGAffineTransform): Appends a path to the current path.  
+  
+**AddQuadCurvetoPoint** (cpx as double, cpy as double, x as double, y as double, _opt._ aTransform as CGAffineTransform): Adds a quadratic Bézier curve to a path with cp being the control point and x and y defining the end point.  
+   
 **Copy**(_opt._ Transform as CGAffineTransform): Returns a copy of the path. If you supply a CGAfineTransform structure, the path copy is transformed.  
   
 **DefineCallBackFunction** (InfoPtr As Ptr, PathElement As CGPathElement): See _Apply._ In this case, lets you perform the method on a selected element.  
