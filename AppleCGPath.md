@@ -6,7 +6,7 @@ CGPath, also referred to as QuartzPath, is the immutable form of a vector path, 
   
 Creating an immutable path would be quite senseless if you couldn't define it afterwards. Therefore there's no creator here. You would rather use this class for examining returned path objects. For real use, the subclass AppeCGMutablePath and the different other specialized subclasses will be a bit slower but mutable. 
   
-Additionally to the mutable subclass, you will also find convenience subclasses for fast creating of immutable geometric shapes.    
+Additionally to the mutable subclass, you will also find convenience subclasses for fast creating of immutable geometric shapes: [AppleCGPathEllipse](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPathEllipse)    
   
 ##Properties
 **BoundingBox** As NSRect (read-only): Returns the bounding box of the path.  
