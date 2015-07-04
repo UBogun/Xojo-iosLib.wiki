@@ -34,5 +34,5 @@ See _PathApplyTemplate_ in the library for a method template that you could call
   
 **isRectangle** (aRect as NSRect) As Boolean: Like the _isRect_ property, but returns a cgpath rectangle too if the path is a rectangle.  
   
-
+**MutableCopy**() As AppleCGMutablePath: Returns a mutable copy of the path.
  
