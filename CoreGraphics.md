@@ -2,11 +2,9 @@ This is a module holding constants and external methods for CoreGraphics API cal
 
 ##Classes
 * [AppleCGPath](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPath): The base class for Quartz Vectorshapes.  
-  
-* [AppleCGMutablePath](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGMutablePath): The mutable subclass of AppleCGPath.  
-* [AppleCGPathEllipse](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPathEllipse): Immutable Ellipse path subclass.
+ * [AppleCGMutablePath](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGMutablePath): The mutable subclass of AppleCGPath.  
+ * [AppleCGPathEllipse](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPathEllipse): Immutable Ellipse path subclass.
 
-***
 
 ## Structures
 **CGAffineTransform** is a transformation matrix that is used for claculating optical transformations to the display of a UIView's/iOSLibView's contents. When it is assigned to the _Transform_ property of a UIView/iOSLibView, the matrix is taken for calculations like scale, rotation or translation that is applied to the display before the content is drawn on screen.
