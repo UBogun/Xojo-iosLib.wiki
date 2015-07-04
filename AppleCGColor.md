@@ -26,9 +26,17 @@ _The following color properties are only available in their respective ColorSpac
   
 **NumberOfComponents** As UInteger (read-only): The number of color components including _Alpha_. So for a grayscale color, this property will be 2, 4 for RGB and 5 for CMYK.  
     
+**toColor** As Color: Convenience property for transformations into Xojo color.  
+  
 ##Methods
 **Copy**() As AppleCGColor: Returns a copy of the color.    
      
 **ChangeAlpha** (Alpha As Double) As AppleCGColor: Returns a copy of the color with a new alpha value.    
  
 **Equals** (anotherColor As AppleCGColor) As Boolean: Returns true if both colors are the same.  
+  
+##Shared Properties
+**BlackColor**, **ClearColor**, **WhiteColor** As AppleCGColor (read-only): Fast access to predefined colors.  
+  
+##Shared Methods
+**FromColor** (aColor As Color) As AppleCGColor: Convenience class method for getting a CGColor from a Xojo Color.
