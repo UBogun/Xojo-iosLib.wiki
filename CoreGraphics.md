@@ -4,6 +4,7 @@ This is a module holding constants and external methods for CoreGraphics API cal
 * [AppleCGPath](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPath): The base class for Quartz Vectorshapes.  
   
 * [AppleCGMutablePath](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGMutablePath): The mutable subclass of AppleCGPath.  
+* [AppleCGPathEllipse](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPathEllipse): Immutable Ellipse path subclass.
 
 ***
 
