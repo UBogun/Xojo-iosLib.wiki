@@ -31,6 +31,8 @@ X and Y define the center point of the arc in path coordinates, Radius being the
   
 **AddRects** (Rects As AppleArray, _opt._ Count As UInteger = 0,  _opt._ aTransform as CGAffineTransform): Adds an array of rectangles to the path. _Count_ limits the the number of rectangles to pass.  
   
+**AddRelativeArc** (x as double, y as double, radius as double, startAngle as Double, Delta as Double, _opt._ atransform as CGAffineTransform): And another way to add an arc to the point, this time with X and Y being the center point of the arc, radius, startAngle and Delta being radians values, the latter defining the distance the arc should travel.  
+  
 **AddRoundedRect** (aRect as NSRect, CornerWidth as Double, CornerHeight as Double, _opt._ aTransform as CGAffineTransform): Adds a rounded rectangle with the specified corner parameters to the path.  
   
 **Copy**(_opt._ Transform as CGAffineTransform): Returns a copy of the path. If you supply a CGAfineTransform structure, the path copy is transformed.  
