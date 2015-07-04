@@ -14,12 +14,17 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
   
 **LineJoin** As CGLineJoin (write-only): Lets you choose between miter, round and bevel line joins for vector graphics drawn into the context.   
     
-**toColor** As Color: Convenience property for transformations into Xojo color.  
+**MiterLimit** As Double (write-only): Sets the miter limit for the joins of connected lines.  
   
 ##Methods
-**Copy**() As AppleCGColor: Returns a copy of the color.    
+**Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
-**ChangeAlpha** (Alpha As Double) As AppleCGColor: Returns a copy of the color with a new alpha value.    
+**SetLineDash** (Phase As Double, Lengths As AppleArray, _opt._ count as UInteger = 0): Sets a pattern for dashed lines drawn in the context.  
+_Phase_ specifies how far into the dash pattern the line starts, in units of the user space. For example, passing a value of 3 means the line is drawn with the dash pattern starting at three units from its beginning.  
+_Lengths_ is an array of values that specify the lengths of the painted segments and unpainted segments, respectively, of the dash pattern—or NIL for no dash pattern.  
+_Count_ is an optional value with which you can limit the dashes to the number passed. It must therefore not be higher than _Lengths.count._   
+  
+**SetLineDash** (Phase As Double, Lengths() As double, _opt._ count as UInteger = 0): A convenience method of the last one to which you can pass a Xojo array of Doubles.   
  
 **Equals** (anotherColor As AppleCGColor) As Boolean: Returns true if both colors are the same.  
   
