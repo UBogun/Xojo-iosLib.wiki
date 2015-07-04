@@ -1,4 +1,4 @@
-**Inherits from CFObject**  
+**Inherits from [AppleCFObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFObject)**  
 **Memory leak check: not yet done**  
 **Status: Almost Complete, callback functions untested, stroke methods missing**  
   
