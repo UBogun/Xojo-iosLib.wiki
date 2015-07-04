@@ -10,7 +10,7 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
 ##Properties
 **InterpolationQuality** As CGInterpolationQuality: Lets you change the interpolation quality of the context.  
   
-**ColorSpace** As AppleCGColorSpace (read-only): Guess what?  
+**LineCap** As CGLineCap (write-only): Lets you choose between butt, round and square line caps for vector graphics drawn into the context.  
   
 **NumberOfComponents** As UInteger (read-only): The number of color components including _Alpha_. So for a grayscale color, this property will be 2, 4 for RGB and 5 for CMYK.  
     
