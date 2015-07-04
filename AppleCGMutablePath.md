@@ -1,6 +1,6 @@
 **Inherits from [AppleCGPath](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPath)**  
 **Memory leak check: not yet done**  
-**Status: Complete, callback functions untested**  
+**Status: Complete**  
   
 This is the mutable subclass of a CGPath. Whenever you want to modify a path, you should use this class.  
   
@@ -35,13 +35,8 @@ X and Y define the center point of the arc in path coordinates, Radius being the
   
 **AddRoundedRect** (aRect as NSRect, CornerWidth as Double, CornerHeight as Double, _opt._ aTransform as CGAffineTransform): Adds a rounded rectangle with the specified corner parameters to the path.  
   
-**Copy**(_opt._ Transform as CGAffineTransform): Returns a copy of the path. If you supply a CGAfineTransform structure, the path copy is transformed.  
-  
-**DefineCallBackFunction** (InfoPtr As Ptr, PathElement As CGPathElement): See _Apply._ In this case, lets you perform the method on a selected element.  
-  
-**Equals** (anotherPath As AppleCGPath) As Boolean: Returns true if both paths are equal.  
-  
-**isRectangle** (aRect as NSRect) As Boolean: Like the _isRect_ property, but returns a cgpath rectangle too if the path is a rectangle.  
-  
-
+**Copy**(_opt._ Transform as CGAffineTransform) As AppleCGMutablePath: Returns a copy of the path. If you supply a CGAfineTransform structure, the path copy is transformed.  
  
+**CloseSubpath**(): Does exactly that.    
+ 
+**MoveToPoint** (x as double, y as double, _opt._ aTransform as CGAffineTransform): Starts a new subpath at the location x,y.  
