@@ -2,7 +2,7 @@
 **Memory leak check: not yet done**  
 **Status: Almost Complete, callback functions untested, stroke methods missing**  
   
-CGPath, also referred to as QuartzPath, is the immutable form of a vector path, much like Xojo's iOSPath (but this is mutable). iOSPath implements UIBezierPath, therefore it is very probable CGPath and its subclasses give you faster methods (but this is an untested statement).  
+CGPath, also referred to as QuartzPath, is the immutable form of a vector path, much like Xojo's iOSPath (but this is mutable). iOSPath uses a really fast implementation of UIBezierPath, but sadly currently it doesn't forward an instance handle. Therefore this class is only useful until a handle property is added; you should use iOSPath whenever possible.   
   
 Creating an immutable path would be quite senseless if you couldn't define it afterwards. Therefore there's no creator here. You would rather use this class for examining returned path objects. For real use, the subclass AppeCGMutablePath will be a bit slower but mutable. 
   
