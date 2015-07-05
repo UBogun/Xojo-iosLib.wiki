@@ -14,6 +14,8 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
   
 **FontSmoothing** As Boolean (write-only): If possible and if the fonts are anti-aliased, font will be smoothed when this property is set to true.  
   
+**FontSubpixelPositioning** As Boolean (write-only): Changes the ability to position fonts based on subpixels.  
+  
 **InterpolationQuality** As CGInterpolationQuality: Lets you change the interpolation quality of the context.  
   
 **LineCap** As CGLineCap (write-only): Lets you choose between butt, round and square line caps for vector graphics drawn into the context.  
