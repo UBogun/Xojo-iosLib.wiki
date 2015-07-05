@@ -26,7 +26,7 @@ _Count_ is an optional value with which you can limit the dashes to the number p
   
 **SetLineDash** (Phase As Double, Lengths() As double, _opt._ count as UInteger = 0): A convenience method of the last one to which you can pass a Xojo array of Doubles.   
  
-**Equals** (anotherColor As AppleCGColor) As Boolean: Returns true if both colors are the same.  
+**Synchronize**(): Marks a window context for update. Like Window.Invalidate.   
   
 ##Shared Properties
 **BlackColor**, **ClearColor**, **WhiteColor** As AppleCGColor (read-only): Fast access to predefined colors.  
