@@ -12,6 +12,8 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
 
 **Flatness** As Double (write-only): Controls how accurately curved paths are rendered. Setting the flatness value to less than 1.0 renders highly accurate curves, but lengthens rendering times.  
   
+**FontSmoothing** As Boolean (write-only): If possible and if the fonts are anti-aliased, font will be smoothed when this property is set to true.  
+  
 **InterpolationQuality** As CGInterpolationQuality: Lets you change the interpolation quality of the context.  
   
 **LineCap** As CGLineCap (write-only): Lets you choose between butt, round and square line caps for vector graphics drawn into the context.  
