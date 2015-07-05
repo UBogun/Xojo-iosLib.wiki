@@ -19,6 +19,10 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
 ##Methods
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
+**RestoreGraphicsState**(): Resets the context's graphics stack to the state before the last _SaveGraphicsState_ command. 
+
+**SaveGraphicsState**(): Pushes a copy of the Context to the graphics stack.  
+
 **SetLineDash** (Phase As Double, Lengths As AppleArray, _opt._ count as UInteger = 0): Sets a pattern for dashed lines drawn in the context.  
 _Phase_ specifies how far into the dash pattern the line starts, in units of the user space. For example, passing a value of 3 means the line is drawn with the dash pattern starting at three units from its beginning.  
 _Lengths_ is an array of values that specify the lengths of the painted segments and unpainted segments, respectively, of the dash pattern—or NIL for no dash pattern.  
@@ -28,6 +32,7 @@ _Count_ is an optional value with which you can limit the dashes to the number p
  
 **Synchronize**(): Marks a window context for update. Like Window.Invalidate.   
   
+
 ##Shared Properties
 **BlackColor**, **ClearColor**, **WhiteColor** As AppleCGColor (read-only): Fast access to predefined colors.  
   
