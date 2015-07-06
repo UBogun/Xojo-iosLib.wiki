@@ -65,6 +65,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
+**MoveToPoint** (x as Double, y as Double): Begins a new subpath at the point you specify.  
+  
 **RemoveShadow**(): Removes a shadow from the context.  
   
 **RestoreGraphicsState**(): Resets the context's graphics stack to the state before the last _SaveGraphicsState_ command. 
