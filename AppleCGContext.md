@@ -4,6 +4,8 @@
   
 A CGContext is a graphics class that is used by iOS to draw 2D image on screen. It is exactly what you get addressing the _Graphics_ property of a Xojo iOS control during its paint event. This is because UIView objects push their graphics context to the context stack before drawing into it. If you need to create a different context, you must use one of the other constructors.   
   
+While the Xojo iOSGraphics methods give you convenience features to draw graphical shapes in one call (which you still can use furtherone because the CGontextRef is being forwarded transparently to an iOSGraphics object; no subclass needed), you will find many methods that give you more control over the context objects: Usually you start a path or subpath, place the currentpoint and then add one or several graphical shapes, often close the path and then stroke, fill, or strokefill it. 
+  
 ##Constructors
 **Constructor** (Context As iOSGraphics): Creates a new AppleCGContext object from a graphics object.      
 
@@ -37,6 +39,8 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
 **TextDrawingMode** As CGTextDrawingMode: Lets you change the way text is drawn.  
     
 ##Methods
+**AddArc** (x as double, y as double, radius as double, startAngle as Double, EndAngle As Double, ClockWise As boolean): Adds an arc of a circle to the current path, possibly preceded by a straight line segment. X and Y define the center of the arc, radius is the arc's radius in user coordinates, both angles the angles of starting- and aendpount of the arc in radians and clockwise determining the drawing direction.  
+  
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
 **RemoveShadow**(): Removes a shadow from the context.  
