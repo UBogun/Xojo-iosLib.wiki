@@ -51,6 +51,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **AddPath** (Path As AppleCGPath): Adds a previously created path.  
   
+**CopyPath**() As AppleCGPath: Returns the context’s path object as a sole CGPath.  
+  
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
 **RemoveShadow**(): Removes a shadow from the context.  
