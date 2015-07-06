@@ -59,6 +59,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **BeginPath**(): Creates a new empty path in the graphics context. A context can hold only one path. If it already contains one, the old path is disregarded.  
   
+**ClosePath**(): Closes and terminates the current subpath.  
+  
 **CopyPath**() As AppleCGPath: Returns the context’s path object as a sole CGPath.  
   
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
