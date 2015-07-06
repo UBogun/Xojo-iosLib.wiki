@@ -67,6 +67,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **CopyPath**() As AppleCGPath: Returns the context’s path object as a sole CGPath.  
   
+**DrawPath** (DrawingMode AS CGPathDrawingMode): Draws the current path with there respective drawing mode and clears the context's current path.  
+  
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
 **MoveToPoint** (x as Double, y as Double): Begins a new subpath at the point you specify.  
