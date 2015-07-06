@@ -61,6 +61,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **BeginPath**(): Creates a new empty path in the graphics context. A context can hold only one path. If it already contains one, the old path is disregarded.  
   
+**ClearRect** (Rect As NSRect): Paints a transparent rectangle, effectively clearing its area.    
+
 **ClosePath**(): Closes and terminates the current subpath.  
   
 **CopyPath**() As AppleCGPath: Returns the context’s path object as a sole CGPath.  
