@@ -52,7 +52,9 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
 **AddPath** (Path As AppleCGPath): Adds a previously created path.  
   
 **AddQuadCurveToPoint** (cpx as double, cpy as double, x as double, y as double): Appends a quadratic Bézier curve from the current point, using a control point and an end point you specify.  
-
+  
+**AddRect** (Rect As NSRect): Adds a rectangle.  
+  
 **CopyPath**() As AppleCGPath: Returns the context’s path object as a sole CGPath.  
   
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
