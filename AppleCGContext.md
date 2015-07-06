@@ -49,6 +49,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **AddLineToPoint** (x as Double, y As Double): Adds a line from the current path endpoint to the new point and sets the current endpoint of the path to the new point.  
   
+**AddPath** (Path As AppleCGPath): Adds a previously created path.  
+  
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
 **RemoveShadow**(): Removes a shadow from the context.  
