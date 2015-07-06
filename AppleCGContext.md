@@ -45,6 +45,10 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **AddCurveToPoint** (cp1x as double, cp1y as double, cp2x as double, cp2y as double, x as double, y as double): Adds a Bezièr curve defined by two control points and the endpoint.  
   
+**AddLines** (Points as AppleArray of NSPoint, _opt._ Count As UInteger = 0): Adds Lines defined as an Array Of NSPoint to the current path. Count limits the addition to count array entries.  
+  
+**AddLineToPoint** (x as Double, y As Double): Adds a line from the current path endpoint to the new point and sets the current endpoint of the path to the new point.  
+  
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
 **RemoveShadow**(): Removes a shadow from the context.  
