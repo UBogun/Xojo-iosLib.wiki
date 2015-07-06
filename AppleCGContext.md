@@ -11,13 +11,13 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
 **AllowFontSmoothing** As Boolean: If possible and if the fonts are anti-aliased, font will be smoothed when this property is set to true as well as _ShouldSmoothFonts_.  
   
 **AllowFontSubpixelPositioning** As Boolean: Changes the ability to position fonts based on subpixels in cooperation with _ShouldSubpixelPositionFonts_.  
-
+  
+**AllowFontSubpixelQuantization** As Boolean: Toggles Font subpixel quantization if _ShouldSubpixelQuantizeFonts_ is True.  
+  
 **BlendMode** As CGBlendMode: Lets you choose between a variety of options to blend the context to its background.  
 
 **Flatness** As Double: Controls how accurately curved paths are rendered. Setting the flatness value to less than 1.0 renders highly accurate curves, but lengthens rendering times.  
     
-**FontSubpixelQuantization** As Boolean: Toggles Font subpixel quantization if _FontSubpixelPositioning_ is True.  
-  
 **InterpolationQuality** As CGInterpolationQuality: Lets you change the interpolation quality of the context.  
   
 **LineCap** As CGLineCap: Lets you choose between butt, round and square line caps for vector graphics drawn into the context.  
@@ -31,7 +31,9 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
 **ShouldSmoothFonts** As Boolean: Works together with _AllowFontSmoothing_ to enable font smoothing for the appropriate fonts.  
   
 **ShouldSubpixelPositionFonts** As Boolean: Works together with _AllowFontSubpixelPositioning_ to enable font subpixel positioning for the appropriate fonts.  
-
+  
+**ShouldSubpixQuantizeFonts** As Boolean: Works together with _AllowFontSubpixelPositioning_ to enable font subpixel positioning for the appropriate fonts.  
+  
 **TextDrawingMode** As CGTextDrawingMode: Lets you change the way text is drawn.  
     
 ##Methods
