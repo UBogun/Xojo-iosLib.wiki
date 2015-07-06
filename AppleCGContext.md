@@ -41,6 +41,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
 ##Methods
 **AddArc** (x as double, y as double, radius as double, startAngle as Double, EndAngle As Double, ClockWise As boolean): Adds an arc of a circle to the current path, possibly preceded by a straight line segment. X and Y define the center of the arc, radius is the arc's radius in user coordinates, both angles the angles of starting- and aendpount of the arc in radians and clockwise determining the drawing direction.  
   
+**AddArcToPoint** (x1 as double, y1 as double, x2 as double, y2 as double, radius as double): Adds an arc defined by two Bezièr control points to the current path.  
+  
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
 **RemoveShadow**(): Removes a shadow from the context.  
