@@ -57,6 +57,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **AddRects** (Rects as AppleArray of NSRect, _opt._ Count As UInteger = 0): Adds rectangles defined as an Array Of NSRect to the current path. Count limits the addition to count array entries.  
   
+**BeginPath**(): Creates a new empty path in the graphics context. A context can hold only one path. If it already contains one, the old path is disregarded.  
+  
 **CopyPath**() As AppleCGPath: Returns the context’s path object as a sole CGPath.  
   
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
