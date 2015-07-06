@@ -32,7 +32,7 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
   
 **ShouldSubpixelPositionFonts** As Boolean: Works together with _AllowFontSubpixelPositioning_ to enable font subpixel positioning for the appropriate fonts.  
   
-**ShouldSubpixelQuantizeFonts** As Boolean: Works together with _AllowFontSubpixelPositioning_ to enable font subpixel positioning for the appropriate fonts.  
+**ShouldSubpixelQuantizeFonts** As Boolean: Works together with _AllowFontSubpixelQuantize_ to enable font subpixel positioning for the appropriate fonts.  
   
 **TextDrawingMode** As CGTextDrawingMode: Lets you change the way text is drawn.  
     
