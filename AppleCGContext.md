@@ -20,19 +20,19 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
   
 **InterpolationQuality** As CGInterpolationQuality: Lets you change the interpolation quality of the context.  
   
-**LineCap** As CGLineCap (write-only): Lets you choose between butt, round and square line caps for vector graphics drawn into the context.  
+**LineCap** As CGLineCap: Lets you choose between butt, round and square line caps for vector graphics drawn into the context.  
   
-**LineJoin** As CGLineJoin (write-only): Lets you choose between miter, round and bevel line joins for vector graphics drawn into the context.   
+**LineJoin** As CGLineJoin: Lets you choose between miter, round and bevel line joins for vector graphics drawn into the context.   
     
-**MiterLimit** As Double (write-only): Sets the miter limit for the joins of connected lines.  
+**MiterLimit** As Double: Sets the miter limit for the joins of connected lines.  
   
-**PatternPhase** As NSSize/Xojo.core.size (write-only): Sets the pattern phase of the context, which has the effect of temporarily changing the pattern matrix of any pattern you draw. Setting this value to 2,3 has the effect of moving the start of pattern cell tiling to the point (2,3) in default user space before drawing.  
+**PatternPhase** As NSSize: Sets the pattern phase of the context, which has the effect of temporarily changing the pattern matrix of any pattern you draw. Setting this value to 2,3 has the effect of moving the start of pattern cell tiling to the point (2,3) in default user space before drawing.  
   
 **ShouldSmoothFonts** As Boolean: Works together with _AllowFontSmoothing_ to enable font smoothing for the appropriate fonts.  
   
 **ShouldSubpixelPositionFonts** As Boolean: Works together with _AllowFontSubpixelPositioning_ to enable font subpixel positioning for the appropriate fonts.  
 
-**TextDrawingMode** As CGTextDrawingMode (write-only): Lets you change the way text is drawn.  
+**TextDrawingMode** As CGTextDrawingMode: Lets you change the way text is drawn.  
     
 ##Methods
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
