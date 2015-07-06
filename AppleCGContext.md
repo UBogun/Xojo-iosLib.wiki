@@ -29,6 +29,8 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
 ##Methods
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
      
+**RemoveShadow**(): Removes a shadow from the context.  
+  
 **RestoreGraphicsState**(): Resets the context's graphics stack to the state before the last _SaveGraphicsState_ command. 
 
 **SaveGraphicsState**(): Pushes a copy of the Context to the graphics stack.  
@@ -39,7 +41,9 @@ _Lengths_ is an array of values that specify the lengths of the painted segments
 _Count_ is an optional value with which you can limit the dashes to the number passed. It must therefore not be higher than _Lengths.count._   
   
 **SetLineDash** (Phase As Double, Lengths() As double, _opt._ count as UInteger = 0): A convenience method of the last one to which you can pass a Xojo array of Doubles.   
- 
+  
+**SetShadow** (XOffset as Double, YOffset as double, Blur as double, _opt._ ShadowColor as Color/AppleCGColor): Adds a shadow to the context with the given offset values as blur radius. If no color is defined, Black with 1/3 alpha value is drawn.  
+
 **Synchronize**(): Marks a window context for update. Like Window.Invalidate.   
   
 
