@@ -8,11 +8,11 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
 **Constructor** (Context As iOSGraphics): Creates a new AppleCGContext object from a graphics object.      
 
 ##Properties
-**BlendMode** As CGBlendMode (write-only): Lets you choose between a variety of options to blend the context to its background.  
-
-**Flatness** As Double (write-only): Controls how accurately curved paths are rendered. Setting the flatness value to less than 1.0 renders highly accurate curves, but lengthens rendering times.  
+**AllowFontSmoothing** As Boolean: If possible and if the fonts are anti-aliased, font will be smoothed when this property is set to true as well as _ShouldSmoothFonts_.  
   
-**FontSmoothing** As Boolean (write-only): If possible and if the fonts are anti-aliased, font will be smoothed when this property is set to true.  
+**BlendMode** As CGBlendMode: Lets you choose between a variety of options to blend the context to its background.  
+
+**Flatness** As Double: Controls how accurately curved paths are rendered. Setting the flatness value to less than 1.0 renders highly accurate curves, but lengthens rendering times.  
   
 **FontSubpixelPositioning** As Boolean (write-only): Changes the ability to position fonts based on subpixels.  
   
@@ -27,6 +27,8 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
 **MiterLimit** As Double (write-only): Sets the miter limit for the joins of connected lines.  
   
 **PatternPhase** As NSSize/Xojo.core.size (write-only): Sets the pattern phase of the context, which has the effect of temporarily changing the pattern matrix of any pattern you draw. Setting this value to 2,3 has the effect of moving the start of pattern cell tiling to the point (2,3) in default user space before drawing.  
+  
+**ShouldSmoothFonts** As Boolen: Works together with _AllowFontSmoothing_ to enable font smoothing for the appropriate fonts.  
   
 **TextDrawingMode** As CGTextDrawingMode (write-only): Lets you change the way text is drawn.  
     
