@@ -47,7 +47,7 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **AddEllipse** (Rect As NSSRect): Adds an ellipse that fits into the rectangle bounds.  
   
-**AddLines** (Points as AppleArray of NSPoint, _opt._ Count As UInteger = 0): Adds Lines defined as an Array Of NSPoint to the current path. Count limits the addition to count array entries.  
+**AddLines** (Points() as NSPoint, _opt._ Count As UInteger = 0): Adds Lines defined as an Array Of NSPoint to the current path. Count limits the addition to count array entries.  
   
 **AddLineToPoint** (x as Double, y As Double): Adds a line from the current path endpoint to the new point and sets the current endpoint of the path to the new point.  
   
