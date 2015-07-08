@@ -72,7 +72,9 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
 **DrawLinearGradient** (Gradient As applecgGradient, StartPoint As NSPoint, EndPoint As NSPoint, _opt._ DrawBeforeStart As Boolean = false, _opt._ DrawAfterEnd As Boolean = false): Draws a prepared linear gradient from startpoint to endpoint and extends it before startpoint or after endpoint if the boolean values are true.  
   
 **DrawLinearGradient** (Colors() As Color, StartPoint As NSPoint, EndPoint As NSPoint, _opt._ DrawBeforeStart As Boolean = false, _opt._ DrawAfterEnd As Boolean = false): Convenience method for the last method, creating a gradient with equal distances on the fly.   
-
+  
+**DrawLinearGradient** (Colors() As Color, Locations() As Double, StartPoint As NSPoint, EndPoint As NSPoint, _opt._ DrawBeforeStart As Boolean = false, _opt._ DrawAfterEnd As Boolean = false): Convenience method for the last method, creating a gradient with equal distances on the fly. Extends the gradient creating by a locations() array ranging from 0 to 1 for the distribution of the color stops. Should contain the same number of values as the colors array.    
+  
 **FillPath** (_opt._ EvenOdd As Boolean = False): Draws the current path as filled path and clears the context's current path. Uses the even-odd-rule if EvenOdd is True.  
   
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
