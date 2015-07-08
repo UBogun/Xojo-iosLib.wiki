@@ -69,6 +69,10 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **DrawPath** (DrawingMode AS CGPathDrawingMode): Draws the current path with there respective drawing mode and clears the context's current path.  
   
+**DrawLinearGradient** (Gradient As applecgGradient, StartPoint As NSPoint, EndPoint As NSPoint, _opt._ DrawBeforeStart As Boolean = false, _opt._ DrawAfterEnd As Boolean = false): Draws a prepared linear gradient from startpoint to endpoint and extends it before startpoint or after endpoint if the boolean values are true.  
+  
+**DrawLinearGradient** (Colors() As Color, StartPoint As NSPoint, EndPoint As NSPoint, _opt._ DrawBeforeStart As Boolean = false, _opt._ DrawAfterEnd As Boolean = false): Convenience method for the last method, creating a gradient with equal distances on the fly.   
+
 **FillPath** (_opt._ EvenOdd As Boolean = False): Draws the current path as filled path and clears the context's current path. Uses the even-odd-rule if EvenOdd is True.  
   
 **Flush**(): Forces all pending drawing operations in a window context to be rendered immediately to the destination device.     
