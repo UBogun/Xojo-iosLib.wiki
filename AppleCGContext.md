@@ -6,6 +6,9 @@ A CGContext is a graphics class that is used by iOS to draw 2D image on screen. 
   
 While the Xojo iOSGraphics methods give you convenience features to draw graphical shapes in one call (which you still can use furtherone because the CGontextRef is being forwarded transparently to an iOSGraphics object; no subclass needed), you will find many methods that give you more control over the context objects: Usually you start a path or subpath, place the currentpoint and then add one or several graphical shapes, often close the path and then stroke, fill, or strokefill it. In case you are using these functions, please keep in mind you have to create a currentpoint (and a subpath) first with the _MoveToPoint_ method.
   
+_Most of the features included here can be accessed with Xojo data types and methods via the iOSGraphics extension module. Please note that Quartz uses a matrix beginning with 0 at the bottom. I have not checked the convenience methods for their alignment with Xojo's coordinate system. If you encounter problems, please let me know. A method for inversing the coordinate system is included in the _DrawTiledImage_ iOSGraphics extension module method.  
+In general, if you perform a lot of drawing it would be wise to create one instance of AppleCGContext inside your draw routine and address it directly. Or you could risk conversions summming up, reducing your draw performance._  
+  
 ##Constructors
 **Constructor** (Context As iOSGraphics): Creates a new AppleCGContext object from a graphics object.      
 
@@ -29,6 +32,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
 **LineJoin** As CGLineJoin: Lets you choose between miter, round and bevel line joins for vector graphics drawn into the context.   
     
 **MiterLimit** As Double: Sets the miter limit for the joins of connected lines.  
+  
+**PathBoundingBox** As Xojo.core.Rect (read-only): The smallest rectangle surrounding the current path.  
   
 **PathIsEmpty** As Boolean (read-only): True if the current path has no subpath.  
   
