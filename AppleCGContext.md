@@ -91,6 +91,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
   
 **RemoveShadow**(): Removes a shadow from the context.  
   
+**ReplacePathWithStrokedPath**(): Replaces the current path by a stroked version of it.  
+  
 **RestoreGraphicsState**(): Resets the context's graphics stack to the state before the last _SaveGraphicsState_ command. 
 
 **SaveGraphicsState**(): Pushes a copy of the Context to the graphics stack.  
@@ -103,7 +105,9 @@ _Count_ is an optional value with which you can limit the dashes to the number p
 **SetLineDash** (Phase As Double, Lengths() As double, _opt._ count as UInteger = 0): A convenience method of the last one to which you can pass a Xojo array of Doubles.   
   
 **SetShadow** (XOffset as Double, YOffset as double, Blur as double, _opt._ ShadowColor as Color/AppleCGColor): Adds a shadow to the context with the given offset values as blur radius. If no color is defined, Black with 1/3 alpha value is drawn.  
-
+  
+**StrokeRect** (Rect As NSRect, Width As Double): Paints a rectangular path with the specified width.  
+  
 **Synchronize**(): Marks a window context for update. Like Window.Invalidate.   
   
 
