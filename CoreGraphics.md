@@ -3,6 +3,7 @@ This is a module holding constants and external methods for CoreGraphics API cal
 ##Classes
 * [AppleCGColor](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGColor): Core Graphic's immutable color class, also known as QuartzColor.  
 * [AppleCGColorSpace](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGColorSpace): Aka Quartz ColorSpace, the CoreGraphics class for defining a colorspace. Limited use on iOS.  
+* [AppleCGContext](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGContext): The 2D graphics virtual canvas, known in Xojo as iOSGraphics.  
 * [AppleCGPath](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPath): The base class for Quartz Vectorshapes.  
  * [AppleCGMutablePath](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGMutablePath): The mutable subclass of AppleCGPath.  
  * [AppleCGPathEllipse](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGPathEllipse): Immutable Ellipse path subclass.  
