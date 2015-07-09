@@ -106,7 +106,4 @@ _Count_ is an optional value with which you can limit the dashes to the number p
   
 
 ##Shared Properties
-**BlackColor**, **ClearColor**, **WhiteColor** As AppleCGColor (read-only): Fast access to predefined colors.  
-  
-##Shared Methods
-**FromColor** (aColor As Color) As AppleCGColor: Convenience class method for getting a CGColor from a Xojo Color.
+**CurrentContext** As AppleCGContext (read-only): Should be identical to the iOSGraphics object.  
