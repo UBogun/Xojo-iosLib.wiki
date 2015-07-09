@@ -98,6 +98,8 @@ In general, if you perform a lot of drawing it would be wise to create one insta
      
 **MoveToPoint** (x as Double, y as Double): Begins a new subpath at the point you specify.  
   
+**PathContainsPoint** (Point as NSPoint, .opt._ mode as CGPathDrawingMode = CGPathDrawingMode.Fill) As Boolean: True if the current path under the drawingmode rules contains the coordinates of point.  
+  
 **RemoveShadow**(): Removes a shadow from the context.  
   
 **ReplacePathWithStrokedPath**(): Replaces the current path by a stroked version of it.  
