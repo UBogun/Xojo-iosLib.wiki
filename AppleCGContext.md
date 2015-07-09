@@ -1,6 +1,6 @@
 **Inherits from [AppleCFObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCFObject)**  
 **Memory leak check: not yet done**  
-**Status: Almost complete, pattern missing**  
+**Status: fairly advanced, pattern, clip, colorspace, transform and conversion methods missing. Text is mostly deprecated**  
   
 A CGContext is a graphics class that is used by iOS to draw 2D image on screen. It is exactly what you get addressing the _Graphics_ property of a Xojo iOS control during its paint event. This is because UIView objects push their graphics context to the context stack before drawing into it. If you need to create a different context, you must use one of the other constructors.   
   
