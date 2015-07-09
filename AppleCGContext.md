@@ -17,7 +17,9 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
 **AllowFontSubpixelQuantization** As Boolean: Toggles Font subpixel quantization if _ShouldSubpixelQuantizeFonts_ is True.  
   
 **BlendMode** As CGBlendMode: Lets you choose between a variety of options to blend the context to its background.  
-
+  
+**CurrentPoint** As NSPoint: The current point of the path. If used as setter, this property calls the _MoveToPoint_ method.  
+  
 **Flatness** As Double: Controls how accurately curved paths are rendered. Setting the flatness value to less than 1.0 renders highly accurate curves, but lengthens rendering times.  
     
 **InterpolationQuality** As CGInterpolationQuality: Lets you change the interpolation quality of the context.  
@@ -27,6 +29,8 @@ While the Xojo iOSGraphics methods give you convenience features to draw graphic
 **LineJoin** As CGLineJoin: Lets you choose between miter, round and bevel line joins for vector graphics drawn into the context.   
     
 **MiterLimit** As Double: Sets the miter limit for the joins of connected lines.  
+  
+**PathIsEmpty** As Boolean (read-only): True if the current path has no subpath.  
   
 **PatternPhase** As NSSize: Sets the pattern phase of the context, which has the effect of temporarily changing the pattern matrix of any pattern you draw. Setting this value to 2,3 has the effect of moving the start of pattern cell tiling to the point (2,3) in default user space before drawing.  
   
