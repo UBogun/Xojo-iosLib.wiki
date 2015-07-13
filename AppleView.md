@@ -1,6 +1,6 @@
 **Inherits from [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder)**  
 **Memory leak check: slight leak. For 10 mio creations, about 20 MB of RAM stay uncleared.**  
-**Status: incomplete; Constraints, GestureRecognizer and MotionEffect methods not implemented yet.**
+**Status: incomplete; Constraints, GestureRecognizersShouldBegin and MotionEffect methods not implemented yet.**
 
 This is an implementation of UIView, a base class for most of the visible objects on an iOS screen. UIVIew is in itself a layer you can use for displaying content but also a frame for stacked image layers. _I would highly recommend to read Apple's docs on UIView because it can give you access to not only a lot of GPU-based animation features but also can be a very efficient performance booster. If you install a layer with a frame image for example, there is no need to redraw it in a Canvas each time the paint event is called. Instead, UIView just copies the content and mixes it with other layers for the final representation._
 
@@ -30,6 +30,8 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **Frame** As NSRect: The outer dimensions of the object.  
   
+**GestureRecognizers** As AppleArray (read-only): An array of the AppleGestureRecognizers attached to this view.  
+   
 **HasAmbiguousLayout** As Boolean (read-only): very helpful property for debugging your view layouts. Returns True if the constraints attached are conflicting or incomplete. see _ExerciseAmbiguityInLayout_ method.
   
 **Hidden** As Boolean: If True, the receiver is hidden and disabled.  
@@ -69,6 +71,8 @@ This is an implementation of UIView, a base class for most of the visible object
 ## Methods
 ### Important: Note on block animations
 _All Animate… and TransitionWith… Methods are just examples for what can be done. Plase note that the animation and transition methods in itself are **class methods**. I only implemented them to work like instance methods which will mostly be the wanted thing. But you can implement your own animationblocks in which you assign properties to every view instance you like and have them perform together in only one method call._  
+  
+**AddGestureRecognizer** (Recognizer As AppleGestureRecognizer): Allows you to add a GestureRecognizer to the _GestureRecognizers_ property.  
   
 **AddSubview** (aView As AppleView): Adds a view layer to the view (on the deepest layer, which means, behind other existing subviews.  
   
@@ -111,6 +115,8 @@ _The following methods follow the same scheme and are all block animation implem
   
 **RemoveFromSuperview**(): Removes the view from its superview. If it is not held by another owner (or is treated with a _Retain_ call), it will go out of scope. 
   
+**RemoveGestureRecognizer** (Recognizer As AppleGestureRecognizer): Allows you to remove a GestureRecognizer from the _GestureRecognizers_ property.  
+
 **ResetTransform**(): Resets the _Transform_ property (sets it to CGAffineTransform.Identity).  
   
 **Rotate** (Radians As Double): Performs a CGAffineTransformRotate method call on _Transform_. _Please note this method expects the angle in radians. If you prefer to use degrees, use the **MathExtension.RadianToDegree** method on a Double._  
