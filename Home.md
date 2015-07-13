@@ -3,6 +3,8 @@ Welcome to the Xojo-iOSLib wiki!
 ## iOSLib Use
 Just drop the project folder (iOSLib) into your Xojo iOS project.
 That's all you need to get started. You do not have to care about iOS classes and objects. For many frequently used features, you can use the Class Extension Modules together with Xojo objects and data types. There is of course some conversion involved in this. So whenever you like, you can also address the iOS Classes directly. You will find many hints on the demo views that are inluded.  
+  
+**Please note: This documentation is under (re-)construction. In the end, everything should be sorted by its framework. Currently it's a bit messy. Sorry – feel free to ask me if you find yourself confused.**  
  
 iOSLib currently features:
 
@@ -13,7 +15,8 @@ iOSLib currently features:
 * [iOSFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSFoundation): A framework module containing Foundation and Core Foundation constants, methods and structures for API calls.  
 * [iOSLibSystem](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibSystem): Low level C functions, mainly for handling frameworks, and a few global convenience methods.
 * [ObjectiveCRuntime](https://github.com/UBogun/Xojo-iosLib/wiki/ObjectiveCRuntime): A framework module holding external methods and constants for Objective C Runtime calls.  
-* [QuartzCoreLib](https://github.com/UBogun/Xojo-iosLib/wiki/QuartzCoreLib): A framework module holding constants, external methods and strtures for QuartzCore API calls, especially for CATransform3D structures.
+* [QuartzCoreLib](https://github.com/UBogun/Xojo-iosLib/wiki/QuartzCoreLib): A framework module holding constants, external methods and strtures for QuartzCore API calls, especially for CATransform3D structures.  
+* UIKit: The main graphical framework of iOS, containing most of the controls and higher-level classes you will handle in a typical iOS app. 
 
 ## Classes
 * [iOSLibArray](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibArray): Implementation of NSArray, the immutable iOS class for arrays.
