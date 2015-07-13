@@ -20,8 +20,44 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **ContentOffset** As NSPoint: The point at which the origin of the content view is offset from the origin of the scroll view.  
   
-
-
+**ContentSize** As NSSize / Xojo.Core.Size: The size of the content.  
+  
+**ContentView** As AppleView: This is the content the Scrollview should display. On the AppleScrollViewer control, you can use the convenience write-only property _ScrollContent_ to assign views for different objects automatically before casting them to this property.  
+  
+**Decelerating** As Boolean (read-only): True if the content is moving after the user has lifted his finger.  
+  
+**DecelerationRate** As Double: The rate at which the content is stopped from moving after the user lifted his finger. Default is 0.998.  
+  
+**DelaysContentTouches** As Boolean: If true, the scrollview delays handling the touch-down gesture until it can determine if scrolling is the intent. If False , the scroll view immediately calls touchesShouldBegin:withEvent:inContentView:. Default is True.  
+  
+**DirectionalLock** As Boolean: If True, the user cannot change from horizontal to vertical scroll direction until the move stopped.  Default False.  
+  
+**DoubleTapRecognizer** As AppleTapRecognizer (read-only): This is the Recognizer used to recognize double taps for zooming in on them.  
+  
+**Dragging** As Boolean (read-only): True if the user is currently scrolling content.  
+  
+**ForwardTouchesToViewController** As Boolean (AppleScrollView only): If True, forwards touches from a touchesShouldBegin Event to the AppleScrollViewer control.  
+  
+**IndicatorStyle** As UIScrollViewIndicatorStyle: Lets you switch the appearance of the scroll indicators between default, black and white.  
+  
+**KeyboardDismissMode** As UIScrollViewKeyboardDismissMode: Selects the keyboard dismiss mode: None, On Drag or Interactive.  
+  
+**MaximumZoomScale** As Double: Exactly that: the maximum content zoom scale.  
+  
+**MinimumZoomScale** As Double: Exactly that: the minimum content zoom scale.  
+  
+**PagingEnabled** As Boolean: if True, scrolls pagewise.  
+  
+**PanGestureRecognizer** As ApplePanGestureRecognizer (read-only): The recognizer used for panning/dragging gestures.  
+  
+**PinchGestureRecognizer** As ApplePinchGestureRecognizer (read-only): The recognizer used for pinching/zooming gestures.  
+  
+**ScrollEnabled** As Boolean: Toggles scrolling ability of the control. Default True.  
+  
+**ScrollIndicatorInsets** As UIEdgeInsets: The distance from the scroll indicators to the border of the view. _AppleScrollView property only, on view use *SetScrollIndicatorInsets* method._  
+  
+**ScrollContent** As iOSControl / iOSImage / iOSView (write-only): AppleScrollViewer convenience property for easier _ContentView_ handling. Pass one object of the upper kinds to this property to make it appear as the content to show up in the ScrollView.  
+  
 ## Methods
 **AnimateContentOffset** (Offset As NSPoint): Animates the contentOffset change.  
   
@@ -33,6 +69,8 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview. _AppleScrollViewer convenience method for contentOffset/AnimateContentOffset._  
   
+**SetScrollIndicatorInsets** (Top, Left, bottom, right as double): Sets the distance the scroll indicators are inset from the edge of the scroll view.. _AppleScrollViewer convenience method for scrollIndicatorInsets._  
+
 **ScrollToRect** (Rect As NSRect / X, Y, W, H As Double (AppleScrollViewer): Animates the visible content to the defined rect if within the zoom parameters.  
   
 **SetZoomScale** (Value As Double): Animates _ZoomScale_ to the new value.  
