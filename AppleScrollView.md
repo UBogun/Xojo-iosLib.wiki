@@ -58,6 +58,26 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **ScrollContent** As iOSControl / iOSImage / iOSView (write-only): AppleScrollViewer convenience property for easier _ContentView_ handling. Pass one object of the upper kinds to this property to make it appear as the content to show up in the ScrollView.  
   
+**ScrollsToTop** As Boolean: If True, a double tap on the status bar scrolls the top of the content to the upper border of the view. Default True.  
+  
+**ShowsHorizontalScrollIndicator** As Boolean: the potential visibility of the horizontal scroll bar.  
+  
+**ShowsVerticalScrollIndicator** As Boolean: the potential visibility of the vertical scroll bar.  
+  
+**Tracking** As Boolean (read-only): True if the user has touched the view but started no scroll or zoom movement.  
+  
+**TwoFingerTapRecognizer** As AppleTapGestureRecognizer (read-only): The recognizer used for zooiming out via two-finger tap.  
+  
+**Zoomable** As Boolean: A convenience property that either sets MinimumZoomScale, MaximumZoomScale and ZoomScale to 1.0 (False) or if MimimumZoomScale = MaximumZoomScale Minimum to 0.5 and Maximum to 2 (True).  
+  
+**ZoomBouncing** As Boolean: If True, Scaling beyond zoom limits will give a bounce effect. Default True.  
+  
+**Zooming** As Boolean (read-only): True if the user is currently zooming.  
+  
+**ZoomOnDoubleTap** As Boolean: Convenience property to enable zoom by doubletap and zoom out by two-finger tap.  
+  
+**ZoomScale** As Double: The scale factor of the contentView.  
+  
 ## Methods
 **AnimateContentOffset** (Offset As NSPoint): Animates the contentOffset change.  
   
@@ -75,5 +95,5 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **SetZoomScale** (Value As Double): Animates _ZoomScale_ to the new value.  
   
-**ZoomToRect (ARect As NSRect / x, y, width, height as double; _opt._ Animated as Boolean = true): Zooms to the new rect if inside zoom parameters.  
+**ZoomToRect** (ARect As NSRect / x, y, width, height as double; _opt._ Animated as Boolean = true): Zooms to the new rect if inside zoom parameters.  
    
