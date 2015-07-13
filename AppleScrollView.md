@@ -37,3 +37,5 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **SetZoomScale** (Value As Double): Animates _ZoomScale_ to the new value.  
   
+**ZoomToRect (ARect As NSRect / x, y, width, height as double; _opt._ Animated as Boolean = true): Zooms to the new rect if inside zoom parameters.  
+   
