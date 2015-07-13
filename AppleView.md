@@ -167,4 +167,40 @@ The other TransitionWith methods are:
 ## Shared Properties
 **EnableAnimations** As Boolean: If Set to False, following block animations will not be animated anymore.  
   
-**RequiresConstraintBasedLayout** As Boolean (read-only): True if the object must be child of a ViewController/Window using constaint based layout to funtion properly.  
+**RequiresConstraintBasedLayout** As Boolean (read-only): True if the object must be child of a ViewController/Window using constaint based layout to function properly.  
+  
+## Events
+_It may be difficult to catch an event from a programmatical instantiated Xojo view. For this purpose, the AppleViewControl class exists that is a custom control view implementation you can use in conjunction with its (still to add) convenience method and its *ViewObject* property to catch events forwarded from the view._  
+  
+**AnimationFinished** (completion as Boolean): Fires when a blockanimation method finishes.  
+  
+**DidAddSubView** (View As AppleView): Fires when a subview was added to the view, returning the new subview.  
+  
+**DidMoveToSuperview**(): The view was attached to its superview. This is a good place for initializations that need information about the view's frame because in the open event this property is not yet defined.  
+  
+**DidMoveToWindow**(): Another option for initialization, making it clearer that the view was attached to a new UIWindow/iOSView instead of just to some view that may not be visible or attached anywhere.  
+  
+**DrawRect** (Rect As NSRect): The view is about to draw a portion of itself.  
+  
+**LayoutSubviews**(): The view is about to send layout orders to its subviews. This usually happens after a view resize, so here's a good place to react on device orientation changes and the like.   
+  
+**MotionBegan** (type as AppleNSEvent.UIEventSubtype, anEvent as AppleNSEvent): (An Event of the AppleResponder class): Some kind of device motion was started. You can get information about it by examining the Event properties.  
+  
+**MotionCancelled** (type as AppleNSEvent.UIEventSubtype, anEvent as AppleNSEvent): (An Event of the AppleResponder class): Some kind of device motion was cancelled. You can get information about it by examining the Event properties.    
+  
+**MotionEnded** (type as AppleNSEvent.UIEventSubtype, anEvent as AppleNSEvent): (An Event of the AppleResponder class): Some kind of device motion was finished. You can get information about it by examining the Event properties.    
+  
+**TouchesBegan** (Touchset as AppleSet, anEvent as AppleNSEvent): (An Event of the AppleResponder class): The user has begun touching the view. You can get information about the touch by examining the Event properties. The touchset may contain more than only one touch. If you want finer event registration, use custom AppleGestureRecognizers.  
+  
+**TouchesCancelled** (Touchset as AppleSet, anEvent as AppleNSEvent): (An Event of the AppleResponder class): A user touch was cancelled. You can get information about the touch by examining the Event properties. The touchset may contain more than only one touch. If you want finer event registration, use custom AppleGestureRecognizers.  
+  
+**TouchesEnded** (Touchset as AppleSet, anEvent as AppleNSEvent): (An Event of the AppleResponder class): The user finished touching the view. You can get information about the touch by examining the Event properties. The touchset may contain more than only one touch. If you want finer event registration, use custom AppleGestureRecognizers.  
+ 
+**TouchesMoved** (Touchset as AppleSet, anEvent as AppleNSEvent): (An Event of the AppleResponder class): One or more fingers connected to a begun touch have moved. You can get information about the touch by examining the Event properties. The touchset may contain more than only one touch. If you want finer event registration, use custom AppleGestureRecognizers.  
+  
+**WillMoveToSuperview** (view as AppleView): Fires before the view attaches itself to the other view.  
+  
+**WillMoveToWindow** (Window as Ptr): Fires before the view attaches itself to a UIWindow (resp. in that case a viewcontroller). Delivers a ptr because there is no AppleWindow class in iOSLib yet.  
+  
+**WillRemoveSubview** (view as AppleView): Fires before the current view will remove the subview it presents you.  
+
