@@ -31,4 +31,6 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview. _AppleScrollViewer convenience method for contentOffset/AnimateContentOffset._  
   
+**ScrollToRect** (Rect As NSRect / X, Y, W, H As Double (AppleScrollViewer): Animates the visible content to the defined rect if within the zoom parameters.  
+  
  
