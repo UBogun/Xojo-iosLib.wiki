@@ -13,3 +13,13 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
 **AlwaysBounceVertical** As Boolean: Whether bouncing always occurs when vertical scrolling reaches the end of the content view. Default False.  
   
 **Bounces** As Boolean: Whether the scroll view bounces past the edge of content and back again.  
+  
+**BouncesZoom** As Boolean: Whether the scroll view bounces past the maximum dimensions during a Zoom operation or simply stops at the limit.  
+  
+
+## Methods
+**SetContentInset** (Top, Left, bottom, right as double): Sets the distance of the content to the outer borders.  
+  
+**SetContentOffset (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview.  
+  
+ 
