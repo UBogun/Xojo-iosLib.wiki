@@ -16,10 +16,19 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **BouncesZoom** As Boolean: Whether the scroll view bounces past the maximum dimensions during a Zoom operation or simply stops at the limit.  
   
+**ContentInset** As UIEdgeInsets: The distance that the content view is inset from the enclosing scroll view.  
+  
+**ContentOffset** As NSPoint: The point at which the origin of the content view is offset from the origin of the scroll view.  
+  
+
 
 ## Methods
-**SetContentInset** (Top, Left, bottom, right as double): Sets the distance of the content to the outer borders.  
+**AnimateContentOffset** (Offset As NSPoint): Animates the contentOffset change.  
   
-**SetContentOffset (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview.  
+**CenterContentView**(): a convenience method for centering the contentView after a rescale of the content so that a minification will not push the content to the upper left corner. Called automatically by the _DidZoom_ event. Override informOnDidZoom or didZoom if you don't want this to happen.  
+  
+**SetContentInset** (Top, Left, bottom, right as double): Sets the distance of the content to the outer borders. _AppleScrollViewer convenience method for contentInset._ 
+  
+**SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview. _AppleScrollViewer convenience method for contentOffset/AnimateContentOffset._  
   
  
