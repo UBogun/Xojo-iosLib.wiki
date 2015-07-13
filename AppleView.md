@@ -12,9 +12,9 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **AutoResizesSubviews** As Boolean: If True, the view resizes its sublayers when its bounds change. Default is True.  
   
-**AutoResizingMask** As [iOSLibAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibAutoResizingMask): The AutoresizingMask determines how a view changes its bounds when its superview’s bound change.  
+**AutoResizingMask** As [AppleAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/AppleAutoResizingMask): The AutoresizingMask determines how a view changes its bounds when its superview’s bound change.  
   
-**BackgroundColor** As iOSLibColor: The BackgroundColor of the view if it is not filled completely with opaque image data.  
+**BackgroundColor** As AppleColor: The BackgroundColor of the view if it is not filled completely with opaque image data.  
   
 **Bounds** As NSRect: The bounds are clipping frame limits for the view's content. Resizing the bounds can scale the contents if _ContentMode_ ist set to some fill or fit value or clip the content's borders if not.  
   
@@ -34,7 +34,7 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **Hidden** As Boolean: If True, the receiver is hidden and disabled.  
   
-**Layer** As iOSLibCALayer (read-only): Gives you access to the CoreAnimation Layer of the view. Unlike on OS X’ NSView, a UIView has always a layer that is attached during initialization of the instance. So you can only change this property by subclassing a UIView; see _iOSLibGradientView_ for an example.  
+**Layer** As AppleCALayer (read-only): Gives you access to the CoreAnimation Layer of the view. Unlike on OS X’ NSView, a UIView has always a layer that is attached during initialization of the instance. So you can only change this property by subclassing a UIView; see _iOSLibGradientView_ for an example.  
   
 **LayerClass** As Ptr: A Ptr to the class of the used CALayer.  
   
@@ -42,7 +42,7 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **LayoutMargins** As UIEdgeInsets: The distance from the edge of the view to its subviews.  
   
-**Mask** As iOSLibView: A optional view that is used for masking out content.  
+**Mask** As AppleView: A optional view that is used for masking out content.  
   
 **MultipleTouchEnabled** As Boolean: If True, the object receives all touch events of a multipleTouch. Otherwiese it gets only the first event. Default is False.  
   
@@ -52,17 +52,17 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **SizeThatFits** As NSSize (read-only): The calculated size that is needed to display the full content of the view.  See _SizeToFit._  
   
-**SuperView** As iOSLibView (read-only): The object's superview if it has one. You attach a view to another by using one of the _addSubview_ methods.  
+**SuperView** As AppleView (read-only): The object's superview if it has one. You attach a view to another by using one of the _addSubview_ methods.  
   
 **Tag** As Integer: An optional identifier you can use to easily find a view. See _ViewWithTag_ method.  
   
 **TintAdjustmentMode** As UIVIewTintAdjustmentmode: Lets you change between no, always and automatic dimming of the tintColor if the view is deactivated.  
   
-**TintColor** As iOSLibColor: Exactly that.  
+**TintColor** As AppleColor: Exactly that.  
   
 **Transform** As CGAffineTransform: A CGAffineTransform is a transformation matrix that is used to calculate the visual appaerance of a view's content. When you assign a CGAffineTransform that is not CGAffineTransformidentity, the system uses this structure to add rotation, scale and other calculations before the view is displayed. Check out the _iOSControExtension_ convenience methods and the CoreGraphicsLib framework module (in the latter case the methods starting with "CGAffineTransform") for hints on its use.  
 
-**TranslatesAutoresizingMaskIntoConstraints** As Boolan: If you set this property to True, the AutoresizingMask is analyzed by the object and constraints built from it and added to the iOSLibView.  
+**TranslatesAutoresizingMaskIntoConstraints** As Boolean: If you set this property to True, the AutoresizingMask is analyzed by the object and constraints built from it and added to the AppleView.  
   
 **UserInteractionEnabled** As Boolean: If True, lets the object react to touch events. During an animation this value is disregarded. See the _AnimationOptions_ description in the _Animate_ methods.  
   
@@ -70,40 +70,40 @@ This is an implementation of UIView, a base class for most of the visible object
 ### Important: Note on block animations
 _All Animate… and TransitionWith… Methods are just examples for what can be done. Plase note that the animation and transition methods in itself are **class methods**. I only implemented them to work like instance methods which will mostly be the wanted thing. But you can implement your own animationblocks in which you assign properties to every view instance you like and have them perform together in only one method call._  
   
-**AddSubview** (aView As iOSLibView): Adds a view layer to the view (on the deepest layer, which means, behind other existing subviews.  
+**AddSubview** (aView As AppleView): Adds a view layer to the view (on the deepest layer, which means, behind other existing subviews.  
   
-**AnimateAlpha** (Alpha as Double, Options as iOSlibViewAnimationOption, _opt._ Seconds as Double = 0.2, _opt._ Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut,_opt._ Delay as double = 0): Animates the alpha value with a duration of _Seconds_, a chosen UIViewAnimationCurve and after a delay of _Delay_ seconds. Uses a block animation for this, enabling you to catch the _AnimationFinished_ Event.  
+**AnimateAlpha** (Alpha as Double, Options as AppleViewAnimationOption, _opt._ Seconds as Double = 0.2, _opt._ Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut,_opt._ Delay as double = 0): Animates the alpha value with a duration of _Seconds_, a chosen UIViewAnimationCurve and after a delay of _Delay_ seconds. Uses a block animation for this, enabling you to catch the _AnimationFinished_ Event.  
   
 _The following methods follow the same scheme and are all block animation implementations:_  
-**AnimateBounds** (NewBounds as NSRect, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Bounds_.  
-**AnimateCenter** (NewCenter as NSPoint, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Center_.  
-**AnimateColor** (NewColor as iOSLibColor, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Backgroundcolor_.  
-**AnimateFrame** (NewFrame as NSRect, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Frame_.  
-**AnimateTransform** (NewTransform as CGAffineTransform, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Transform_.  
+**AnimateBounds** (NewBounds as NSRect, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Bounds_.  
+**AnimateCenter** (NewCenter as NSPoint, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Center_.  
+**AnimateColor** (NewColor as iOSLibColor, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Backgroundcolor_.  
+**AnimateFrame** (NewFrame as NSRect, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Frame_.  
+**AnimateTransform** (NewTransform as CGAffineTransform, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Transform_.  
   
-**BringSubviewToFront** (aView as iOSLibView): brings the subview to the furthermost layer of the view hierarchy.  
+**BringSubviewToFront** (aView as AppleView): brings the subview to the furthermost layer of the view hierarchy.  
   
 **CombineTransformations** (Transform1 as CGAffineTransform, Transform2 as CGAffineTransform): Sets the _Transform_ property to the concatenation of both supplied CGAffineTransforms.  
   
-**ConvertPointfromView** (aPoint As NSPoint, aView As iOSLibView) As NSPoint: Converts a Point from the coodinate system of aView to the coordinate system of the current iOSLibView.  The same, just vice versa, is  
-**ConvertPointfromView** (aPoint As NSPoint, aView As iOSLibView) As NSPoint  
+**ConvertPointfromView** (aPoint As NSPoint, aView As iOView) As NSPoint: Converts a Point from the coodinate system of aView to the coordinate system of the current AppleView.  The same, just vice versa, is  
+**ConvertPointfromView** (aPoint As NSPoint, aView As AppleView) As NSPoint  
   
-**ConvertRectfromView** (aRect As NSRect, aView As iOSLibView) As NSRect: This is the same as above, just for NSRects. And there is Also the counterpart  
-**ConvertRecttoView** (aRect As NSRect, aView As iOSLibView) As NSRect  
+**ConvertRectfromView** (aRect As NSRect, aView As AppleView) As NSRect: This is the same as above, just for NSRects. And there is Also the counterpart  
+**ConvertRecttoView** (aRect As NSRect, aView As AppleView) As NSRect  
 
-**Copy**() As iOSLibView: Returns a copy of the current view.  
+**Copy**() As AppleView: Returns a copy of the current view.  
   
 **ExchangeSubviewsAtIndices** (Index1 As Integer, Index2 As Integer): Swaps the subviews at view hierarchy position index1 with that from index2.  
 
 **ExerciseAmbiguityInLayout**(): If your object has an ambigous layout (see respective property), this method call changes the conflicting constraints so you can easily see where the constraint problems are. Very useful for debugging.  
   
-**IsDescendantOfView** (aView As iOSLibView) as Boolean (read-only): Returns True if the object is a subview of aView.
+**IsDescendantOfView** (aView As AppleView) as Boolean (read-only): Returns True if the object is a subview of aView.
   
-**InsertSubviewAbove** (aView as iOSLibView, aboveView as iOSLibView): Inserts aView above the view hierarchy position of aboveView.  
+**InsertSubviewAbove** (aView as AppleView, aboveView as AppleView): Inserts aView above the view hierarchy position of aboveView.  
   
-**InsertSubviewAtIndex** (aView as iOSLibView, Index as integer): Inserts aView into view hierarchy position Index.  
+**InsertSubviewAtIndex** (aView as AppleView, Index as integer): Inserts aView into view hierarchy position Index.  
 
-**InsertSubviewBelow** (aView as iOSLibView, BelowView as iOSLibView): Inserts aView below the view hierarchy position of BelowView.  
+**InsertSubviewBelow** (aView as AppleView, BelowView as AppleView): Inserts aView below the view hierarchy position of BelowView.  
   
 **InvertTransform**(): Performs a CGAffineTransformationInvert call on _Transform_, in other words, inverts it.  
   
@@ -117,7 +117,7 @@ _The following methods follow the same scheme and are all block animation implem
   
 **Scale** (Xfactor as Double, _opt._ YFactor as Double = 0): Performs a CGAffineTransformScale method call on _Transform_. If YFactor is 0, uses XFactor for both dimensions, in other words, scales proportionally.  
   
-**SendSubviewToBack** (Aview As iOSLibView): Sends aView straight down the view hierarchy.  
+**SendSubviewToBack** (Aview As AppleView): Sends aView straight down the view hierarchy.  
   
 **SetNeedsLayout**: The equivalent of a Xojo invalidate method call.  
   
@@ -130,33 +130,33 @@ _All 3 following Set… methods are similar. The difference between the _Rotate,
   
 **SizeToFIt**(): Modifies the frame of the view to display its contents fully. Very useful for localized buttons!  
   
-**Snapshot** (_opt._ AfterUpdate As Boolean = False) As iOSLibView: Creates a snapshot of the current visual appearance of the view. If AfterUpdate is true, does so after the next redraw to make sure to capture recent changes to it.  
+**Snapshot** (_opt._ AfterUpdate As Boolean = False) As AppleView: Creates a snapshot of the current visual appearance of the view. If AfterUpdate is true, does so after the next redraw to make sure to capture recent changes to it.  
 
 **SpringAnimate_XXX**: _The SpringAnimate methods are all block animation methods like the Animate_XXX methods, with the exception that the animation is performed with a timing curve like a physical spring. For this effect, the SpringAnimate methods expect two additional (optional) Double values: **Velocity** and **DampingRatio**. A velocity value of 1 corresponds to the animation distance traveled in 1 second. A DampingRatio of 1 creates a smooth damping effect. If you want the values to bounce more, reduce it. Be aware that a high Velocity with a low DampingRatio will shoot the animation over the defined bounds._  
 The Springanimation methods are:  
-**SpringAnimateAlpha** (Newalpha as Double, options as ioslibViewAnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the Alpha value.  
-**SpringAnimateBounds** (NewBounds As NSRect, options as ioslibViewAnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the bounds.  
-**SpringAnimateCenter** (NewCenter As NSPoint, options as ioslibViewAnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the _Center_ property.  
-**SpringAnimateColor** (NewColor As ioslibColor, options as ioslibViewAnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the BackgroundColor.  
-**SpringAnimateFrame** (NewFrame As NSRect, options as ioslibViewAnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the view's frame.  
-**SpringAnimateTransform** (NewTransform As CGAffineTransform, options as ioslibViewAnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the _Transform_ property.
+**SpringAnimateAlpha** (Newalpha as Double, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the Alpha value.  
+**SpringAnimateBounds** (NewBounds As NSRect, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the bounds.  
+**SpringAnimateCenter** (NewCenter As NSPoint, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the _Center_ property.  
+**SpringAnimateColor** (NewColor As ioslibColor, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the BackgroundColor.  
+**SpringAnimateFrame** (NewFrame As NSRect, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the view's frame.  
+**SpringAnimateTransform** (NewTransform As CGAffineTransform, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the _Transform_ property.
 
   
-**TransitionWithAlpha** (NewAlpha as Double, Transition as UIViewAnimationTransition, Options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): This, like all the _TransitionWith_ methods, is a function very similar to the _Animate…_ methods. They all use a block animation too and the passed properties are almost identical. The differences are:
+**TransitionWithAlpha** (NewAlpha as Double, Transition as UIViewAnimationTransition, Options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): This, like all the _TransitionWith_ methods, is a function very similar to the _Animate…_ methods. They all use a block animation too and the passed properties are almost identical. The differences are:
 * You can use one of the _UIViewAnimationTransition_ enumeration values to make the view flip from one side to the other or use a curl up/down effect on it.
 * There is no Delay value, therefore the animation starts instantaneously.  
 
 Please refer to the _Animate_ methods for a description.  
 The other TransitionWith methods are:  
-**TransitionWithBounds** (newBounds as NSRect, transition as uiviewanimationtransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Bounds animation with transition.  
-**TransitionWithCenter** (NewCenter as NSPoint, Transition as UIViewAnimationTransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Center animation.  
-**TransitionWithColor** (newColor as iosLibColor, Transition As UIViewAnimationTransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Backgroundcolor animation.  
-**TransitionWithFrame** (newFrame as NSRect, Transition as uiviewanimationtransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Frame animation.  
-**TransitionWithTransform** (NewTransform as CGAffineTransform, Transition as uiviewanimationtransition, options as [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Transform animation.  
+**TransitionWithBounds** (newBounds as NSRect, transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Bounds animation with transition.  
+**TransitionWithCenter** (NewCenter as NSPoint, Transition as UIViewAnimationTransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Center animation.  
+**TransitionWithColor** (newColor as iosLibColor, Transition As UIViewAnimationTransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Backgroundcolor animation.  
+**TransitionWithFrame** (newFrame as NSRect, Transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Frame animation.  
+**TransitionWithTransform** (NewTransform as CGAffineTransform, Transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Transform animation.  
   
 **Translate** (DeltaX as Double, DeltaY as Double): Performs a CGAffineTransformTranslate operation on _Transform_, in other words, moves the visual appearance.  
   
-**ViewWithTag** (Tag As Integer) As iOSLibView: Returns the view you tagged with the matching _Tag_ property value.  
+**ViewWithTag** (Tag As Integer) As AppleView: Returns the view you tagged with the matching _Tag_ property value.  
 
 ## Shared Properties
 **EnableAnimations** As Boolean: If Set to False, following block animations will not be animated anymore.  
