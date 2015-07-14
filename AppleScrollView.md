@@ -1,8 +1,8 @@
 **Inherits from [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView)**  
 **Memory leak check: not yet done.**  
-**Status: incomplete.**
+**Status: complete.**
 
-This is an implementation of UIScrollView, a subclass of UIView that can contain a ContentView that is bigger than its own bounds which it can scroll and zoom.  
+This is an implementation of UIScrollView, a subclass of UIView that can contain a ContentView that is bigger than its own bounds which it can scroll and zoom. To make easy use of a Scrollview, instantiate the customcontrol **AppleScrollViewer** which is described here too: 
 
 ## Constructor
 **Constructor** (aFrame AS NSRect): Creates a new UIScrollView with the dimensions in aFrame. Adds two custom GestureRecognizers to itself to enabled double-tap in- and two-finger-tap out-zooming.  
@@ -97,3 +97,35 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **ZoomToRect** (ARect As NSRect / x, y, width, height as double; _opt._ Animated as Boolean = true): Zooms to the new rect if inside zoom parameters.  
    
+  
+## Events
+Besides the events available from its superclass AppleView, AppleScrollView features these events:  
+  
+**DidDecelerate**(): The contentview has stopped its scrolling motion.  
+  
+**DidDrag** (WillDecelerate As Boolean): The user stopped dragging the content. If WillDecelerate is True, the scroll motion will continue and fade. If False, is has stopped already.  
+  
+**DidEndZoom**(View As AppleView, Scale As Double): Fires when the Zoom gesture has completed. View is the portion of the content to scale and scale the new scalefactor.  
+  
+**DidScroll**(): That user has scrolled the content.  
+  
+**DidScrollToTop**(): Fires when the view was moved to top by a double-tap on the status bar.  
+  
+**DidZoom**(): The scrollview's zoomfactor changed.  
+  
+**DoubleTap**(_Gesture As AppleTapGestureRecognizer on AppleScrollViewer control_): The user doubletapped the view.  
+  
+**ScrollingEnded**(): The content scrolling animation finished.  
+  
+**TwoFingerTap**(_Gesture As AppleTapGestureRecognizer on AppleScrollViewer control_): The user made a two-finger-tap on the view.   
+  
+**WillDecelerate**(): The user started a scroll and his finger has left the view now which starts decelerating.  
+  
+**WillDrag**(): The scroll view is about to start scrolling its content.  
+  
+**WillEndDrag (Velocity As NSPoint / xojo.core.point, TargetContentOffset As NSPoint / xojo.Core.Point): The user finished scrolling the control. The control has a speed vector of velocity and is estimated to come to a rest at TargetContentOffset away from its 0 position.  
+  
+**WillScrollToTop**(): The user doubletapped of the status bar and the content will now scroll to the top.  
+  
+**WillZoom** (View As AppleView): The scrollview is about to zoom. View is simply its contentView.  
+  
