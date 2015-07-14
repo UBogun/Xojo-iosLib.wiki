@@ -123,7 +123,7 @@ Besides the events available from its superclass AppleView, AppleScrollView feat
   
 **WillDrag**(): The scroll view is about to start scrolling its content.  
   
-**WillEndDrag (Velocity As NSPoint / xojo.core.point, TargetContentOffset As NSPoint / xojo.Core.Point): The user finished scrolling the control. The control has a speed vector of velocity and is estimated to come to a rest at TargetContentOffset away from its 0 position.  
+**WillEndDrag** (Velocity As NSPoint / xojo.core.point, TargetContentOffset As NSPoint / xojo.Core.Point): The user finished scrolling the control. The control has a speed vector of velocity and is estimated to come to a rest at TargetContentOffset away from its 0 position.  
   
 **WillScrollToTop**(): The user doubletapped of the status bar and the content will now scroll to the top.  
   
