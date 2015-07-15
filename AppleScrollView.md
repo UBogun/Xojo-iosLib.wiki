@@ -2,7 +2,8 @@
 **Memory leak check: not yet done.**  
 **Status: complete.**
 
-This is an implementation of UIScrollView, a subclass of UIView that can contain a ContentView that is bigger than its own bounds which it can scroll and zoom. To make easy use of a Scrollview, instantiate the customcontrol **AppleScrollViewer** which is described here too: 
+This is an implementation of UIScrollView, a subclass of UIView that can contain a ContentView that is bigger than its own bounds which it can scroll and zoom. To make easy use of a Scrollview, instantiate the customcontrol **AppleScrollViewer** which is described here too. In addition to being a simple scroll/zoomview, AppleScrollViewer features a SetMultiViewScrollContent custom method too which enables you to use it for displaying vertically scrolling user interfaces.  
+  
 
 ## Constructor
 **Constructor** (aFrame AS NSRect): Creates a new UIScrollView with the dimensions in aFrame. Adds two custom GestureRecognizers to itself to enable double-tap in- and two-finger-tap out-zooming.  
@@ -89,6 +90,8 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview. _AppleScrollViewer convenience method for contentOffset/AnimateContentOffset._  
   
+**SetMultiViewScrollContent** (ParamArray Views() As iOSView): Builds one scrollContent from the different view instances vertically stacked and sets some parameters to enable smooth vertical pages scrolling.
+  
 **SetScrollIndicatorInsets** (Top, Left, bottom, right as double): Sets the distance the scroll indicators are inset from the edge of the scroll view.. _AppleScrollViewer convenience method for scrollIndicatorInsets._  
 
 **ScrollToRect** (Rect As NSRect / X, Y, W, H As Double (AppleScrollViewer): Animates the visible content to the defined rect if within the zoom parameters.  
@@ -114,6 +117,8 @@ Besides the events available from its superclass AppleView, AppleScrollView feat
 **DidZoom**(): The scrollview's zoomfactor changed.  
   
 **DoubleTap**(_Gesture As AppleTapGestureRecognizer on AppleScrollViewer control_): The user doubletapped the view.  
+  
+**OrientationChanged**(): A synthesized event firing when the view's frame changes which is the case when the user changes the orientation of the device.  
   
 **ScrollingEnded**(): The content scrolling animation finished.  
   
