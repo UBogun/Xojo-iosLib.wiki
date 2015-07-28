@@ -1,0 +1,42 @@
+**Inherits from [AppleImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImage)**  
+**Memory leak check: not yet done.**  
+**Status: .**
+
+This is an implementation of UIImage, the iOS high-level class for handling and displaying images. iOS uses different kinds of image objects throughout its framework; most of them can be converted via UIImage. Xojo's iOSImage class *is* basically a UIImage, only you will not find all of its features in the Xojo class.  
+_Please note that like iOSImage AppleImage is an unmutable class._  
+
+## Constructor
+**Constructor** (anImage as iOSImage): Creates a new AppleImage from an iOSImage (or rather only takes its handle to allow all features; see above).  
+  
+**Constructor** (anImage AS AppleCGImage, _opt._ Scale As Double, _opt._ Orientation As UIImageOrientation = UIImageOrientation.Normal): Creates a new AppleImage from a CGImage, optionally scaled and rotated.  
+  
+**Constructor** (anImage AS AppleCIImage, _opt._ Scale As Double, _opt._ Orientation As UIImageOrientation = UIImageOrientation.Normal): Creates a new AppleImage from a CIImage, optionally scaled and rotated.  
+  
+**Constructor** (ImageName As CFStringRef): Creates an AppleImage from the system image cache or from the app's bundle.  
+  
+**Constructor** (ImagePath As FolderItem): Creates an AppleImage from the file. _This image will not be added to the system image cache. If you only need to use an image on one place in your app, you should use this constructor._    
+  
+  
+## Properties
+**Height** As Double (read-only): Convenience property for _Size.Height_  
+  
+**Scale** As Double (read-only): The scale factor of the image.  
+  
+**Size** As NSSize (read-only): The size of the image, taking _Orientation_ into account. 
+  
+**toCGImage** As [AppleCGImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGImage) (read-only): The CGImage representation of the AppleImage. NIL if the image was created from a CIImage.    
+  
+**toCIImage** As [AppleCIImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCIImage) (read-only): The CIImage representation of the AppleImage. NIL if the image was created from a CGImage.   
+  
+**toIOSImage** As iOSImage (read-only): Converts the image to a Xojo iOSImage.    
+  
+**Width** As Double (read-only): Convenience property for _Size.Width_  
+  
+  
+## Methods
+**ResizableImage** (Insets As UICapInsets)As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. _This is an ideal method for creating custom button images and similar things._    
+  
+**Resize** (aRect As NSRect) As AppleImage: Returns a new, proportionally scaled image from the current one that fits into aFrame.  
+  
+**Resize** (Factor As Double) As AppleImage: Returns a new, proportionally scaled image from the current one scaled by the factor you define.     
+  
