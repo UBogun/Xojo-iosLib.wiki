@@ -14,7 +14,7 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 **Constructor** (ImageName As CFStringRef): Creates an AppleImage from the system image cache or from the app's bundle.  
   
-**Constructor** (ImagePath As FolderItem): Creates an AppleImage from the file. _This image will not be added to the system image cache. If you only need to use an image on one place in your app, you should use this constructor._    
+**Constructor** (ImagePath As FolderItem): Creates an AppleImage from the file. _This image will not be added to the system image cache. If you only need to use an image on one place in your app, you should use this constructor to lower memory consumption._    
   
   
 ## Properties
