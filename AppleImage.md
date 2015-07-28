@@ -7,6 +7,8 @@ _Please note that like iOSImage AppleImage is an unmutable class._
 
 ## Constructor
 **Constructor** (anImage as iOSImage): Creates a new AppleImage from an iOSImage (or rather only takes its handle to allow all features; see above).  
+
+**Constructor** (ImageData as AppleData, _opt._ Scale As Double): Creates a new AppleImage from image data, optionally interpreting the scale factor supplied.    
   
 **Constructor** (anImage AS AppleCGImage, _opt._ Scale As Double, _opt._ Orientation As UIImageOrientation = UIImageOrientation.Normal): Creates a new AppleImage from a CGImage, optionally scaled and rotated.  
   
@@ -18,6 +20,8 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
   
 ## Properties
+**AlignmentRectInsets** As UIEdgeInsets (read-only): The alignment rect insets of the image. _See SetAlignmentRectInsets_  
+  
 **Height** As Double (read-only): Convenience property for _Size.Height_  
   
 **Scale** As Double (read-only): The scale factor of the image.  
@@ -34,9 +38,11 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
   
 ## Methods
-**ResizableImage** (Insets As UICapInsets)As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. _This is an ideal method for creating custom button images and similar things._    
+**ResizableImage** (Insets As UICapInsets) As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. _This is an ideal method for creating custom button images and similar things._    
   
 **Resize** (aRect As NSRect) As AppleImage: Returns a new, proportionally scaled image from the current one that fits into aFrame.  
   
 **Resize** (Factor As Double) As AppleImage: Returns a new, proportionally scaled image from the current one scaled by the factor you define.     
+  
+**SetAlignmentRect** (Insets As UICapInsets) As AppleImage: Returns a copy of the current image with the new alignment rect insets. With these, you can fine-tune the positioning of an image. If for example you have a 20 x 20 points sized image with a shine effect of 2 points, you can set the alignment rect to 2,2,16,16 to define the underlying original image.  
   
