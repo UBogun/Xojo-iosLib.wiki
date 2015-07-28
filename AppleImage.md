@@ -16,11 +16,13 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 **Constructor** (ImageName As CFStringRef): Creates an AppleImage from the system image cache or from the app's bundle.  
   
+**Constructor** (ImageName As CFStringRef, Duration As Double): Creates an animated AppleImage with an interval time of _Duration_ second between the images by loading a sequence of images numbered consecutively from 0 to max. 1024. All images should share the same size and scale. _ImageName_ can be a full path too.      
+  
 **Constructor** (ImagePath As FolderItem): Creates an AppleImage from the file. _This image will not be added to the system image cache. If you only need to use an image on one place in your app, you should use this constructor to lower memory consumption._    
   
   
 ## Properties
-**AlignmentRectInsets** As UIEdgeInsets (read-only): The alignment rect insets of the image. _See SetAlignmentRectInsets_  
+**AlignmentRectInsets** As UIEdgeInsets (read-only): The alignment rect insets of the image. _See SetAlignmentRect_  
   
 **Height** As Double (read-only): Convenience property for _Size.Height_  
   
