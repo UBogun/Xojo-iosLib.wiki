@@ -30,7 +30,7 @@ _Please note that like iOSImage AppleImage is an immutable class._
   
 **Height** As Double (read-only): Convenience property for _Size.Height_  
   
-**ImageAsset* As [AppleImageAsset](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImageAsset) (read-only): Returns the ImageAsset of the image if it belongs to one. Else NIL.  
+**ImageAsset* As [AppleImageAsset](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImageAsset) (read-only): Returns the ImageAsset of the image if it belongs to one. Else NIL.  **iOS 8 and above only!**   
   
 **ImageOrientation** As UIImageOrientation (read-only): Lets you examine image's metadata that may influence the orientation the image is drawn. See [UIImageOrientation](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIImage_Class/#//apple_ref/doc/c_ref/UIImageOrientation) for examples on what the values mean.  
   
@@ -51,6 +51,8 @@ _Please note that like iOSImage AppleImage is an immutable class._
 **toCIImage** As [AppleCIImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCIImage) (read-only): The CIImage representation of the AppleImage. NIL if the image was created from a CGImage.   
   
 **toIOSImage** As iOSImage (read-only): Converts the image to a Xojo iOSImage.    
+  
+**TraitCollection** As AppleTraitCollection (read-only): The trait collection the image belongs to if any. **iOS 8 and above only!**   
   
 **Width** As Double (read-only): Convenience property for _Size.Width_  
   
