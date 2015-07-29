@@ -36,6 +36,8 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 **PNGData** As AppleData (read-only): Returns the image as an AppleData object containing the PNG representation.  
   
+**RenderingMode** As UIImageRenderingMode (read-only): the image's rendering mode. _see SetRenderingMode_ method.  
+  
 **ResizingMode** As UIImageResizingMode (read-only): The way the image is scaled if told to do so, namely by tiling or by stretching it.  
   
 **Scale** As Double (read-only): The scale factor of the image.  
