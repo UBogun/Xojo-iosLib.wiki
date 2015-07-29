@@ -44,7 +44,7 @@ _Please note that like iOSImage AppleImage is an immutable class._
   
 **Scale** As Double (read-only): The scale factor of the image.  
   
-**Size** As NSSize (read-only): The size of the image, taking _Orientation_ into account. 
+**Size** As NSSize (read-only): The size of the image, taking _ImageOrientation_ into account. 
   
 **toCGImage** As [AppleCGImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGImage) (read-only): The CGImage representation of the AppleImage. NIL if the image was created from a CIImage.    
   
