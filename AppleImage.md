@@ -28,7 +28,11 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 **ImageOrientation** As UIImageOrientation (read-only): Lets you examine image's metadata that may influence the orientation the image is drawn. See [UIImageOrientation](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIImage_Class/#//apple_ref/doc/c_ref/UIImageOrientation) for examples on what the values mean.  
   
+**Images** As AppleArray of AppleImages (read-only): Returns all animation phase images for an animated image. Else NIL.  
+  
 **PNGData** As AppleData (read-only): Returns the image as an AppleData object containing the PNG representation.  
+  
+**ResizingMode** As UIImageResizingMode (read-only): The way the image is scaled if told to do so, namely by tiling or by stretching it.  
   
 **Scale** As Double (read-only): The scale factor of the image.  
   
