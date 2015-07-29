@@ -53,3 +53,5 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 ##Shared Methods
 **AnimatedImage** (imagename as cfstringref, duration as double) As AppleImage: Creates an animated AppleImage with an interval time of _Duration_ second between the images by loading a sequence of images numbered consecutively from 0 to max. 1024. All images should share the same size and scale. _ImageName_ can be a full path too. 
+
+**AnimatedImage** (Images As AppleArray, duration as double) As AppleImage:  Creates an animated AppleImage from an array of UIImages with an interval time of _Duration_ second between the images. All images should share the same size and scale.  
