@@ -100,7 +100,7 @@ _You can override this method to forward a meaningful object (a dictionary maybe
   
 **FromIOSImage** (Image As iOSImage) As AppleImage: Convenience method for the constructor (iOSImage).  
   
-**Events**
+## Events
 **PhotoSaved** (context as ptr): Fires when a WriteToPhotoAlbum call was successful. _Context_ can be set in a custom WriteToPhotoAlbum method you'd have to create.  
   
 **PhotoSaveError** (Error As AppleError, Context As Ptr): As above but in case of a save error. 
