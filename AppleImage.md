@@ -26,7 +26,7 @@ _Please note that like iOSImage AppleImage is an immutable class._
   
 **Duration** As Double (read-only): The time in seconds between two animation images for an animated image.  
   
-**FlipsInRightToLeftLayout** As Boolean (read-only): If true, the image flips automatically in a layout using right to left direction. **iOS 9 and upwards only!**    
+**FlipsInRightToLeftLayout** As Boolean (read-only): If true, the image flips automatically in a layout using right to left direction. **iOS 9 and above only!**    
   
 **Height** As Double (read-only): Convenience property for _Size.Height_  
   
@@ -69,7 +69,7 @@ _Please note that all draw methods work on the current AppleCGContext (aka iosGr
   
 ***
 
-**FlipHorizontal**() As AppleImage: Returns a copy of the image horizontally flipped (useful if you use right to left layout direction). **iOS 9 and upwards only!**  
+**FlipHorizontal**() As AppleImage: Returns a copy of the image horizontally flipped (useful if you use right to left layout direction). **iOS 9 and above only!**  
   
 **JPEGData** (compressionQuality As Double) As AppleData: Returns the image as an AppleData object containing the image's JPEG representation with a compression quality between 0 and 1 or NIL if there was an error.  
 
