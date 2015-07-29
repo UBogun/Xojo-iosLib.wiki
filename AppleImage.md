@@ -14,9 +14,7 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 **Constructor** (anImage AS AppleCIImage, _opt._ Scale As Double, _opt._ Orientation As UIImageOrientation = UIImageOrientation.Normal): Creates a new AppleImage from a CIImage, optionally scaled and rotated.  
   
-**Constructor** (ImageName As CFStringRef): Creates an AppleImage from the system image cache or from the app's bundle.  
-  
-**Constructor** (ImageName As CFStringRef, Duration As Double): Creates an animated AppleImage with an interval time of _Duration_ second between the images by loading a sequence of images numbered consecutively from 0 to max. 1024. All images should share the same size and scale. _ImageName_ can be a full path too.      
+**Constructor** (ImageName As CFStringRef): Creates an AppleImage from the system image cache or from the app's bundle.       
   
 **Constructor** (ImagePath As FolderItem): Creates an AppleImage from the file. _This image will not be added to the system image cache. If you only need to use an image on one place in your app, you should use this constructor to lower memory consumption._    
   
@@ -52,3 +50,6 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 **SetAlignmentRect** (Insets As UICapInsets) As AppleImage: Returns a copy of the current image with the new alignment rect insets. With these, you can fine-tune the positioning of an image. If for example you have a 20 x 20 points sized image with a shine effect of 2 points, you can set the alignment rect to 2,2,16,16 to define the underlying original image.  
   
+  
+##Shared Methods
+**AnimatedImage** (imagename as cfstringref, duration as double) As AppleImage: Creates an animated AppleImage with an interval time of _Duration_ second between the images by loading a sequence of images numbered consecutively from 0 to max. 1024. All images should share the same size and scale. _ImageName_ can be a full path too. 
