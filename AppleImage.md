@@ -5,7 +5,7 @@
 This is an implementation of UIImage, the iOS high-level class for handling and displaying images. iOS uses different kinds of image objects throughout its framework; most of them can be converted via UIImage. Xojo's iOSImage class *is* basically a UIImage, only you will not find all of its features in the Xojo class.  
 _Please note that like iOSImage AppleImage is an unmutable class._  
 
-## Constructor
+## Constructors
 **Constructor** (anImage as iOSImage): Creates a new AppleImage from an iOSImage (or rather only takes its handle to allow all features; see above).  
 
 **Constructor** (ImageData as AppleData, _opt._ Scale As Double): Creates a new AppleImage from image data, optionally interpreting the scale factor supplied.    
@@ -55,3 +55,8 @@ _Please note that like iOSImage AppleImage is an unmutable class._
 **AnimatedImage** (imagename as cfstringref, duration as double) As AppleImage: Creates an animated AppleImage with an interval time of _Duration_ second between the images by loading a sequence of images numbered consecutively from 0 to max. 1024. All images should share the same size and scale. _ImageName_ can be a full path too. 
 
 **AnimatedImage** (Images As AppleArray, duration as double) As AppleImage:  Creates an animated AppleImage from an array of UIImages with an interval time of _Duration_ second between the images. All images should share the same size and scale.  
+  
+**AnimatedStretchedResizableImage** (imagename as cfstringref, capInsets as UIEdgeInsets, duration as double) As AppleImage: Like the first AnimatedImage method, but creates an animated image with cap insets whose interior will be stretched.    
+  
+**AnimatedTiledResizableImage** (imagename as cfstringref, capInsets as UIEdgeInsets, duration as double) As AppleImage: Like the first AnimatedImage method, but creates an animated image with cap insets whose interior will be tiled.  
+  
