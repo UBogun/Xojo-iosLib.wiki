@@ -22,6 +22,8 @@ _Please note that like iOSImage AppleImage is an unmutable class._
 ## Properties
 **AlignmentRectInsets** As UIEdgeInsets (read-only): The alignment rect insets of the image. _See SetAlignmentRect_  
   
+**Duration** As Double: The time in seconds between two animation images for an animated image.  
+  
 **FlipsInRightToLeftLayout** As Boolean (read-only): If true, the image flips automatically in a layout using right to left direction. **iOS 9 and upwards only!**    
   
 **Height** As Double (read-only): Convenience property for _Size.Height_  
