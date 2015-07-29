@@ -86,6 +86,7 @@ _Please note that all draw methods work on the current AppleCGContext (aka iosGr
 **SetRenderingMode** (RenderingMode As UIImageRenderingMode) As AppleImage: Returns a copy of the image with a selected rendering mode. _With this feature it is possible to tell the system to always use the original image or always treat it as a template image._    
   
 **WriteToPhotoAlbum**(): Tries to save the image to the cameraroll or saved photo album. Creates an iOSLibImageDelegate object that will inform the image about the result of the save, raising an event. _I would be grateful for a thorough test on this method. I am uncertain i I would have to create a Retain Dictionary for the delegate. In tests it seemed to work._  
+_You can override this method to forward a meaningful object (a dictionary maybe) to the receiver of the delegate – it doesn't have to be an AppleImage._  
   
   
 ##Shared Methods
@@ -97,3 +98,8 @@ _Please note that all draw methods work on the current AppleCGContext (aka iosGr
   
 **AnimatedTiledResizableImage** (imagename as cfstringref, capInsets as UIEdgeInsets, duration as double) As AppleImage: Like the first AnimatedImage method, but creates an animated image with cap insets whose interior will be tiled.  
   
+  
+**Events**
+**PhotoSaved** (context as ptr): Fires when a WriteToPhotoAlbum call was successful. _Context_ can be set in a custom WriteToPhotoAlbum method you'd have to create.  
+  
+**PhotoSaveError** (Error As AppleError, Context As Ptr): As above but in case of a save error. 
