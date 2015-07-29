@@ -1,4 +1,4 @@
-**Inherits from [AppleImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImage)**  
+**Inherits from [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject)**  
 **Memory leak check: not yet done.**  
 **Status: .**
 
@@ -29,6 +29,8 @@ _Please note that like iOSImage AppleImage is an immutable class._
 **FlipsInRightToLeftLayout** As Boolean (read-only): If true, the image flips automatically in a layout using right to left direction. **iOS 9 and upwards only!**    
   
 **Height** As Double (read-only): Convenience property for _Size.Height_  
+  
+**ImageAsset* As [AppleImageAsset](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImageAsset) (read-only): Returns the ImageAsset of the image if it belongs to one. Else NIL.  
   
 **ImageOrientation** As UIImageOrientation (read-only): Lets you examine image's metadata that may influence the orientation the image is drawn. See [UIImageOrientation](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIImage_Class/#//apple_ref/doc/c_ref/UIImageOrientation) for examples on what the values mean.  
   
