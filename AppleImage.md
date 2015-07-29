@@ -8,7 +8,7 @@ _Please note that like iOSImage AppleImage is an immutable class._
 ## Constructors
 **Constructor** (anImage as iOSImage): Creates a new AppleImage from an iOSImage (or rather only takes its handle to allow all features; see above).  
 
-**Constructor** (ImageData as AppleData, _opt._ Scale As Double): Creates a new AppleImage from image data, optionally interpreting the scale factor supplied. _see [UIImage Class Reference](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIImage_Class/#//apple_ref/doc/) for supported image formats.     
+**Constructor** (ImageData as AppleData, _opt._ Scale As Double): Creates a new AppleImage from image data, optionally interpreting the scale factor supplied. _see [UIImage Class Reference](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIImage_Class/#//apple_ref/doc/) for supported image formats._     
   
 **Constructor** (anImage AS AppleCGImage, _opt._ Scale As Double, _opt._ Orientation As UIImageOrientation = UIImageOrientation.Normal): Creates a new AppleImage from a CGImage, optionally scaled and rotated.  
   
