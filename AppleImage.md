@@ -98,6 +98,7 @@ _You can override this method to forward a meaningful object (a dictionary maybe
   
 **AnimatedTiledResizableImage** (imagename as cfstringref, capInsets as UIEdgeInsets, duration as double) As AppleImage: Like the first AnimatedImage method, but creates an animated image with cap insets whose interior will be tiled.  
   
+**FromIOSImage** (Image As iOSImage) As AppleImage: Convenience method for the constructor (iOSImage).  
   
 **Events**
 **PhotoSaved** (context as ptr): Fires when a WriteToPhotoAlbum call was successful. _Context_ can be set in a custom WriteToPhotoAlbum method you'd have to create.  
