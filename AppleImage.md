@@ -52,6 +52,8 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 **SetAlignmentRect** (Insets As UICapInsets) As AppleImage: Returns a copy of the current image with the new alignment rect insets. With these, you can fine-tune the positioning of an image. If for example you have a 20 x 20 points sized image with a shine effect of 2 points, you can set the alignment rect to 2,2,16,16 to define the underlying original image.  
   
+**SetRenderingMode** (RenderingMode As UIImageRenderingMode) As AppleImage: Returns a copy of the image with a selected rendering mode. _With this feature it is possible to tell the system to always use the original image or always treat it as a template image._  
+  
   
 ##Shared Methods
 **AnimatedImage** (imagename as cfstringref, duration as double) As AppleImage: Creates an animated AppleImage with an interval time of _Duration_ second between the images by loading a sequence of images numbered consecutively from 0 to max. 1024. All images should share the same size and scale. _ImageName_ can be a full path too. 
