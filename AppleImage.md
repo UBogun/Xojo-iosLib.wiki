@@ -16,7 +16,7 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 **Constructor** (ImageName As CFStringRef): Creates an AppleImage from the system image cache or from the app's bundle.       
   
-**Constructor** (ImagePath As FolderItem): Creates an AppleImage from the file. _This image will not be added to the system image cache. If you only need to use an image on one place in your app, you should use this constructor to lower memory consumption._    
+**Constructor** (ImagePath As FolderItem): Creates an AppleImage from the file. _This image will not be added to the system image cache. If you only need to use an image in one place in your app, you should use this constructor to lower memory consumption._    
   
   
 ## Properties
@@ -40,6 +40,8 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
   
 ## Methods
+**FlipHorizontal**() As AppleImage: Returns a copy of the image horizontally flipped (useful if you use right to left layout direction). **iOS 9 and upwards only!**  
+  
 **JPEGData** (compressionQuality As Double) As AppleData: Returns the image as an AppleData object containing the image's JPEG representation with a compression quality between 0 and 1 or NIL if there was an error.  
 
 **ResizableStretchedImage** (Insets As UICapInsets) As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. Its interior will be stretched. _This is an ideal method for creating custom button images and similar things._    
