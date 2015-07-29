@@ -42,7 +42,9 @@ _Please note that like iOSImage AppleImage is an unmutable class._
 ## Methods
 **JPEGData** (compressionQuality As Double) As AppleData: Returns the image as an AppleData object containing the image's JPEG representation with a compression quality between 0 and 1 or NIL if there was an error.  
 
-**ResizableImage** (Insets As UICapInsets) As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. _This is an ideal method for creating custom button images and similar things._    
+**ResizableStretchedImage** (Insets As UICapInsets) As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. Its interior will be stretched. _This is an ideal method for creating custom button images and similar things._    
+  
+**ResizableTiledImage** (Insets As UICapInsets) As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. Its interior will be tiled. _This is an ideal method for creating custom button images and similar things._    
   
 **Resize** (aRect As NSRect) As AppleImage: Returns a new, proportionally scaled image from the current one that fits into aFrame.  
   
