@@ -1,6 +1,6 @@
 **Inherits from [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject)**  
 **Memory leak check: not yet done.**  
-**Status: complete**
+**Status: complete**  
 **iOS 8 and above only!**
 
 A trait collection describes the interface design in an app – display scale, orientation and interface idiom. It helps Views to react on orientation changes, but only from iOS 8 on. See [UITraitCollection / Apple Docs](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UITraitCollection_ClassReference/index.html#//apple_ref/swift/cl/c:objc(cs)UITraitCollection).  
