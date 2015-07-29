@@ -54,6 +54,11 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
   
 ## Methods
+**Note on draw methods**  
+_Please note that all draw methods work on the current AppleCGContext (aka iosGraphics object). You cannot use them for drawing on the screen without a valid current context._  
+  
+**DrawAtPoint** (Point As NSPoint): Draws the image at the current context's _Point_ position.  
+  
 **FlipHorizontal**() As AppleImage: Returns a copy of the image horizontally flipped (useful if you use right to left layout direction). **iOS 9 and upwards only!**  
   
 **JPEGData** (compressionQuality As Double) As AppleData: Returns the image as an AppleData object containing the image's JPEG representation with a compression quality between 0 and 1 or NIL if there was an error.  
