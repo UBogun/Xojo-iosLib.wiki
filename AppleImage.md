@@ -24,6 +24,8 @@ _Please note that like iOSImage AppleImage is an unmutable class._
   
 **Height** As Double (read-only): Convenience property for _Size.Height_  
   
+**ImageOrientation** As UIImageOrientation (read-only): Lets you examine image's metadata that may influence the orientation the image is drawn. See [UIImageOrientation](https://developer.apple.com/library/prerelease/ios/documentation/UIKit/Reference/UIImage_Class/#//apple_ref/doc/c_ref/UIImageOrientation) for examples on what the values mean.  
+  
 **PNGData** As AppleData (read-only): Returns the image as an AppleData object containing the PNG representation.  
   
 **Scale** As Double (read-only): The scale factor of the image.  
