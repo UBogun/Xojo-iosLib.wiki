@@ -90,9 +90,9 @@ Usually you will not use the AppleSearchBar object for itself in your projects b
 
 **TextDidBeginEditing**(): The user started to edit the searchfield.  
   
-**TextDidChange (SearchText As Text): That's the new content of the searchfield.  
+**TextDidChange** (SearchText As Text): That's the new content of the searchfield.  
   
-**TextDidEndEditing(): Finished editing the searchfield. 
+**TextDidEndEditing**(): Finished editing the searchfield. 
   
 ###The following events fire only on the custom control AppleSearchBarControl and if _ConfirmChangesInEvents_ is true. They expect a return value – true to process, false to ignore the usual action.  
 **ShouldBeginEditing**() As Boolean: The user wants to edit.  
