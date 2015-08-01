@@ -1,7 +1,11 @@
-This is a module holding constants and external methods for Foundation and CoreFoundation calls. It is used internally by iOSLib classes.  
+This is a module holding constants and external methods for low-level Objective C methods. It is used internally by many iOSLib classes 
 
 Many of the external methods are currently unused but will come into use once this library grows. It is a direct copy of a MacOSX library and the methods need to be checked for existence in iOS yet. Further documentation will follow.  
   
+## Classes
+* AppleObject
+* AppleURLSession (Optional, can be removed from the project without problems for the rest of the lib)
+
 ## Public Properties
 **IntegerSize** As UInteger (read-only): Returns the size of an Integer in Bytes – 4 on a 32bit and 8 on a 64bit system.  
   
