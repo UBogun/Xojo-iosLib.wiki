@@ -1,4 +1,4 @@
-**Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
+**Inherits from [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject)**  
 **Memory leak check: not yet done**  
 **Status: Very incomplete**
 
@@ -15,6 +15,10 @@ _iOSLibArray is interchangeable with **iOSLibCFArray**_
 **Count** As UInteger (read-only): The number of items the array contains.  
   
 ## Methods
+**ContainsObject** (AnObject As AppleGeneralObject) As Boolean: Returns True if the array contains the object.  
+  
+**ContainsText** (SearchText As CFStringRef) As Boolean: True if the array contains the text as one element.  
+  
 **ObjectAtIndex** (Index As UInteger) As iOSLibObject: Returns the object at array position Index as iOSLibObject.  
   
 **PtrAtIndex** (Index As UInteger) As Ptr: The same as above but returns a Ptr.  
