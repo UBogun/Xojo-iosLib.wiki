@@ -78,5 +78,38 @@ This is an implementation of NSObject, the core class of objects in iOS. In most
   
 **PerformSelectorInBackground** (aSelector As Ptr / CFStringRef, opt. anObject As AppleObject): Calls an instance method on a background thread. Has no return value.  
   
-
+**Release**(): Lowers the object's _RetainCount_ by 1. You will usually not call this method. It is needed for the instance's destructor to avoid memory leaks.  
   
+**RespondsToSelector** (Selector As Ptr / CFStringRef) As Boolean: Returns True if the object knows to handle the selector; in other words, has this method.  
+  
+**Retain**(): Increases the object's _RetainCount_ by 1. _Do not mess with this method unless you know what you are doing. You might cause memory leaks._  
+  
+**SetCGAffineTransformForKey** (Key As CFStringRef, Value As CGAffineTransform): Part of Apple's Key value coding. Allows you to set an object property with a known name that has a CGAffineTransform value.  
+  
+**SetNilValueForKey** (Key As CFStringRef): Again part of KVC. Use this to set a object property to NIL.  
+  
+**SetValueForKey** (Key As CFStringRef, Value As AppleGeneralObject): As above, but now for any AppleGeneralObject as parameter.  
+  
+**SetValueForKeyPath** (Key As CFStringRef, Value As AppleGeneralObject): As above, but now for a keyPath, which means the dot-separated hierarchy of the property.  
+  
+**SuperClassMethodImplementation** (ASelector As Ptr / CFStringRef) As Ptr: Returns the Superclass' implementation of a selector. _Seems to be 32bit only, caused problems on 64bit builds!_  
+  
+**ValueForKey** (Key As CFStringRef) As Ptr: Part of Key Value Coding again. Returns a ptr for a key which you can transform to the class it should be by using the _MakeFromPtr_ shared method of the class.  
+  
+**ValueForKeyPath** (KeyPath As CFStringRef): As above, but for a full key path.  
+  
+**ValueKeyDictionary** (Keys As AppleArray Of CFStringRef) As AppleDictionary: Returns a dictionary for all the keys you defined in the array.  
+  
+  
+##Shared Properties
+**ClassAvailable** As Boolean (read-only): Useful for subclasses which are not included in all of the supported iOS versions. Returns true if the class exists on the device, which means, the iOS version supports the class.  
+  
+**ClassPtr** As Ptr: The custom or iOS system class ptr for the class.  
+  
+  
+##Shared Methods
+**Alloc** (AClass As Ptr) As Ptr: Used to allocate memory for an object. _If you do not create your own declared classes, you will not need this method._  
+  
+**AppearanceWhenContainedIn** (ParamArray Classes() As Ptr) As AppleObject: Useful for view subclasses. Returns the appearance object which you can modify that is only valid if the object is contained in of the classes you defined. **Deprecated in iOS 9!**  
+  
+ 
