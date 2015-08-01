@@ -10,10 +10,16 @@ It currently contains the API calls for CATransform3D structures. For a definiti
  * AppleCATextLayer
  * AppleCAEmitterLayer
  * AppleCAGradientLayer
-* AppleCAAnimation
+* [AppleCAAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCAAnimation): CAAnimation, the base class for CoreAnimations. Not useful by itself. 
+ * [AppleCAAnimationGroup](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAAnimationGroup): Implementation of CAAnimationGroup, a class to collect several CoreAnimations into one.
 * AppleCAMediaTimingObject
 * AppleCAMediaTimingFunction
 
+ 
+
+* [iOSLibCABasicAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCABasicAnimation): Implementation of CABasicAnimation, a CoreAnimation class for animating CALayer properties.
+* [iOSLibCAPropertyAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAPropertyAnimation): A subclass of CAAnimation which is itself the subclass for the Core Animations you will be able to use.
+* [iOSLibCAMediaTimingFunction](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAMediaTimingFunction): Implementation of CAMediaTimingFunction, a helper class for Core Animations.
   
 ## Stuctures
 **CATransform3D** is a transformation matrix that is used for calculating optical transformations in 3D space on CALayers. When it is assigned to the _Transform_ property of a CALayer/iOSLibCALayer, the matrix is taken for calculations like scale, rotation or translation that is applied to the display before the content is drawn on screen.
