@@ -30,7 +30,6 @@ iOSLib currently features:
 * [iOSLibCAAnimationGroup](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAAnimationGroup): Implementation of CAAnimationGroup, a class to collect several CoreAnimations into one.
 * [iOSLibCABasicAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCABasicAnimation): Implementation of CABasicAnimation, a CoreAnimation class for animating CALayer properties.
 * [iOSLibCAPropertyAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAPropertyAnimation): A subclass of CAAnimation which is itself the subclass for the Core Animations you will be able to use.
-* [iOSLibCALayer](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCALayer): Implementation of CALayer, the CoreAnimationLayer behind each view.  
 * [iOSLibCAMediaTimingFunction](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAMediaTimingFunction): Implementation of CAMediaTimingFunction, a helper class for Core Animations.
 * [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.  
 * [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder): An implementation of UIResponder, base class of objects reacting to user input.
