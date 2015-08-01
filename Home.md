@@ -36,7 +36,6 @@ iOSLib currently features:
 * [iOSLibCGColorSpace](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCGColorSpace): Implementation of CGColorSpace.
 * [iOSLibColor](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibColor): An implementation of UIColor, the iOS native color class.
 * [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.  
-* [iOSLibMutableArray](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibMutableArray): Implementation of NSMutableArray.
 * [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder): An implementation of UIResponder, base class of objects reacting to user input.
 * [iOSLibView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibView): An implementation of UIView, the base class of visible objects in iOS. Features animations and layer possibilities.  
 * [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption): A helper class for iOSLibView animations.  
