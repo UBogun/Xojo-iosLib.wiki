@@ -7,6 +7,7 @@ Many of the external methods are currently unused but will come into use once th
 
 ***
 * [AppleArray](https://github.com/UBogun/Xojo-iosLib/wiki/AppleArray): Implementation of NSArray, the immutable iOS class for arrays.  
+ * [AppleMutableArray](https://github.com/UBogun/Xojo-iosLib/wiki/AppleMutableArray): Implementation of NSMutableArray.
   
 * AppleURLSession (Optional, can be removed from the project without problems for the rest of the lib)
 
