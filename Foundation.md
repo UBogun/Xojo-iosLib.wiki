@@ -8,9 +8,27 @@ Many of the external methods are currently unused but will come into use once th
 ***
 * [AppleArray](https://github.com/UBogun/Xojo-iosLib/wiki/AppleArray): Implementation of NSArray, the immutable iOS class for arrays.  
  * [AppleMutableArray](https://github.com/UBogun/Xojo-iosLib/wiki/AppleMutableArray): Implementation of NSMutableArray.
-  
+* AppleData
+ * AppleMutableData
+* AppleDictionary
+ * AppleMutableDictionary
+* AppleError
+* AppleInvocation
+* AppleMethodSignature
+* AppleMethodDescription
+* AppleNumber
+* AppleNotification
+* AppleNotificationCenter
+* AppleNotificationCenterWithInterface
+* AppleOperationQueue
+* AppleProtocol
+* AppleStringDrawingContext
+* AppleStringDrawingOptions
+* AppleURL
+* AppleURLRequest
 * AppleURLSession (Optional, can be removed from the project without problems for the rest of the lib)
-
+* AppleValue  
+  
 ## Public Properties
 **IntegerSize** As UInteger (read-only): Returns the size of an Integer in Bytes – 4 on a 32bit and 8 on a 64bit system.  
   
