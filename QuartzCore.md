@@ -11,7 +11,7 @@ It currently contains the API calls for CATransform3D structures. For a definiti
  * AppleCAEmitterLayer
  * AppleCAGradientLayer
 * [AppleCAAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCAAnimation): CAAnimation, the base class for CoreAnimations. Not useful by itself. 
- * [AppleCAAnimationGroup](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAAnimationGroup): Implementation of CAAnimationGroup, a class to collect several CoreAnimations into one.
+ * [AppleCAAnimationGroup](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCAAnimationGroup): Implementation of CAAnimationGroup, a class to collect several CoreAnimations into one.
 * AppleCAMediaTimingObject
 * AppleCAMediaTimingFunction
 
