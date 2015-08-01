@@ -5,7 +5,15 @@ It currently contains the API calls for CATransform3D structures. For a definiti
   
 ##Classes
 * [AppleCALayer](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCALayer): The CoreAnimation layer of a view.  
-  
+ * AppleCASCrollLayer
+ * AppleCATiledLayer
+ * AppleCATextLayer
+ * AppleCAEmitterLayer
+ * AppleCAGradientLayer
+* AppleCAAnimation
+* AppleCAMediaTimingObject
+* AppleCAMediaTimingFunction
+
   
 ## Stuctures
 **CATransform3D** is a transformation matrix that is used for calculating optical transformations in 3D space on CALayers. When it is assigned to the _Transform_ property of a CALayer/iOSLibCALayer, the matrix is taken for calculations like scale, rotation or translation that is applied to the display before the content is drawn on screen.
