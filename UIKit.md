@@ -1,9 +1,27 @@
 UIKit is iOS' main framework for the graphical user interface and connected classes. Most of the things you seen on a typical iOS view stem from UIKit.  
   
 ##Classes
+* AppleAlertAction
+* AppleAlertController
+* AppleActionSheet
+* AppleButton
+* AppleColor
 * [AppleImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImage): iOS' UIKit container class for image handling = Xojo iOSImage + more features.  
-* [AppleImageAsset](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImageAsset): An imageAsset manages different images belonging to the same artwork, like images for different resolutions or orientations.  
-* [AppleSearchBar](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSearchBar): UISearchbar implementation together with a custom control **AppleSearchBarControl**.    
+ * iOSLibImageDelegate
+* [AppleImageAsset](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImageAsset): An imageAsset manages different images belonging to the same artwork, like images for different resolutions or orientations. 
+* AppleNavigationBar 
+* [AppleSearchBar](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSearchBar): UISearchbar implementation together with a custom control **AppleSearchBarControl**. 
+* AppleSlider
+* AppleSwitch
+* AppleTextField   
+* AppleTextInputMode
 * [AppleTraitCollection](https://github.com/UBogun/Xojo-iosLib/wiki/AppleTraitCollection): A class managing traits for handling device orientation.  
+* AppleTouch
 * [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView): Besides NSObject as the base class for most iOS classes, AppleView is a base object in itself: Every visible control has an AppleView (UIView) objects as a higher-level base class. A UIView defines a rectangular surface that can be used to draw or show something, like an image or a control. The UIView of Xojo controls is defined by their handle property usually.   
+ * AppleImageView
+ * ApplePickerView
+ * ApplePickerViewDataSource
  * [AppleScrollView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleScrollView): A subclass of AppleView which enables you to scroll and zoom content. Custom Class Implementation: **AppleScrollViewer**
+ * AppleWebView
+ * AppleWebViewDelegate
+* AppleViewController
