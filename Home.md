@@ -14,7 +14,7 @@ iOSLib currently features:
 * [AVFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/AVFoundation): A framework featuring classes for handling audiovisual content.    
 * [CoreFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/CoreFoundation-Framework): A shared framework containing core classes common to iOS and OS X.  
 * [CoreGraphics](https://github.com/UBogun/Xojo-iosLib/wiki/CoreGraphics): A framework module containing CoreGraphics constants, external API calls and structures.  
-* CoreImage  
+* [CoreImage](https://github.com/UBogun/Xojo-iosLib/wiki/CoreImage): Features near real-time image processing and analysis for still and video images.    
 * [Foundation](https://github.com/UBogun/Xojo-iosLib/wiki/Foundation): A framework module containing Foundation and Core Foundation constants, methods and structures for API calls.  
 * [LibSystem](https://github.com/UBogun/Xojo-iosLib/wiki/LibSystem): Low level C functions, mainly for handling frameworks, and a few global convenience methods.  
 * [ObjectiveCRuntime](https://github.com/UBogun/Xojo-iosLib/wiki/ObjectiveCRuntime): A framework module holding external methods and constants for Objective C Runtime calls.   
