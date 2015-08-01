@@ -3,7 +3,7 @@ This is a module holding constants and external methods for low-level Objective 
 Many of the external methods are currently unused but will come into use once this library grows. It is a direct copy of a MacOSX library and the methods need to be checked for existence in iOS yet. Further documentation will follow.  
   
 ## Classes
-* AppleObject
+* * [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject): An implementation of NSObject, the base class of iOS Objects.  
 * AppleURLSession (Optional, can be removed from the project without problems for the rest of the lib)
 
 ## Public Properties
