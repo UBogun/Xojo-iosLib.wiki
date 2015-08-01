@@ -25,7 +25,6 @@ iOSLib currently features:
 * [UIKit](https://github.com/UBogun/Xojo-iosLib/wiki/UIKit): The main graphical framework of iOS, containing most of the controls and higher-level classes you will handle in a typical iOS app. 
 
 ## Classes
-* [iOSLibAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibAutoResizingMask): A helper class for the _AutoResizingMask_ property of iOSLibViews.  
 * [iOSLibCAAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAAnimation): CAAnimation, the base class for CoreAnimations. Not useful by itself.  
 * [iOSLibCAAnimationGroup](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAAnimationGroup): Implementation of CAAnimationGroup, a class to collect several CoreAnimations into one.
 * [iOSLibCABasicAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCABasicAnimation): Implementation of CABasicAnimation, a CoreAnimation class for animating CALayer properties.
