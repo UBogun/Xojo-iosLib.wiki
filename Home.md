@@ -32,7 +32,6 @@ iOSLib currently features:
 * [iOSLibCAPropertyAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAPropertyAnimation): A subclass of CAAnimation which is itself the subclass for the Core Animations you will be able to use.
 * [iOSLibCALayer](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCALayer): Implementation of CALayer, the CoreAnimationLayer behind each view.  
 * [iOSLibCAMediaTimingFunction](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAMediaTimingFunction): Implementation of CAMediaTimingFunction, a helper class for Core Animations.
-* [iOSLibCGColor](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCGColor): Implementation of Core Graphics Color aka QuartzColor.
 * [iOSLibCGColorSpace](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCGColorSpace): Implementation of CGColorSpace.
 * [iOSLibColor](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibColor): An implementation of UIColor, the iOS native color class.
 * [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.  
