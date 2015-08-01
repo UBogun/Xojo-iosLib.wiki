@@ -25,11 +25,7 @@ iOSLib currently features:
 * [UIKit](https://github.com/UBogun/Xojo-iosLib/wiki/UIKit): The main graphical framework of iOS, containing most of the controls and higher-level classes you will handle in a typical iOS app. 
 
 ## Classes
-* [iOSLibCAAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAAnimation): CAAnimation, the base class for CoreAnimations. Not useful by itself.  
-* [iOSLibCAAnimationGroup](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAAnimationGroup): Implementation of CAAnimationGroup, a class to collect several CoreAnimations into one.
-* [iOSLibCABasicAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCABasicAnimation): Implementation of CABasicAnimation, a CoreAnimation class for animating CALayer properties.
-* [iOSLibCAPropertyAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAPropertyAnimation): A subclass of CAAnimation which is itself the subclass for the Core Animations you will be able to use.
-* [iOSLibCAMediaTimingFunction](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAMediaTimingFunction): Implementation of CAMediaTimingFunction, a helper class for Core Animations.
+
 * [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.  
 * [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder): An implementation of UIResponder, base class of objects reacting to user input.
 * [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption): A helper class for iOSLibView animations.  
