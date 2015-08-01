@@ -4,6 +4,10 @@ Many of the external methods are currently unused but will come into use once th
   
 ## Classes
 * [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject): An implementation of NSObject, the base class of iOS Objects.  
+
+***
+* [AppleArray](https://github.com/UBogun/Xojo-iosLib/wiki/AppleArray): Implementation of NSArray, the immutable iOS class for arrays.  
+  
 * AppleURLSession (Optional, can be removed from the project without problems for the rest of the lib)
 
 ## Public Properties
