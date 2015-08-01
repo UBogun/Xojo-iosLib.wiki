@@ -11,6 +11,7 @@ It currently contains the API calls for CATransform3D structures. For a definiti
  * AppleCAEmitterLayer
  * AppleCAGradientLayer
 * [AppleCAAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCAAnimation): CAAnimation, the base class for CoreAnimations. Not useful by itself. 
+ * [AppleCAPropertyAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCAPropertyAnimation): A subclass of CAAnimation which is itself the subclass for the Core Animations you will be able to use.
  * [AppleCAAnimationGroup](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCAAnimationGroup): Implementation of CAAnimationGroup, a class to collect several CoreAnimations into one.
   * [AppleCABasicAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCABasicAnimation): Implementation of CABasicAnimation, a CoreAnimation class for animating CALayer properties.
 * AppleCAMediaTimingObject
@@ -19,7 +20,6 @@ It currently contains the API calls for CATransform3D structures. For a definiti
  
 
 
-* [iOSLibCAPropertyAnimation](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAPropertyAnimation): A subclass of CAAnimation which is itself the subclass for the Core Animations you will be able to use.
 * [iOSLibCAMediaTimingFunction](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCAMediaTimingFunction): Implementation of CAMediaTimingFunction, a helper class for Core Animations.
   
 ## Stuctures
