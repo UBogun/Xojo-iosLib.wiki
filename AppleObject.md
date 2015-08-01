@@ -1,6 +1,6 @@
 **Inherits from ./.**  
 **Memory leak check passed**  
-**Status: Very incomplete**
+**Status: Fairly complete. A few initializers and similar methods, performSelectors and ResolveMethods missing.**  
 
 This is an implementation of NSObject, the core class of objects in iOS. In most cases you will not use AppleObject directly but one of its subclasses. 
 
@@ -112,4 +112,7 @@ This is an implementation of NSObject, the core class of objects in iOS. In most
   
 **AppearanceWhenContainedIn** (ParamArray Classes() As Ptr) As AppleObject: Useful for view subclasses. Returns the appearance object which you can modify that is only valid if the object is contained in of the classes you defined. **Deprecated in iOS 9!**  
   
- 
+**MakeFromPtr** (aPtr as Ptr) As AppleObject: Returns the AppleObject from a ptr.  
+  
+**MethodSignatureForSelector** (aSelector As Ptr / CFStringRef) As AppleMethodsignature: Returns the instance's method signature for a given selector.  
+  
