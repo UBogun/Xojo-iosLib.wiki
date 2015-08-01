@@ -1,8 +1,8 @@
-**Inherits from [iOSLibCAAnimation](https://github.com/UBogun/iOSLib/wiki/iOSLibCAAnimation)**  
+**Inherits from [AppleCAAnimation](https://github.com/UBogun/iOSLib/wiki/AppleCAAnimation)**  
 **Status:  incomplete, value function missing**  
 **Memoryleak test: Failed!!** Memory gets released but not fully. Anyway, you will usually create a subclass! Just creating animations without using them is a sure way to crash the system. 
   
-CAPropertyAnimation is another (sub)class of CoreAnimations you will not use by itself. Insted, it builds the base for animating properties of a iOSLibCALayer. Therefore there is no real useful constructor here but for its subclasses.
+CAPropertyAnimation is another (sub)class of CoreAnimations you will not use by itself. Insted, it builds the base for animating properties of a AppleCALayer. Therefore there is no real useful constructor here but for its subclasses.
 
  
 ##Constructor
