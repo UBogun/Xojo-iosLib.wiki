@@ -1,4 +1,4 @@
-**Inherits from iOSLibResponder**  
+**Inherits from AppleResponder**  
 **Status: Partially completed**  
 **Memoryleak test: passed**  
   
@@ -6,8 +6,8 @@ This is an implementation of CALayer, the CoreAnimation layer behind every view.
 You can always create further sublayers for an existing layer, therefore a constructor exists.
   
 ## Constructor
-**Constructor** (): Creates a new, free iosLibCALayer.  
-**Constructor** (ALayer As iosLibCALayer): Returns a copy of the layer.  Must be a sublayer of the layer, not another layer in a different view hierarchy.  
+**Constructor** (): Creates a new, free AppleCALayer.  
+**Constructor** (ALayer As AppleCALayer): Returns a copy of the layer.  Must be a sublayer of the layer, not another layer in a different view hierarchy.  
   
 ## Properties
 **AffineTransform** As CGAffineTransform: The CGAffineTransform Structure for 2D transformations. The CATransform3D structure which is only available for CALayers, not for views, is much more powerful. See _Transform_ property.
@@ -16,25 +16,25 @@ You can always create further sublayers for an existing layer, therefore a const
   
 **AnchorPointZ** As Double: The AnchorPoint in Z axis, measured as distance from the Z axis base. Default is 0. If you want to send a layer down the view hiearchy, lower this value (can be negative). And vice versa raise it to move it up to the front.   
   
-**AnimationKeys** As MacOSArray of CFStringRef: An array containing the names of animations attached to the layer. _see AnimationKeyStrings method._   
+**AnimationKeys** As AppleArray of CFStringRef: An array containing the names of animations attached to the layer. _see AnimationKeyStrings method._   
   
-**AutoResizingMask** As MacOSAutoResizingMask: Basically an Integer value that holds the locking information for the layer.  
+**AutoResizingMask** As AppleAutoResizingMask: Basically an Integer value that holds the locking information for the layer.  
   
-**BackgroundColor** As iOSLibCGColor: The BackgroundColor of the layer if it is not filled with opaque image data completely. Default is NIL.  
+**BackgroundColor** As AppleCGColor: The BackgroundColor of the layer if it is not filled with opaque image data completely. Default is NIL.  
   
-**BackgroundFilters** As iOSLibArray of iOSLibCIFilters: An array of filters to apply to the content behind the layer. _Not yet implemented_
+**BackgroundFilters** As AppleArray of AppleCIFilters: An array of filters to apply to the content behind the layer. _Not yet implemented_
   
-**BorderColor** As iOSLibCGColor: The border color of the layer if _BorderWidth_ > 0. Default is black.  
+**BorderColor** As AppleCGColor: The border color of the layer if _BorderWidth_ > 0. Default is black.  
   
 **BorderWidth** As Double: Exactly that.  
   
 **Bounds** As NSRect: The position and size of the layer in its own coordinate space.  
   
-**CompositingFilter** As iOSLibCIFilter. _not yet implemented_  
+**CompositingFilter** As AppleCIFilter. _not yet implemented_  
   
-**Constraints** As iosLibArray of iosLibCAConstrints (read-only): _not yet implemented_.  
+**Constraints** As AppleArray of AppleCAConstraints (read-only): _not yet implemented_.  
   
-**Contents** As iOSLibGeneralObject: In case of a static image, can be set to a iOSLibCGImage to display this image.  
+**Contents** As AppleGeneralObject: In case of a static image, can be set to an AppleCGImage to display this image.  
   
 **ContentsCenter** As NSRect: With this, you can divide the layer into a 3 x 3 grid. this is useful for images that have a frame that should be scaled correctly. See Apple's [Docs](https://developer.apple.com/library/mac/documentation/GraphicsImaging/Reference/CALayer_class/index.html#//apple_ref/occ/instp/CALayer/contentsCenter) for further information.  
   
@@ -48,7 +48,7 @@ You can always create further sublayers for an existing layer, therefore a const
   
 **CornerRadius** As Double: The corner radius. Anything above 0.0 will draw round corners. This is usually ony so for the border and backgroundcolor, but with _MasksToBounds_ set to True the content image will be clipped too.  
   
-**DelegateiOSLibView** As iOSLibView: The iOSLibView that is the CALayer’s delegate. You should not try to change this property for layers created automatically with a View.  
+**DelegateAppleView** As AppleView: The AppleView that is the CALayer’s delegate. You should not try to change this property for layers created automatically with a View.  
 
 **DoubleSided** As Boolean: If True, draws the layer (image) even when it is transformed to show its back side.  
   
@@ -56,7 +56,7 @@ You can always create further sublayers for an existing layer, therefore a const
   
 **EdgeAntialiasing** As Boolean: Whether boundaries of the layer that are not on exact pixel places are dran antialiased. Default is False.  
   
-**EdgeAntiAliasingMask** As iOSLibEdgeAntiAliasingMask: A bitmap (in this case, a helper class) to define which edges of the layer are antialiased. Default is true for all.  
+**EdgeAntiAliasingMask** As AppleEdgeAntiAliasingMask: A bitmap (in this case, a helper class) to define which edges of the layer are antialiased. Default is true for all.  
   
 **Filters** As MacOSArray of CIFIlters: CIFilters you can combine that are attached to the layer.  
   
@@ -74,7 +74,7 @@ You can always create further sublayers for an existing layer, therefore a const
   
 **MagnifyFilter** As ResizeFilters: Lets you chose between Linear, Nearest neighbor and trilinear interpolation. _Not yet implemented_   
   
-**Mask** As iOSLibCALayer: An optional layer with a bitmap mask for the contents of the layer.  
+**Mask** As AppleCALayer: An optional layer with a bitmap mask for the contents of the layer.  
   
 **MasksToBounds** As Boolean: If True, Sublayers are clipped by the layer's bounds.  
   
@@ -82,7 +82,7 @@ You can always create further sublayers for an existing layer, therefore a const
   
 **MinifyFilter** As ResizeFilters: like _MagnifyFilter_, but for minifications and modifiable when set to trilinear interpolation. _Not yet implemented_ 
   
-**ModelLayer** As iOSLibCALayer: A layer instance representing the underlying model layer. This method returns a value only when a transaction involving changes to the presentation layer is in progress.  
+**ModelLayer** As AppleCALayer: A layer instance representing the underlying model layer. This method returns a value only when a transaction involving changes to the presentation layer is in progress.  
   
 **Name** As CFstringRef: An optional identifier you can set.  
   
@@ -96,11 +96,11 @@ You can always create further sublayers for an existing layer, therefore a const
   
 **PreferredFrameSize** As NSSize (read-only): Returns the preferred frame size of the layer in the coordinate space of its _SuperLayer_.  
   
-**PresentationLayer** As iOSLibCALayer: A copy of the current layer's state. If an animation is in progress, you can take snapshots of the layer this way.  
+**PresentationLayer** As AppleCALayer: A copy of the current layer's state. If an animation is in progress, you can take snapshots of the layer this way.  
   
 **RasterizationScale** As Double: The scale of rasterization if _ShouldRasterize_ is True. 1 = current scale, larger values magnify, smaller minify.  
   
-**ShadowColor** As iOSLibCGColor: The color if the shadow. Default is opaque black.  
+**ShadowColor** As AppleCGColor: The color if the shadow. Default is opaque black.  
   
 **ShadowOffset** as NSSize: The offset of the shadow from the object.  
   
@@ -110,13 +110,13 @@ You can always create further sublayers for an existing layer, therefore a const
   
 **ShouldRasterize** As Boolean: If True, the layer is rendered as a bitmap and then composited to its view.  
   
-**Style** As MacOSDictionary: An optional dictionary to store properties that are not explicitely declared in the layer. Can be used to override property methods.  
+**Style** As AppleDictionary: An optional dictionary to store properties that are not explicitely declared in the layer. Can be used to override property methods.  
   
-**SubLayers** As iOSLibArray of CALayers: An array of CaLayers – the sublayers in order front to back. _PLease note that layers you add here must not have a superlayer property!_  
+**SubLayers** As AppleArray of CALayers: An array of CaLayers – the sublayers in order front to back. _PLease note that layers you add here must not have a superlayer property!_  
   
 **SublayerTransform** As CATransform3D: The transform to apply to the sublayers. Usually used for adding perspective.  
   
-**SuperLayer** As iOSLibCALayer (read-only): The Superlayer if the layer has one.  
+**SuperLayer** As AppleCALayer (read-only): The Superlayer if the layer has one.  
   
 **Top** As Double: Shortcut to _Position_.Y.  
   
@@ -127,26 +127,26 @@ You can always create further sublayers for an existing layer, therefore a const
 **ZPosition** As Double: The layer's position on the Z axis. Default 0.  
   
 ## Methods  
-**AddAnimation** (Animation As iOSLibCAAnimation, _opt._ Key as CFStringRef = ""): Adds a MacOSCAAnimation to the layer. Using the optional Key, you can assing it a custom identifier – only one animation per Identifier is allowed, which means a new animation with thesame identifier overrides a further value. _Not yet implemented: You can also use the shared properties _AnimationOrderIn_ or _AnimationOrderOut_ to make the animation appear when the layer is switched from hidden to visible or when the layer is removed from the view. The Key AnimationTransition is set automatically to key for transition animations._  
+**AddAnimation** (Animation As AppleCAAnimation, _opt._ Key as CFStringRef = ""): Adds a AppleCAAnimation to the layer. Using the optional Key, you can assing it a custom identifier – only one animation per Identifier is allowed, which means a new animation with thesame identifier overrides a further value. _Not yet implemented: You can also use the shared properties _AnimationOrderIn_ or _AnimationOrderOut_ to make the animation appear when the layer is switched from hidden to visible or when the layer is removed from the view. The Key AnimationTransition is set automatically to key for transition animations._  
    
-**AddSubLayer** (ALayer As iOSLibCALAyer): Adds a layer to the SubLayers property array.  
+**AddSubLayer** (ALayer As AppleCALAyer): Adds a layer to the SubLayers property array.  
   
-**Animation** (aKey As CFStringRef) As iOSLbCAAnimation: Returns the animation object registered under Key for this layer.  
+**Animation** (aKey As CFStringRef) As AppleCAAnimation: Returns the animation object registered under Key for this layer.  
   
 **AnimationKeyStrings()** As Text(): An array of the animation key names attached to the layer. Convenience shortcut for the _AnimationKeys_ Array.  
   
 **Invalidate**(): Marks the layer for redraw.  
   
-**InsertSublayer**(NewLayer as iOSLibCALayer, Position as LayerOrderingMode): Inserts NewLayer below or above OldLayer the current layer replaces it (position = Replace).  
-**InsertSubLayer** (NewLayer As iOSLibCALAyer, Index As UInt32): Inserts NewLayer at position index into the _SubLayers_ Array.    
+**InsertSublayer**(NewLayer as AppleCALayer, Position as LayerOrderingMode): Inserts NewLayer below or above OldLayer the current layer replaces it (position = Replace).  
+**InsertSubLayer** (NewLayer As AppleCALAyer, Index As UInt32): Inserts NewLayer at position index into the _SubLayers_ Array.    
   
 **LayoutIfNeeded**(): The equivalent to a Xojo invalidate call on the layer.  
   
 **LayoutSublayers**(): Invalidates all sublayers too.  
   
-**RemoveAllAnimations**(): Removes all MacOSCAAnimations from the layer.  
+**RemoveAllAnimations**(): Removes all AppleCAAnimations from the layer.  
   
-**RemoveAnimation** (Key As CFString): Removes the iOSLibCAAnimation registered under key. _see AddAnimation._    
+**RemoveAnimation** (Key As CFString): Removes the AppleCAAnimation registered under key. _see AddAnimation._    
   
 **RemoveFromSuperlayer**(): Removes the layer and its sublayers from its _SuperLayer_ and sets its _SuperLayer_ property to NIL.
 
