@@ -1,8 +1,8 @@
-**Inherits from [iOSLibObject](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibObject)**  
+**Inherits from [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject)**  
 **Memory leak check: slight leak**  
 **Status: complete**
 
-This is an implementation of CAMediatimingFunction, a helper class for Core Animations. You use it only in conjunction with iosLibCALayer animations to attain different timing functions. Technically a Bézier curve is plotted going through four control points, two of them being fixed start- and endpoints. This curve maps the position in time during an animation. 
+This is an implementation of CAMediatimingFunction, a helper class for Core Animations. You use it only in conjunction with AppleCALayer animations to attain different timing functions. Technically a Bézier curve is plotted going through four control points, two of them being fixed start- and endpoints. This curve maps the position in time during an animation. 
 Mostly you will use one of the four default values, so don't woory about the Bézier thing too much …  
 
 ## Constructor
@@ -15,4 +15,4 @@ You should consider buffering custom timing functions too. They are not released
 **ControlPoint0, ControlPoint1, ControlPoint2, ControlPoint3** As Xpjo.Core.points (read-only): The four control points like above.  
   
 ## Shared Properties
-**DefaultFunction, EaseInEaseOutFunction, EaseInFunction, EaseOutFunction, LinearFunction** As iOSLibCAMediaTimingFunction: Constants for the default functions which help rduce memory leak and increase performance.
+**DefaultFunction, EaseInEaseOutFunction, EaseInFunction, EaseOutFunction, LinearFunction** As AppleCAMediaTimingFunction: Constants for the default functions which help reduce memory leak and increase performance.
