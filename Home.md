@@ -9,6 +9,8 @@ That's all you need to get started. You do not have to care about iOS classes an
 iOSLib currently features:
 
 ## Frameworks
+**AppleSharedCore** _is a folder containing items that are (almost or fully) identical in iOS and Mac OS X. It carries the following subfolders:_  
+
 * [Accelerate](https://github.com/UBogun/Xojo-iosLib/wiki/Accelerate-Framework): A framework for fast DSP, FFT and vector calculations.  
 * [CoreFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/CoreFoundation-Framework): A shared framework containing core classes common to iOS and OS X.  
 * [CoreGraphics](https://github.com/UBogun/Xojo-iosLib/wiki/CoreGraphics): A framework module containing CoreGraphics constants, external API calls and structures.  
