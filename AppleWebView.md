@@ -1,4 +1,4 @@
-**Inherits from [iOSLibView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibView)**  
+**Inherits from [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView)**  
 **Memory leak check: untested.**  
 **Status: incomplete**
 
