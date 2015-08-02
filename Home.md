@@ -23,7 +23,7 @@ iOSLib currently features:
 ***
    
 * [UIKit](https://github.com/UBogun/Xojo-iosLib/wiki/UIKit): The main graphical framework of iOS, containing most of the controls and higher-level classes you will handle in a typical iOS app. 
-* SpriteKit
+* [SpriteKit](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki): Apple's Framework for creating 2D games and physics simulations.  
 
 ## Classes
 
