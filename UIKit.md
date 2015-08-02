@@ -25,8 +25,8 @@ UIKit is iOS' main framework for the graphical user interface and connected clas
  * [AppleScrollView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleScrollView): A subclass of AppleView which enables you to scroll and zoom content. Custom Class Implementation: **AppleScrollViewer**
  * [AppleWebView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleWebView): Implementation of UIWebView, the base class of iOSHTMLViewers.
  * AppleWebViewDelegate
+ * [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleViewAnimationOption): A helper class for AppleView animations.  
 * AppleViewController
 
 
 
-* [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption): A helper class for iOSLibView animations.  
