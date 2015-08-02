@@ -27,9 +27,6 @@ iOSLib currently features:
 ## Classes
 
 * [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.  
-* [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder): An implementation of UIResponder, base class of objects reacting to user input.
-* [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption): A helper class for iOSLibView animations.  
-* [iOSLibWebView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibWebView): Implementation of UIWebView, the base class of iOSHTMLViewers.
 
 
 ## Extension Modules
