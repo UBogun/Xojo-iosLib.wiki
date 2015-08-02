@@ -10,7 +10,7 @@ iOSLib currently features:
 
 ## Frameworks
 **AppleSharedCore** _is a folder containing items that are (almost or fully) identical in iOS and Mac OS X. It carries the following framework folders:_  
-* [Accelerate](https://github.com/UBogun/Xojo-iosLib/wiki/Accelerate-Framework): A framework for fast DSP, FFT and vector calculations.  
+* [Accelerate](https://github.com/UBogun/Xojo-iosLib/wiki/Accelerate-Framework): A framework for fast DSP, FFT and vector calculations. _Optional! You can safely remove this framework if you want to.   
 * [AVFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/AVFoundation): A framework featuring classes for handling audiovisual content.    
 * [CoreFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/CoreFoundation-Framework): A shared framework containing core classes common to iOS and OS X.  
 * [CoreGraphics](https://github.com/UBogun/Xojo-iosLib/wiki/CoreGraphics): A framework module containing CoreGraphics constants, external API calls and structures.  
@@ -23,7 +23,9 @@ iOSLib currently features:
 ***
    
 * [UIKit](https://github.com/UBogun/Xojo-iosLib/wiki/UIKit): The main graphical framework of iOS, containing most of the controls and higher-level classes you will handle in a typical iOS app. 
-* [SpriteKit](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki): Apple's Framework for creating 2D games and physics simulations.  
+  
+### Optional (you can remove this folder)
+* [SpriteKit](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki): Apple's Framework for creating 2D games and physics simulations based on OpenGL ES.  
 
 ## Classes
 
