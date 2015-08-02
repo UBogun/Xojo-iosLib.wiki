@@ -2,8 +2,8 @@
 **Memory leak check: passed**  
 **Status: complete**
 
-This is a helper class for iOSLibView animations, not a native iOS object.  
-iOSLibView animation method calls demand an option value, basically just an UInteger. This class exists to make handling the options easier. There are some often used predefined class methods you can use to pass to an animation option, or create a new iOSLibViewAnimation instance and set its properties manually before passing it to the method.  
+This is a helper class for AppleView animations, not a native iOS object.  
+AppleView animation method calls demand an option value, basically just an UInteger. This class exists to make handling the options easier. There are some often used predefined class methods you can use to pass to an animation option, or create a new iOSLibViewAnimation instance and set its properties manually before passing it to the method.  
   
 ## Constructor
 **Constructor**(): Creates a new AnimationOption.  
