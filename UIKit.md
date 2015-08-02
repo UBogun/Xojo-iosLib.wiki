@@ -10,6 +10,7 @@ UIKit is iOS' main framework for the graphical user interface and connected clas
  * iOSLibImageDelegate
 * [AppleImageAsset](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImageAsset): An imageAsset manages different images belonging to the same artwork, like images for different resolutions or orientations. 
 * AppleNavigationBar 
+* [AppleResponder](https://github.com/UBogun/Xojo-iosLib/wiki/AppleResponder): An implementation of UIResponder, base class of objects reacting to user input.
 * [AppleSearchBar](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSearchBar): UISearchbar implementation together with a custom control **AppleSearchBarControl**. 
 * AppleSlider
 * AppleSwitch
@@ -25,3 +26,8 @@ UIKit is iOS' main framework for the graphical user interface and connected clas
  * AppleWebView
  * AppleWebViewDelegate
 * AppleViewController
+
+
+
+* [iOSLibViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibViewAnimationOption): A helper class for iOSLibView animations.  
+* [iOSLibWebView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibWebView): Implementation of UIWebView, the base class of iOSHTMLViewers.
