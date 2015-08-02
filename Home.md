@@ -10,7 +10,7 @@ iOSLib currently features:
 
 ## Frameworks
 **AppleSharedCore** _is a folder containing items that are (almost or fully) identical in iOS and Mac OS X. It carries the following framework folders:_  
-* [Accelerate](https://github.com/UBogun/Xojo-iosLib/wiki/Accelerate-Framework): A framework for fast DSP, FFT and vector calculations. _Optional! You can safely remove this framework if you want to.   
+* [Accelerate](https://github.com/UBogun/Xojo-iosLib/wiki/Accelerate-Framework): A framework for fast DSP, FFT and vector calculations. _Optional! You can safely remove this framework if you want to._   
 * [AVFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/AVFoundation): A framework featuring classes for handling audiovisual content.    
 * [CoreFoundation](https://github.com/UBogun/Xojo-iosLib/wiki/CoreFoundation-Framework): A shared framework containing core classes common to iOS and OS X.  
 * [CoreGraphics](https://github.com/UBogun/Xojo-iosLib/wiki/CoreGraphics): A framework module containing CoreGraphics constants, external API calls and structures.  
