@@ -18,7 +18,7 @@ iOSLib currently features:
 * [Foundation](https://github.com/UBogun/Xojo-iosLib/wiki/Foundation): A framework module containing Foundation and Core Foundation constants, methods and structures for API calls.  
 * [LibSystem](https://github.com/UBogun/Xojo-iosLib/wiki/LibSystem): Low level C functions, mainly for handling frameworks, and a few global convenience methods.  
 * [ObjectiveCRuntime](https://github.com/UBogun/Xojo-iosLib/wiki/ObjectiveCRuntime): A framework module holding external methods and constants for Objective C Runtime calls.   
-* [QuartzCore](https://github.com/UBogun/Xojo-iosLib/wiki/QuartzCore): A framework module holding constants, external methods and strtures for QuartzCore API calls, especially for CATransform3D structures.  
+* [QuartzCore](https://github.com/UBogun/Xojo-iosLib/wiki/QuartzCore): A framework module holding constants, external methods and structures for QuartzCore API calls, especially for CATransform3D structures.  
 
 ***
    
