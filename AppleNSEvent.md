@@ -13,7 +13,7 @@ This is an implementation of UIEvent, a class for informing about the Gesture an
   
 **SubType** As UIEventSubtype (read-only): The subtype of the event.
   
-**Timestamp** As Double (read-only9: The time when the event occurred. Reference is system startup time.  
+**Timestamp** As Double (read-only): The time when the event occurred. Reference is system startup time.  
   
 **Type** As UIEventType (read-only): The type of the event.  
   
