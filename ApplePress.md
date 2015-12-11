@@ -12,7 +12,7 @@ This is an implementation of UIPress, a class for informing about the presence o
   
 **GestureRecognizers** As AppleArray Of AppleGestureRecognizer (read-only): The gesture recognizers that are receiving the press
   
-** Phase** As UIPressPhase (read-only): The phase of the specified press. 
+**Phase** As UIPressPhase (read-only): The phase of the specified press. 
   
 **Responder** As AppleResponder (read-only): This property is a UIResponder object that either is focused or is the isFirstResponder object in the window when UIApplication originally dispatched the press event
   
