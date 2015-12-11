@@ -22,6 +22,7 @@ Many of the external methods are currently unused but will come into use once th
 * AppleNotificationCenterWithInterface
 * AppleOperationQueue
 * AppleProtocol
+* [AppleResponder](https://github.com/UBogun/Xojo-iosLib/wiki/AppleResponder): Implementation of UIResponder, base class for controls that react on user input. 
 * AppleStringDrawingContext
 * AppleStringDrawingOptions
 * AppleURL
