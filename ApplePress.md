@@ -1,6 +1,7 @@
 **Inherits from [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject)**  
 **Memory leak check: n/a**  
 **Status: complete**
+**Available since iOS 9.1**
 
 This is an implementation of UIPress, a class for informing about the presence or movement of a button press on the screen for a particular event. All of the press types represent actual physical buttons on one of a variety of remotes. You access UIPress objects through AppleEvent objects passed into responder objects for event handling. The gestureRecognizers property returns the gesture recognizers—that is, instances of a concrete subclass of UIGestureRecognizer—that are currently handling the given button press.
 
