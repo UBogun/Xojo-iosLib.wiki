@@ -6,6 +6,8 @@ UIKit is iOS' main framework for the graphical user interface and connected clas
 * AppleActionSheet
 * AppleButton
 * [AppleColor](https://github.com/UBogun/Xojo-iosLib/wiki/AppleColor): UIKit's color class.
+* AppleGestureReconizers
+ * [ApplePress](https://github.com/UBogun/Xojo-iosLib/wiki/ApplePress): The container class for a phyiscal press on a remote.  
 * [AppleImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImage): iOS' UIKit container class for image handling = Xojo iOSImage + more features.  
  * iOSLibImageDelegate
 * [AppleImageAsset](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImageAsset): An imageAsset manages different images belonging to the same artwork, like images for different resolutions or orientations. 
@@ -27,6 +29,5 @@ UIKit is iOS' main framework for the graphical user interface and connected clas
  * AppleWebViewDelegate
  * [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleViewAnimationOption): A helper class for AppleView animations.  
 * AppleViewController
-
 
 
