@@ -26,7 +26,7 @@ This is an implementation of UIResponder, a subclass of NSObject that carries a 
   
 **TextInputContextIdentifier** As Text (read-only): An identifier signifying that the responder should preserve its text input mode information.
   
-**TextinputMode** As AppleTextInputMode (red-only): The text input mode for this responder object.  
+**TextinputMode** As AppleTextInputMode (read-only): The text input mode for this responder object.  
   
 **UserActivity** As AppleUserActivity: An object encapsulating a user activity supported by this responder.  
   
