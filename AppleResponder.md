@@ -5,7 +5,7 @@
 This is an implementation of UIResponder, a subclass of NSObject that carries a lot of features available for most of the visible controls, especially Touch- and motion handling. You do not use NSResponder by itself but one of its many subclasses.
 
 ## Constructor
-**no constructor: See above.  
+**no constructor**: See above.  
   
 ## Properties 
 **CanBecomeFirstResponder** As Boolean (read-only): True if the control can receive the focus. 
