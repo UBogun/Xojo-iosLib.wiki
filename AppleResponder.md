@@ -59,8 +59,16 @@ _For all events in iOSLib: The easiest way to forward them to other controls is 
 
 **PressesBeganwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a physical button is pressed in the associated view. _Available since iOS 9._ 
   
-**PressesCancelledwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a system event cancels a press event.  
+**PressesCancelledwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a system event cancels a press event. _Available since iOS 9._   
 
-**PressesChangedwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the force of a press changed.     
+**PressesChangedwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the force of a press changed. _Available since iOS 9._      
   
-**PressesEndeddwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a press event has finished.  
+**PressesEndeddwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a press event has finished.  _Available since iOS 9._  
+  
+**TouchesBeganwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the user touches the control with one or more fingers.
+  
+**TochesCancelledwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a system-event (like low memory) cancels a touch event.
+
+**TouchesEndedwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the user lifts finger(s)he touched the control with.     
+  
+**TouchesMovedWithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the force of the touch changes (since iOS 9)  
