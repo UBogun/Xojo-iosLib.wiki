@@ -12,7 +12,7 @@ This is an implementation of UITouch, a subclass of NSObject carrying informatio
   
 **AzimuthAngleIniInitialView** As Double (read-only): A convenience method that calls _AzimuthAngleInView_ on _View_. Available since iOS 9.1.  
   
-*AzimuthUnitVectorInInitialView** As FoundationFramework.CGVector (read-only): A convenience method that calls _AzimuthUnitVectorInView_ on _view_. Available since iOS 9.1.  
+**AzimuthUnitVectorInInitialView** As FoundationFramework.CGVector (read-only): A convenience method that calls _AzimuthUnitVectorInView_ on _view_. Available since iOS 9.1.  
   
 **EstimatedProperties** As AppleTouchProperty (read-only): A set of touch properties that will get updated. Available since iOS 9.1. 
   
