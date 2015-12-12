@@ -20,7 +20,7 @@ This is an implementation of UITouch, a subclass of NSObject carrying informatio
   
 **EstimationUpdateIndex** As UInt64 (read-only): An index number that lets you correlate an updated touch with the original touch. Available since iOS 9.1.  
   
-**Force* As Double (read-only): The force of the touch, where a value of 1.0 represents the force of an average touch (predetermined by the system, not user-specific). Available since iOS 9.0.  
+**Force** As Double (read-only): The force of the touch, where a value of 1.0 represents the force of an average touch (predetermined by the system, not user-specific). Available since iOS 9.0.  
   
 **GestureRecognizers** As AppleArray of AppleGestureRecognizer (read-only): The gesture recognizers that are receiving the touch object.  
   
