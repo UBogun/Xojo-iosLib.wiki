@@ -62,6 +62,8 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **SizeThatFits** As NSSize (read-only): The calculated size that is needed to display the full content of the view.  See _SizeToFit._  
   
+**Snapshot** (AfterScreenUpdates As Boolean = false) As Appleview: Returns a Snapshot of the view in its current state.  
+  
 **Subviews** As AppleArray Of AppleView (read-only): The receiver’s immediate subviews. Use _Addsubview_ and _RemoveSubview_ to modify.  
   
 **SuperView** As AppleView (read-only): The object's superview if it has one. You attach a view to another by using one of the _addSubview_ methods.  
@@ -172,8 +174,9 @@ The Springanimation methods are:
 **SpringAnimateCenter** (NewCenter As NSPoint, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the _Center_ property.  
 **SpringAnimateColor** (NewColor As ioslibColor, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the BackgroundColor.  
 **SpringAnimateFrame** (NewFrame As NSRect, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the view's frame.  
-**SpringAnimateTransform** (NewTransform As CGAffineTransform, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the _Transform_ property.
-
+**SpringAnimateTransform** (NewTransform As CGAffineTransform, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the _Transform_ property.  
+_Like with the Animate block methods, you can define a fully customized method and send it as a block to_  
+**SpringAnimateProperty** (Changeblock As Appleblock, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Performs a spring animation on a custom block that runs on class level, so it can change the animatable properties of several views at once.  
   
 **TransitionWithAlpha** (NewAlpha as Double, Transition as UIViewAnimationTransition, Options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): This, like all the _TransitionWith_ methods, is a function very similar to the _Animate…_ methods. They all use a block animation too and the passed properties are almost identical. The differences are:
 * You can use one of the _UIViewAnimationTransition_ enumeration values to make the view flip from one side to the other or use a curl up/down effect on it.
