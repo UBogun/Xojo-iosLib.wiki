@@ -1,6 +1,6 @@
-**Inherits from [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder)**  
+**Inherits from [AppleResponder](https://github.com/UBogun/Xojo-iosLib/wiki/AppleResponder)**  
 **Memory leak check: slight leak. For 10 mio creations, about 20 MB of RAM stay uncleared.**  
-**Status: incomplete; Constraints, GestureRecognizersShouldBegin and MotionEffect methods not implemented yet.**
+**Status: incomplete; Constraints, Anchor & Layoutguide and Viewprintformatter missing.**
 
 This is an implementation of UIView, a base class for most of the visible objects on an iOS screen. UIVIew is in itself a layer you can use for displaying content but also a frame for stacked image layers. _I would highly recommend to read Apple's docs on UIView because it can give you access to not only a lot of GPU-based animation features but also can be a very efficient performance booster. If you install a layer with a frame image for example, there is no need to redraw it in a Canvas each time the paint event is called. Instead, UIView just copies the content and mixes it with other layers for the final representation._
 
@@ -10,19 +10,27 @@ This is an implementation of UIView, a base class for most of the visible object
 ## Properties
 **Alpha** As Double: The alpha value / transparency of the object, wie 0 being fully transparent and 1 being fully opaque.  
   
+**Appearance** As AppleView (read-only): The appearance object which you can modify to influence the looks of every view in your project.  
+  
 **AutoResizesSubviews** As Boolean: If True, the view resizes its sublayers when its bounds change. Default is True.  
   
 **AutoResizingMask** As [AppleAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/AppleAutoResizingMask): The AutoresizingMask determines how a view changes its bounds when its superview’s bound change.  
   
 **BackgroundColor** As AppleColor: The BackgroundColor of the view if it is not filled completely with opaque image data.  
   
-**Bounds** As NSRect: The bounds are clipping frame limits for the view's content. Resizing the bounds can scale the contents if _ContentMode_ ist set to some fill or fit value or clip the content's borders if not.  
+**Bounds** As FoundationFramework.NSRect: The bounds are clipping frame limits for the view's content. Resizing the bounds can scale the contents if _ContentMode_ ist set to some fill or fit value or clip the content's borders if not.  
   
-**Center** As NSPoint: A normalized point that defines the center on which image manipulations or _Transform_ changes are centered. Normalized means the value is between (0,0) and (1,1) with a default of (0.5,0.5).  
+**CanBecomeFocused** As Boolean (read-only): Asks the view whether it is currently capable of being focused. (read-only) _Available since iOS 9.0._  
+  
+**Center** As FoundationFramework.NSPoint: A normalized point that defines the center on which image manipulations or _Transform_ changes are centered. Normalized means the value is between (0,0) and (1,1) with a default of (0.5,0.5).  
   
 **ClearsContextBeforeDrawing** As Boolean: If True, the view's content is cleared before redrawing it. Setting this property to False may speed up performance but cause redraw errors.  
   
 **ClipsToBounds** As Boolean: If True, the contents will not overlap the view's bounds.  
+  
+**CollisionBoundingPath** As AppleBezierPath (read-only): The path-based shape to use for the collision bounds, part of UIDynamics (read-only) _Available since iOS 9.0._  
+  
+**CollisionBoundsType** As UIDynamicItemCollisionBoundsType (read-only): The type of collision bounds associated with the item, part of UIDynamics. (read-only) _Available since iOS 9.0._  
   
 **ContentMode** As UIViewContentMode: Exactly the same as the Xojo contentmode property but with the addition of a _Redraw_ value that causes the view to call the Invalid (_setNeedsDisplay_) method when its bounds change.  
   
@@ -203,4 +211,3 @@ _It may be difficult to catch an event from a programmatical instantiated Xojo v
 **WillMoveToWindow** (Window as Ptr): Fires before the view attaches itself to a UIWindow (resp. in that case a viewcontroller). Delivers a ptr because there is no AppleWindow class in iOSLib yet.  
   
 **WillRemoveSubview** (view as AppleView): Fires before the current view will remove the subview it presents you.  
-
