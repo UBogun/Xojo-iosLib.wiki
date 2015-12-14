@@ -62,6 +62,8 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **SizeThatFits** As NSSize (read-only): The calculated size that is needed to display the full content of the view.  See _SizeToFit._  
   
+**Subviews** As AppleArray Of AppleView (read-only): The receiver’s immediate subviews. Use _Addsubview_ and _RemoveSubview_ to modify.  
+  
 **SuperView** As AppleView (read-only): The object's superview if it has one. You attach a view to another by using one of the _addSubview_ methods.  
   
 **Tag** As Integer: An optional identifier you can use to easily find a view. See _ViewWithTag_ method.  
@@ -75,6 +77,8 @@ This is an implementation of UIView, a base class for most of the visible object
 **TranslatesAutoresizingMaskIntoConstraints** As Boolean: If you set this property to True, the AutoresizingMask is analyzed by the object and constraints built from it and added to the AppleView.  
   
 **UserInteractionEnabled** As Boolean: If True, lets the object react to touch events. During an animation this value is disregarded. See the _AnimationOptions_ description in the _Animate_ methods.  
+  
+**Window** As AppleWindow (read-only): The view’s window object, or nil if it has none.  
   
 ## Methods
 ### Important: Note on block animations
