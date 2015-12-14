@@ -10,8 +10,6 @@ This is an implementation of UIView, a base class for most of the visible object
 ## Properties
 **Alpha** As Double: The alpha value / transparency of the object, wie 0 being fully transparent and 1 being fully opaque.  
   
-**Appearance** As AppleView (read-only): The appearance object which you can modify to influence the looks of every view in your project.  
-  
 **AutoResizesSubviews** As Boolean: If True, the view resizes its sublayers when its bounds change. Default is True.  
   
 **AutoResizingMask** As [AppleAutoResizingMask](https://github.com/UBogun/Xojo-iosLib/wiki/AppleAutoResizingMask): The AutoresizingMask determines how a view changes its bounds when its superview’s bound change.  
@@ -173,6 +171,8 @@ The other TransitionWith methods are:
 **ViewWithTag** (Tag As Integer) As AppleView: Returns the view you tagged with the matching _Tag_ property value.  
 
 ## Shared Properties
+**Appearance** As AppleView (read-only): The appearance object which you can modify to influence the looks of every view in your project.  
+  
 **EnableAnimations** As Boolean: If Set to False, following block animations will not be animated anymore.  
   
 **RequiresConstraintBasedLayout** As Boolean (read-only): True if the object must be child of a ViewController/Window using constaint based layout to function properly.  
