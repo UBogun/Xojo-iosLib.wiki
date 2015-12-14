@@ -8,7 +8,7 @@ This is an implementation of UIView, a base class for most of the visible object
 **Constructor** (aFrame AS NSRect): Creates a View with the passed dimensions.  
   
 ## Properties
-**Alpha** As Double: The alpha value / transparency of the object, wie 0 being fully transparent and 1 being fully opaque.  
+**Alpha** As Double: The alpha value / transparency of the object, with 0 being fully transparent and 1 being fully opaque.  
   
 **AutoResizesSubviews** As Boolean: If True, the view resizes its sublayers when its bounds change. Default is True.  
   
