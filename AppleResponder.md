@@ -71,4 +71,4 @@ _For all events in iOSLib: The easiest way to forward them to other controls is 
 
 **TouchesEndedwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the user lifts finger(s)he touched the control with.     
   
-**TouchesMovedWithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the force of the touch changes (since iOS 9)  
+**TouchesMovedWithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the position of the touch changes. _Available since iOS 9._
