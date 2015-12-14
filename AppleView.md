@@ -177,6 +177,9 @@ The other TransitionWith methods are:
   
 **RequiresConstraintBasedLayout** As Boolean (read-only): True if the object must be child of a ViewController/Window using constaint based layout to function properly.  
   
+## Shared Methods
+**Appearance** (Collection As AppleTraitCollection) As Appleview: Returns the appearance proxy for the receiver that has the passed trait collection. see _Appearance_ shared property.
+  
 ## Events
 _It may be difficult to catch an event from a programmatical instantiated Xojo view. For this purpose, the AppleViewControl class exists that is a custom control view implementation you can use in conjunction with its (still to add) convenience method and its *ViewObject* property to catch events forwarded from the view._  
   
