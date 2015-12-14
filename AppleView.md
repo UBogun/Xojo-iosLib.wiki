@@ -125,7 +125,7 @@ _For fully customized animations, create an own AppleBlock that modifies the pro
   
 **InvertTransform**(): Performs a CGAffineTransformationInvert call on _Transform_, in other words, inverts it.  
   
-**LayoutIfNeeded**(): Very similar to a Xojo redraw call.  
+**LayoutIfNeeded**(): Lays out the subviews immediately.
   
 **RemoveFromSuperview**(): Removes the view from its superview. If it is not held by another owner (or is treated with a _Retain_ call), it will go out of scope. 
   
