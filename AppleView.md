@@ -217,7 +217,7 @@ _It may be difficult to catch an event from a programmatical instantiated Xojo v
   
 **DidMoveToWindow**(): Another option for initialization, making it clearer that the view was attached to a new UIWindow/iOSView instead of just to some view that may not be visible or attached anywhere.  
   
-**DrawRect** (Rect As NSRect): The view is about to draw a portion of itself. Inlike in Xojo, you do net get the GraphicsContext delivered from this event. To perfom your own drawings, start with `dim context as AppleCGContext = AppleCGContext.CurrentContext` and perform your drawing routines on this object.
+**DrawRect** (Rect As NSRect): The view is about to draw a portion of itself. Unlike in Xojo, you do not get the GraphicsContext delivered from this event. To perfom your own drawings, start with `dim context as AppleCGContext = AppleCGContext.CurrentContext` and perform your drawing routines on this object.
   
 **LayoutSubviews**(): The view is about to send layout orders to its subviews. This usually happens after a view resize, so here's a good place to react on device orientation changes and the like.   
   
