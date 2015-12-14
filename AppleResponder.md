@@ -67,7 +67,7 @@ _For all events in iOSLib: The easiest way to forward them to other controls is 
   
 **TouchesBeganwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the user touches the control with one or more fingers.
   
-**TochesCancelledwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a system-event (like low memory) cancels a touch event.
+**TouchesCancelledwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a system-event (like low memory) cancels a touch event.
 
 **TouchesEndedwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the user lifts finger(s)he touched the control with.     
   
