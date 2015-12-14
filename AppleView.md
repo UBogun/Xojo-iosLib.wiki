@@ -137,7 +137,6 @@ _The following methods follow the same scheme and are all block animation implem
   
 **SendSubviewToBack** (Aview As AppleView): Sends aView straight down the view hierarchy.  
   
-
 **SetNeedsDisplay()**: The equivalent of a Xojo invalidate method call.  
 **SetNeedsDisplay(Rect as FoundationFrameworkNSRect)**: ThLike above, but only for a certain rectangle.   
   
@@ -151,6 +150,8 @@ _All 3 following Set… methods are similar. The difference between the _Rotate,
 **SetScale** (Xfactor as Double, _opt._ YFactor as Double = 0): See _Scale_ and the sentence above.  
   
 **SetTranslation** (DeltaX as Double, DeltaY as Double): Moves the visual representation of the view by adding a CGAffineTransform. See _Translate_.  
+  
+**SizeThatFits** (aSize as FoundationFramework.NSSize) As FoundationFramework.NSSize: Asks the view to calculate and return the size that best fits the specified size.  
   
 **SizeToFIt**(): Modifies the frame of the view to display its contents fully. Very useful for localized buttons!  
   
