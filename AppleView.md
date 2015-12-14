@@ -56,6 +56,8 @@ This is an implementation of UIView, a base class for most of the visible object
   
 **Opaque** As Boolean: If your view uses no transparency or mask, you can set this property to True to speed up drawing.  
   
+**PreferredFocusView** As AppleView (read-only): Specifies the view that should be focused if this environment is focused. Available since iOS 9.1.  
+  
 **PreservesSuperviewLayoutMargins** As Boolean: If True, the superview's margins are also considered when laying out content.  
   
 **SizeThatFits** As NSSize (read-only): The calculated size that is needed to display the full content of the view.  See _SizeToFit._  
@@ -131,8 +133,14 @@ _The following methods follow the same scheme and are all block animation implem
   
 **SendSubviewToBack** (Aview As AppleView): Sends aView straight down the view hierarchy.  
   
-**SetNeedsLayout**: The equivalent of a Xojo invalidate method call.  
+
+**SetNeedsDisplay()**: The equivalent of a Xojo invalidate method call.  
+**SetNeedsDisplay(Rect as FoundationFrameworkNSRect)**: ThLike above, but only for a certain rectangle.   
   
+**SetNeedsFocusUpdate()**: Submits a request to the focus engine for a focus update in this environment. _Available since iOS 9.1._   
+      
+**SetNeedsLayout**(): Invalidates the current layout of the receiver and triggers a layout update during the next update cycle.
+
 **SetRotation** (Radians As Double): Performs a CGAffineMakeRotate method call on _Transform_. _Please note this method expects the angle in radians. If you prefer to use degrees, use the **MathExtension.RadianToDegree** method on a Double._  
 _All 3 following Set… methods are similar. The difference between the _Rotate, Scale_ etc. calls is these methods do not modify the existing _Transform_ property but overwrite it with a new one.  
   
@@ -167,6 +175,8 @@ The other TransitionWith methods are:
 **TransitionWithTransform** (NewTransform as CGAffineTransform, Transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Transform animation.  
   
 **Translate** (DeltaX as Double, DeltaY as Double): Performs a CGAffineTransformTranslate operation on _Transform_, in other words, moves the visual appearance.  
+  
+**UpdateFocusIfNeeded**(): Tells the focus engine to force a focus update immediately. _Available since iOS 9.1._  
   
 **ViewWithTag** (Tag As Integer) As AppleView: Returns the view you tagged with the matching _Tag_ property value.  
 
