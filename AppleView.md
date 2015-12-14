@@ -111,9 +111,13 @@ _For fully customized animations, create an own AppleBlock that modifies the pro
 
 **Copy**() As AppleView: Returns a copy of the current view.  
   
+**EndEditing** (optional _enforce_ As Boolean): Causes the view (or one of its embedded text fields) to resign the first responder status. If enforced, regardless of what the view currently is doing.  
+  
 **ExchangeSubviewsAtIndices** (Index1 As Integer, Index2 As Integer): Swaps the subviews at view hierarchy position index1 with that from index2.  
 
 **ExerciseAmbiguityInLayout**(): If your object has an ambigous layout (see respective property), this method call changes the conflicting constraints so you can easily see where the constraint problems are. Very useful for debugging.  
+  
+**HitTest** (Point as FoundationFramework.NSPoint, anEvent As AppleNSEvent) As AppleView: Checks to see if point is contained in a subview of the view and returns the furthest descendant of the view that fulfills this query. If you do not check from inside a touch or similar event, pass NIL as anEvent. See also _PointInside_    
   
 **IsDescendantOfView** (aView As AppleView) as Boolean (read-only): Returns True if the object is a subview of aView.
   
@@ -126,6 +130,8 @@ _For fully customized animations, create an own AppleBlock that modifies the pro
 **InvertTransform**(): Performs a CGAffineTransformationInvert call on _Transform_, in other words, inverts it.  
   
 **LayoutIfNeeded**(): Lays out the subviews immediately.
+  
+**PointInside** (Point as FoundationFramework.NSPoint, anEvent As AppleNSEvent) As Boolean: Checks to see if point is contained in a subview of the view. If you do not check from inside a touch or similar event, pass NIL as anEvent. See also _HitTest_   
   
 **RemoveFromSuperview**(): Removes the view from its superview. If it is not held by another owner (or is treated with a _Retain_ call), it will go out of scope. 
   
