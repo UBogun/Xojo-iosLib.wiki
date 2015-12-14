@@ -40,7 +40,7 @@ This is an implementation of UIResponder, a subclass of NSObject that carries a 
 **RestoreUserActivityState** (UserActivity As AppleUserActivity): Restores the state needed to continue the given user activity.  
   
 ## Hidden methods
-_(You can use there methods, but they will not appear in Autocomplete. They are mainly for handling methods on iOS level – as long as you don't declare your own, you will not need them)_  
+_(You can use these methods, but they will not appear in Autocomplete. They are mainly for handling methods on iOS level – as long as you don't declare your own, you will not need them)_  
   
 **CanPerformAction** (SEL As Ptr, Sender As AppleGeneralObject) As Boolean: Requests the receiving responder to enable or disable the specified command in the user interface.  
   
