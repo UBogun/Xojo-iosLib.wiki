@@ -7,12 +7,26 @@ The constructor takes a NSRectangle as input parameter. Makes sense, because a r
 In the majority of cases, you will place the control on the Xojo IDE workspace visually.  
   
 ## Basic properties
+### Positioning the view
 **Frame**
 The rectangle you pass creates the frame property of the view. You can change this property (or its derived properties x, y, width and height) later to move the view freely around the device screen (but should be aware that layoutconstraints you attached to the view may interfere with your wish). Additionally, construction of a view defines its  
   
 **Bounds** property as well. The bounds are simply the coordinates of the view in its own coordinate system. So for a UIView with a _Frame_ property of (50,50,100,100), its _Bounds_ would be (0,0,100,100).  
 What is that good for? If you want to manipulate the position or size of a view, use its _Frame_ property. If you are addressing it from inside, like to position another subview, use the _Bounds_ property.  
   
-You’ll find some good illustrations at the beginning of this [lecture footage.](http://de.slideshare.net/onoaonoa/cs193p-lecture-5-view-animation) 
+Another way to manipulate the position of a view is its  
+**Center** property. Sometimes it's useful to just use a point instead of the upper left corner. If you want to do this, _Center_ is the property to address. It defines, as you might have guessed, the position of the view's center relative to its _Superview_.  
+  
+These three properties are connected. If you change the view's center, you change its frame respectively.  
+You’ll find some good illustrations at the beginning of these [lecture slides.](http://de.slideshare.net/onoaonoa/cs193p-lecture-5-view-animation) 
+  
+### … and animating it.  
+Sure: iOS could exist (and probably work even a bit faster) without all those nice animations. iOSViews and alerts could just appear, an eBook reader could flip page without animation. But those features tend to make the GUI feel more organic, and the user being in most cases a human likes that in general. That’s why the UIView class comes with an arsenal of different animation methods, and subclasses often add even more to your toolbox. 
+These animations take a lot of input parameters and are therefore not that easiest to handle. And most of all, you cannot animate each property smoothly. You will find which ones you can use by looking at Apple’s developers docs which list the _animatable properties_ on the top of each view subclass if it has such. 
+### Colors  
+Transparency is a feature that's often used in modern GUIs. You can add a touch of it if you change the view’s  
+**Alpha** value. Like most Apple properties that have a variable property it takes a Double value between 0.0 and 1.0, with 0 meaning totally transparent and 1 fully opaque.  
+  
+**BackgroundColor** should be self-explaining. If your view isn’t filled completely with an image or alike, the rest will take on this color.  
   
 
