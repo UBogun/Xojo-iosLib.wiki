@@ -8,6 +8,11 @@ In the majority of cases, you will place the control on the IDE workspace visual
   
 ## Basic properties
 **Frame**
-The rectangle you pass creates the frame property of the view. You can change this property (or its derived properties x, y, width and height) later to move the view freely around the device screen (but should be aware that layoutconstraints you attached to the view may interfere with your wish).  
+The rectangle you pass creates the frame property of the view. You can change this property (or its derived properties x, y, width and height) later to move the view freely around the device screen (but should be aware that layoutconstraints you attached to the view may interfere with your wish). Additionally, construction of a view defines its  
+  
+**Bounds** property as well. The bounds are simply the coordinates of the view in its own coordinate system. So for a UIView with a _Frame_ property of (50,50,100,100), its _Bounds_ would be (0,0,100,100).  
+What is that good for? If you want to manipulate the position or size of a view, use its _Frame_ property. If you are addressing it from inside, like to position another subview, use the _Bounds_ property.  
+  
+You’ll find some good illustrations at the beginning of this [lecture footage.](http://de.slideshare.net/onoaonoa/cs193p-lecture-5-view-animation) 
   
 
