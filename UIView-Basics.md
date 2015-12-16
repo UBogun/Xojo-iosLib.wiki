@@ -62,6 +62,6 @@ When the button is tapped, the view should be rotated 30 degrees clockwise. Give
   
 You should now see an iOSView with a nice Gradient, something like this:
 
-![View with a gradient in its basic state](https://github.com/UBogun/Xojo-iosLib/WikiImages/GradientUnmodified.png)
+![View with a gradient in its basic state](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/GradientUnmodified.png)
 
   
