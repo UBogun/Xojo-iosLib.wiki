@@ -22,11 +22,25 @@ You’ll find some good illustrations at the beginning of these [lecture slides.
   
 ### … and animating it.  
 Sure: iOS could exist (and probably work even a bit faster) without all those nice animations. iOSViews and alerts could just appear, an eBook reader could flip page without animation. But those features tend to make the GUI feel more organic, and the user being in most cases a human likes that in general. That’s why the UIView class comes with an arsenal of different animation methods, and subclasses often add even more to your toolbox. 
-These animations take a lot of input parameters and are therefore not that easiest to handle. And most of all, you cannot animate each property smoothly. You will find which ones you can use by looking at Apple’s developers docs which list the _animatable properties_ on the top of each view subclass if it has such. 
-### Colors  
+These animations take a lot of input parameters and are therefore not that easiest to handle. And most of all, you cannot animate each property smoothly. You will find which ones you can use by looking at Apple’s developers docs which list the _animatable properties_ on the top of each view subclass if it has such.  
+Animation is a rather complex topic. That's why you find it in a separate chapter.  
+  
+The other animatable properties of UIView are  
 Transparency is a feature that's often used in modern GUIs. You can add a touch of it if you change the view’s  
 **Alpha** value. Like most Apple properties that have a variable property it takes a Double value between 0.0 and 1.0, with 0 meaning totally transparent and 1 fully opaque.  
   
 **BackgroundColor** should be self-explaining. If your view isn’t filled completely with an image or alike, the rest will take on this color.  
+  
+**Transform** is a rather complicated thing. If you’ve looked at Apple’s docs, you might have noticed the UIView class has no angle property, limited means of scaling and the like. Nonetheless, many apps make use of transformational features. The clue behind this is the *Transform* property of type CGAffineTransform.  
+CGAffineTransform is a 3 x 3 matrix of Double values, of which 7 values can be modified. Its values are used to perform a matrix multiplication on the content of the view before it is displayed – which means, the contents stay unchanged but before they are drawn to the screen,they are scaled, rotated or moved depending on the values of the matrix.  If you are interested in the theories behind this property, here's an [article about the basic theory and how it is implemented into the CoreFoundation framework.](http://iphonedevelopment.blogspot.de/2008/10/demystifying-cgaffinetransform.html)  
+  
+But you don’t have to. What you need to know: 
+* A _Transform_ property works nondestructive. The view's content is not changed, only the way it is painted to the screen. When you reset the transform property to its default values, the view draws in its originals state again.
+* CGAffineTransform offers methods to mimic properties like an _Angle_ property and methods to mimic modifications like a _Rotate_ method would, which means modifying the existing property without resetting to the original state before.
+* The name CGAffineTransform implies that the structure belongs to the Core Graphics framework, which means that it uses hardware-accelerated optimized methods to perform its operations. If you need to scale a graphics fast, it would be wise to test if using the _SetScale_(xScale, yScale) convenience method isn't much faster than a manual redraw.  
+  
+Speaking about convenience methods. Don't worry about having to use the rather clumsy _CGAffineTransform_ methods. I have added instance methods and properties that do the handling for you. Let's test them before I end up being tl;dr for anyone.  
+  
+ 
   
 
