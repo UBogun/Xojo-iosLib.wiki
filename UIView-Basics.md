@@ -47,7 +47,7 @@ Start a new Xojo iOS project and copy iOSLib into it.
 * Give the button the caption "Transform"
 * Rightclick on the canvas, select "Add Event Handler" and select the paint event.  
   
-Now we’re gonna use the CGContext object to draw a bit into it. Enter the following:  
+* Now we’re gonna use the CGContext object to draw a bit into it. Enter the following:  
   `dim myG as new AppleCGContext(g)`  
   `dim grad as new AppleCGGradient(&c99999900, &c5D81D300, &c62003A00, &cFF000000, &cFFFF6600)`  
   `myg.DrawLinearGradient (grad, FoundationFrameWork.NSMakePoint(0,0), FoundationFrameWork.NSMakePoint(me.Width, me.Height))`  
