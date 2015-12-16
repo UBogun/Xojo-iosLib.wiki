@@ -41,6 +41,20 @@ But you don’t have to. What you need to know:
   
 Speaking about convenience methods. Don't worry about having to use the rather clumsy _CGAffineTransform_ methods. I have added instance methods and properties that do the handling for you. Let's test them before I end up being tl;dr for anyone.  
   
- 
+## Some Transform fun
+Start a new Xojo iOS project and copy iOSLib into it. 
+* Put a Xojo canvas on it, resize it to fill almost the entire iOSView, just leave a bit of space at the bottom to place a button there. 
+* Give the button the caption "Transform"
+* Rightclick on the canvas, select "Add Event Handler" and select the paint event.  
+  
+Now we’re gonna use the CGContext object to draw a bit into it. Enter the following:  
+  `dim myG as new AppleCGContext(g)`  
+  `dim grad as new AppleCGGradient(&c99999900, &c5D81D300, &c62003A00, &cFF000000, &cFFFF6600)`  
+  `myg.DrawLinearGradient (grad, FoundationFrameWork.NSMakePoint(0,0), FoundationFrameWork.NSMakePoint(me.Width, me.Height))`  
+    
+* Add an Action event handler to the button and fill it with the following lines:  
+  `dim angle as double = 30`  
+  `Canvas1.View.Rotate (angle.DegreeToRadian)`  
   
 
+  
