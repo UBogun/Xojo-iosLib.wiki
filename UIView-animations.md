@@ -1,0 +1,64 @@
+You have read in [part I](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics) of this series that UIView owns six animatable properties, which means you can use one of the class animation methods to animate transitions between positions, colors or transformations smoothly and with low CPU impact on a background chain. There are even animations for transitions between views. In this section, we will take a look at the different UIView animation concepts. For this, at first I need to  
+  
+## Blog about blocks
+The modern animation features of UIView (there is an old method too which Apple does not recommend to use anymore) use blocks for the transition code. If you haven't used blocks before: They are simply a piece of code that is conserved in memory for the time being used and called by system methods when neccessary. For the purpose of animations, there’s two kinds of blocks: One for the transitions/changes themselves, the other one works like a traditional iOS delegate that is being called when an event occurs, in this case to inform about the end of the animation.  
+  
+The way to use blocks in Xojo is to create them as (private) instance methods, wrap them in an iOSBlock (or rather an AppleBlock in iOSLib – this is an interface combining block handling for iOS and OS X) and pass their handle to the declared method.  
+I have installed a few default blocks by the names of _Transform…Block_ in the AppleView class for the most frequently used animations. You should inspect them to get a better insight in how they are handled and how to create your own. And there's a _CompletionBlock_ which fires the AnimationCompleted Event. Again, you are not bound to its use but can create and use your own custom block.  
+  
+### Animation Practice  
+* Do you still have the demo project from part I? If not, create it again please.  
+* Change the code in the action event handler of the button to read  
+`  canvas1.AnimateScale (0.5)`  
+  
+Now run the project. On each tap on the button, the control resizes smoothly to half of its size.  
+When you examine the parameters for AnimateScale, you see there's a lot of optional ones you can pass too. This structure is (with slight modifications) true for every UIView block animation feature. Here’s ho it works:
+  
+> AnimateScale(xScale as Double, YScale as Double = 0, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut)  
+  
+* The first parameter(s) is/are of course the **animation end values**. Like the Scale method, you can either pass separate values for the x and y axis or only one for a proportional scale.  
+Other animation methods take the backgroundcolor, the Rectangle for _Bounds_ or _Frame_, the Point for _Center_ or a Double value for the _Alpha_ property.  
+  
+* Next you define the animation duration in seconds. Standard is 0.2 seconds.  
+  
+* The UIViewAnimationCurve is an enumeration parameter to define the acceleration/deceleration curve for the animation. A linear movement looks unnatural – in real life there's an acceleration phase and and deceleration phase for physical objects. That's why the default value for this parameter is EaseInEaseOut. The enumeration in full:
+
+Name | Explanation
+-----|-------------
+EaseInEaseOut | smooth acceleration to top speed, smooth deceleration to 0.
+EaseIn | Smooth accelearation, sudden stop.
+EaseOut | Immediate top speed, smooth deceleration to 0.
+Linear | Immediate top speed, immediate stop.
+  
+The controlextension methods restrict themselves to these parameters. Zoom into the Controlextension.AnimateScale method please, and you will see that there's an additional one you can use too (via the _View_ property As AppleView of the controlextension, or by extending/adding your own custom animation methods. The animateScale method uncut:  
+  
+`Sub AnimateScale(extends c as ioscontrol, xScale as Double, YScale as Double = 0, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut)`
+  `if YScale = 0 then YScale = xScale`
+  `dim transform as CGAffineTransform = TransformExtension.CGAffineTransformScale (c.view.transform, xScale, YScale)`
+  `c.View.AnimateTransform (transform, AppleViewAnimationOption.OptionNone, Seconds, curve)`
+`End Sub`  
+  
+In the first line, yScale is set to XScale for a proportional scale if YScale is 0.
+In the second line, a new CGAffineTransform is created that takes the current transform property of the view and resizes it.  
+The last line finally calls the AppleView.AnimateTransform instance method with an AppleViewAnimationOption of OptionNone. A what?  
+  
+## AppleViewAnimationOption
+is a helper class for an integer bitmask Apple uses to set a lot of animation options. To be exact, Apple uses an even more complex bitmask that combines these options, the _UIViewAnimationCurve_ value and a _Transition_ enumeration value we haven’t talked about yet. But one after another:  
+  
+_AppleViewAnimationOption_ contains values that determine the behavior of the animation. They are booleans you can set individually, or you can use (or add more) one of the predefined options:  
+  
+Boolean Value | Description
+--------------|------------
+AllowAnimatedContent | If True, the view is animated by redrawing it. If false, a snapshot is taken.
+AllowUserInteraction | Usually Gestures like taps on controls will not be registered during an animation phase. If true, the views still respond during animations.
+AutoReverse | The animation will return to the previous state before it ends.
+BeginFromCurrentState | If true, will start the animation even if there is another animation in progress. If false, will wait until the other animation finishes.
+LayoutSubviews | If true, will animate / redraw subviews during the animation too.
+OverrideInheritedCurve| If there's another animation going on, the current animation will inherit this one’s animation curve. You can avoid this behavior by setting this value true.
+OverrideInheritedDuration | Like above, only for the duration time.
+OverrideInheritedOptions | A shortcut for both upper options: If true, will not inherit animation curve nor any other option from ongoing animations.
+Repeat | If true, repeats the animation endlessly. Should often better be combined with _AutoReverse_ fur pulsing animations.
+ShowHideTransitionViews | If you perform a transition between views (both must be children of the same superview), usually the to-transition-view is added and the from-transition view is removed from the parent's subviews. If _ShowHideTransitionViews_ is true, they are set to be hidden or shown instead.
+
+
+
