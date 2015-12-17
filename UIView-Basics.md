@@ -27,7 +27,7 @@ Sure: iOS could exist (and probably work even a bit faster) without all those ni
 These animations take a lot of input parameters and are therefore not the easiest to handle. And most of all, you cannot animate each property smoothly. You will find which ones you can use by looking at Apple’s developers docs which list the _animatable properties_ on the top of each view subclass if it has such.  
 Animation is a rather complex topic. That's why you find it in a separate chapter.  
   
-The other animatable properties of UIView are  
+### The other animatable properties of UIView are:  
 Transparency is a feature that's often used in modern GUIs. You can add a touch of it if you change the view’s  
 **Alpha** value. Like most Apple properties that have a variable property it takes a Double value between 0.0 and 1.0, with 0 meaning totally transparent and 1 fully opaque.  
   
