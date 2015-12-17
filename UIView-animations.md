@@ -95,7 +95,7 @@ This method takes the three option values and combines them to the value the ani
   
 After too much text again, finally time for another
   
-### practice
+### Practice
 Replace the code in the button action event handler with the following lines:
 
 `  dim transform as CGAffineTransform = TransformExtension.CGAffineTransformScale (canvas1.view.transform, 0.5)`  
@@ -125,6 +125,7 @@ Run the project: Voilà!
 How about adding a small, short pulse to the action event handler view of a button to make it look alive when it's clicked? A textfield that shakes after a wrong value was entered? A pulsating control light?  
 Really, I would encourage you to try a few implementations now on your own to get a feeling for the animations. Remember, with a custom completion method you can even chain animations: Make one completion block invoke another animation.  
   
+### Animating several views at once
 And when you’re done with that, remember that the Animation method is a class method, not an instance method. Which means you do not have to restrict yourself to animating one view only. There’s another animation convenience method in the AppleView class:  
   
 **AnimateBlock** which takes an AppleBlock/iOSBlock. In it, you can address each view available from the scope of the object you install the method which will be converted to a block. The animations in this block will all run parallel.  
