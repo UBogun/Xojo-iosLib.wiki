@@ -61,10 +61,31 @@ Repeat | If true, repeats the animation endlessly. Should often better be combin
 ShowHideTransitionViews | If you perform a transition between views (both must be children of the same superview), usually the to-transition-view is added and the from-transition view is removed from the parent's subviews. If _ShowHideTransitionViews_ is true, they are set to be hidden or shown instead.
   
 Additionally, you can use one of 4 presets for frequently used options:  
-Preset Name | Description
+  
+Preset Name | Description  
 ------------|-----------
 OptionAutoReverse | An option object with _AutoReverse_ = true
 OptionNone | The same as "New" – all options off
 OptionRepeat | An option object with _Repeat_ = true
 OptionRepeatAndReverse | An option object with _Repeat_ = true and _AutoReverse_ = true  
   
+And like written above that's not all about the option bitmask Apple expects. Another animation enumeration is added:
+  
+## UIViewAnimationTransition
+The transition options add another spice to the animations. Basically there's three flavors of them:
+* Flip
+* Curl
+* CrossDissolve
+
+**Flip** comes in 4 directions and animates the transition in a way resembling the flipping of a card – it is turned around to its back, the direction indicating from which side. Of course the resulting view is not really the backside of it, but you can change a view's content during this animation to make it look exactly so.  
+**Curl** is the nice animation you know from flipping pages in ebooks: One corner of the view is lifted and pulled until the underlying object is visible. A curl can appear beginning at the top or at the bottom.  
+**CrossDissolve** performs a crossfade between starting and end animation state.  
+  
+  
+For combining these three option values into one, use the AppleView shared method 
+## AnimationOption
+Its parameters are
+
+`AnimationOption (Option as AppleViewAnimationOption, curve as UIVIewAnimationCurve, transition as UIVIewAnimationTransition) As UInteger`  
+  
+This method takes the three option values and combines them to the value the animation method finally expects.
