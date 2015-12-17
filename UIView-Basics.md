@@ -33,7 +33,8 @@ Another way to manipulate the position of a view is its
 These three properties are connected. If you change the view's center, you change its frame respectively.  
 You’ll find some good illustrations at the beginning of these [lecture slides.](http://de.slideshare.net/onoaonoa/cs193p-lecture-5-view-animation) 
 
-![View position properties](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/ViewandSubview.png)
+![View position properties](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/ViewandSubview.png)  
+_Frame, View and Center properties for a view with a width of 700 and a height of 500 points positioned at x = 50, y = 350 in its superview._
   
 ### … and animating it.  
 Sure: iOS could exist (and probably work even a bit faster) without all those nice animations. iOSViews and alerts could just appear, an eBook reader could flip pages without animation. But those features tend to make the GUI feel more organic, and the user being in most cases a human likes that in general. That’s why the UIView class comes with an arsenal of different animation methods, and subclasses often add even more to your toolbox. 
