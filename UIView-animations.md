@@ -128,5 +128,11 @@ Really, I would encourage you to try a few implementations now on your own to ge
 And when you’re done with that, remember that the Animation method is a class method, not an instance method. Which means you do not have to restrict yourself to animating one view only. There’s another animation convenience method in the AppleView class:  
   
 **AnimateBlock** which takes an AppleBlock/iOSBlock. In it, you can address each view available from the scope of the object you install the method which will be converted to a block. The animations in this block will all run parallel.  
+  
+Or you can use the
+**AppleView.AnimateWithDuration** (duration as Double, animations as ptr, completion as ptr, delay as double = 0, options as uinteger = 0)  
+class method which has a bit different order of parameters. _Animations_ must be the handle of your animation block, _completion_ the handle of a completion block and options the Result of the _AnimateOption_ class method.  
+  
+
 
   
