@@ -82,7 +82,7 @@ These constraints define the relation between different anchors of two views. By
 We will play with some subview features in a later article. For now it's enough to know that as long as you want it to be shown on screen,  
 > Every view has at least one superview.
   
-The basic UIView in iOS is Called UIWindow – in iOSLib AppleWindow of course –, and it is the view to which iOSViews attaches, these themselves carrying different subclasses of UIViews in Form of controls.  
+The basic UIView in iOS is Called UIWindow – in iOSLib AppleWindow of course –, and it is the view to which iOSViews attach, these themselves carrying different subclasses of UIViews in Form of controls.  
   
 With that in mind, it becomes clear what happened when you inspect the Auto-Layout properties of your canvas in Xojo. On tapping the Transform button, the visual display of the gradient view was rotated (it was not repainted! When you put a breakpoint on some line in the canvas’ paint event and run the project, you will see that the paint event is only called once!). But after the rotation the layoutconstraints were calculated, and depending on how you or Xojo set them the resulting image may appear distorted or it gets completely out of sight because the constraints calculate the now rotated anchors of the gradient view to a position outside of the display.  
   
