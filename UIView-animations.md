@@ -143,8 +143,16 @@ Or you can use the
 class method which has a bit different order of parameters. _Animations_ must be the handle of your animation block, _completion_ the handle of a completion block and options the Result of the _AnimateOption_ class method.  
   
   
-## Time for a break!
-Nice until here? Stay tuned! We are by far not finished with UIView animations.  
+## Once again with more feeling!
+Nice until here? But that's by far not all! The animations are nice and work well in many places. Sometimes this isn't enough. When you scroll a UITableView (aka iOSTable) fast, its last cells will cross the limit and then snap back elastically. You don't need to program such animations by hand. They are rather a case for  
+  
+### Spring animations
+Spring animations work exactly like the animations you know by now, but with added elasticity: If you shoot the property towards a certain value fast enough, it will shoot over the target value and then snap back like being attached to an elastic string.  
+  
+Spring animations have exactly the same syntax like the other block animations with two additional Double values at the end:  
+* DampingRatio and
+* Velocity  
+
 
 
   
