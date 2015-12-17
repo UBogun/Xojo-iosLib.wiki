@@ -91,4 +91,35 @@ Its parameters are
 
 `AnimationOption (Option as AppleViewAnimationOption, curve as UIVIewAnimationCurve, transition as UIVIewAnimationTransition) As UInteger`  
   
-This method takes the three option values and combines them to the value the animation method finally expects.
+This method takes the three option values and combines them to the value the animation method finally expects.  
+  
+After too much text again, finally time for another
+  
+### practice
+Replace the code in the button action event handler with the following lines:
+
+`  dim transform as CGAffineTransform = TransformExtension.CGAffineTransformScale (canvas1.view.transform, 0.5)`  
+  `dim animationoption as AppleViewAnimationOption = AppleViewAnimationOption.OptionAutoReverse`  
+  `dim curve as appleview.UIVIewAnimationCurve = AppleView.UIVIewAnimationCurve.EaseInEaseOut`  
+  `canvas1.view.AnimateTransform (transform, animationoption, 1, curve)`  
+  
+In the first line, we define a CGAffineTransform that modifies the current _Transform_ property to a new one that is resized by -50%.  
+In the second line, we declare an AnimationOption that reverse the animation.  
+We could save the third line because EaseInEaseOut is the standard. Anyway, I would recommend to modify this line to see the results of the other options too.  
+And in the last line, the animation is invoked, with a duration of 1 second.  
+  
+Now run this and you will see the square shrinking to its half, returning to its original state and then suddenly flipping back to 50%. Isn't the animation supposed to return? Yes, that's what it does, but on finish it copies the end values of the animation to its current state. In most cases, that's not what we want. The view should return to its original state. 
+You can do so too easily:  
+  
+* Create a new method in your view and name it _ResetBlock_
+* Enter the following line into ResetBlock:  
+`canvas1.ResetTransformation`  
+* Replace the animation call in your event handler by the following two lines:  
+`  dim block as new AppleBlock (AddressOf resetBlock)`  
+  `canvas1.view.AnimateTransform (transform, animationoption, 1, curve, 0, block)`  
+  
+Now, instead of the standard completion block being called, we make the animation method use our own ResetBlock that puts the Canvas’ _Transform_ property back into identity state.  
+Run the project: Voilà!  
+  
+How about adding a small, short pulse to the action event handler view of a button to make it alive when it's clicked?
+  
