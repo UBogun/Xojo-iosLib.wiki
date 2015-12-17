@@ -32,10 +32,10 @@ Linear | Immediate top speed, immediate stop.
   
 The controlextension methods restrict themselves to these parameters. Zoom into the Controlextension.AnimateScale method please, and you will see that there's an additional one you can use too (via the _View_ property As AppleView of the controlextension, or by extending/adding your own custom animation methods. The animateScale method uncut:  
   
-`Sub AnimateScale(extends c as ioscontrol, xScale as Double, YScale as Double = 0, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut)`
-  `if YScale = 0 then YScale = xScale`
-  `dim transform as CGAffineTransform = TransformExtension.CGAffineTransformScale (c.view.transform, xScale, YScale)`
-  `c.View.AnimateTransform (transform, AppleViewAnimationOption.OptionNone, Seconds, curve)`
+`Sub AnimateScale(extends c as ioscontrol, xScale as Double, YScale as Double = 0, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut)`  
+  `if YScale = 0 then YScale = xScale`  
+  `dim transform as CGAffineTransform = TransformExtension.CGAffineTransformScale (c.view.transform, xScale, YScale)`  
+  `c.View.AnimateTransform (transform, AppleViewAnimationOption.OptionNone, Seconds, curve)`  
 `End Sub`  
   
 In the first line, yScale is set to XScale for a proportional scale if YScale is 0.
