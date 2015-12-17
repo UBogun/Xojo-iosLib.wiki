@@ -4,7 +4,7 @@ If you take a closer look into the [AppleView](https://github.com/UBogun/Xojo-io
   
 ## Construction time
 The constructor takes a NSRectangle as input parameter. Makes sense, because a rectangular shape needs to have rectangular dimensions. A line of code like  
-`Dim myNewView As New AppleView (FoundationFramework.NSMakeRect (0,0,100,100)`  
+`Dim myNewView As New AppleView (FoundationFramework.NSMakeRect (0,0,100,100))`  
 would create a square at the upper left of the screen (if you add it to the screen view, that is). To be honest, you will rarely do so but use one of the specialized UIView subclasses. Anyway, they may have additional parameters in their constructors, but you will always have to define their rectangle.  
 In the majority of cases, you will place the control on the Xojo IDE workspace visually.  
   
