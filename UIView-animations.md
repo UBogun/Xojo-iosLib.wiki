@@ -123,7 +123,15 @@ The 0 defines the optional delay parameter after which (in seconds) the animatio
 Run the project: Voilà!  
   
 How about adding a small, short pulse to the action event handler view of a button to make it look alive when it's clicked? A textfield that shakes after a wrong value was entered? A pulsating control light?  
-Really, I would encourage you to try a few implementations now on your own to get a feeling for the animations. Remember, with a custom completion method you can even chain animations: Make one completion block invoke another animation.  
+Really, I would encourage you to try a few implementations now on your own to get a feeling for the animations. Remember, with a custom completion method you can even chain animations: Make one completion block invoke another animation. 
+  
+The predefined animation methods together with their first parameter are:
+* **AnimateAlpha** (NewAlpha As Double)
+* **AnimateBackgroundColor** (NewColor As Color)
+* **AnimateScale** (XScale as Double, _opt._ YScale as Double)
+* **AnimateSize** (Width As Double, Height As Double): Animates the bounds
+* **AnimateTransform** (aTransform As CGAffineTransform)
+* **AnimateBlock** (Block As AppleBlock / iOSBlock): for custom or multiple animations, see below.  
   
 ### Animating several views at once
 And when you’re done with that, remember that the Animation method is a class method, not an instance method. Which means you do not have to restrict yourself to animating one view only. There’s another animation convenience method in the AppleView class:  
