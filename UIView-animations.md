@@ -22,7 +22,8 @@ Other animation methods take the backgroundcolor, the Rectangle for _Bounds_ or 
 * Next you define the animation duration in seconds. Standard is 0.2 seconds.  
   
 * The UIViewAnimationCurve is an enumeration parameter to define the acceleration/deceleration curve for the animation. A linear movement looks unnatural – in real life there's an acceleration phase and and deceleration phase for physical objects. That's why the default value for this parameter is EaseInEaseOut. The enumeration in full:
-
+  
+## UIViewAnimationCurve
 Name | Explanation
 -----|-------------
 EaseInEaseOut | smooth acceleration to top speed, smooth deceleration to 0.
