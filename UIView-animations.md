@@ -1,3 +1,6 @@
+![Different block animations at work](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/BlockAnimationsDemo.png)  
+_Different block animations at work in the Block animations demo in the Demo projects folder of iOSLib_  
+  
 You have read in [part I](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics) of this series that UIView owns six animatable properties, which means you can use one of the class animation methods to animate transitions between positions, colors or transformations smoothly and with low CPU impact on a background chain. There are even animations for transitions between views. In this section, we will take a look at the different UIView animation concepts. For this, at first I need to  
   
 ## Blog about blocks
