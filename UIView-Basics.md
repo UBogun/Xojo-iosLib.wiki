@@ -2,6 +2,17 @@ In iOS, every control you see on the device is a subclass based on UIView (Apple
   
 If you take a closer look into the [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) class, you will notice that it is much more than just a rectangular array of pixels. It is indeed a container that takes care about the visualization of its defined area, and its final look can be the result of computations based on its contents. The number of features can be quite overwhelming. That's why I try to break it up a bit into smaller pieces.  
   
+Contents | where to find  
+---------| -------------
+Alpha | This document
+Animatable properties | this document
+Animations | [Part II](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-animations)
+BackgroundColor | this document
+Constructor | this document
+Positioning | This document
+
+
+
 ## Construction time
 The constructor takes a NSRectangle as input parameter. Makes sense, because a rectangular shape needs to have rectangular dimensions. A line of code like  
 `Dim myNewView As New AppleView (FoundationFramework.NSMakeRect (0,0,100,100))`  
@@ -112,4 +123,4 @@ which is a shortcut for
 And to invert a transformation, like a rotation back to original, use
 `Canvas1.InvertTransformation`  
   
-That concludes the first part of UIView basics – and we only discussed the animatable properties. Now imagine you could use the highly optimized features of these properties for smooth animations and transitions, only defining some parameters and the system will do the rest, on the GPU, in a background thread. Which is exactly what the next part of the basics will cover.
+That concludes the first part of UIView basics – and we only discussed the animatable properties. Now imagine you could use the highly optimized features of these properties for smooth animations and transitions, only defining some parameters and the system will do the rest, on the GPU, in a background thread. Which is exactly what the [next part of the series](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-animations) does cover.
