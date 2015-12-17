@@ -67,7 +67,7 @@ You should now see an iOSView with a nice gradient, something like this:
 Now tap the button. What’s this? Very probably your view has changed its form, is only partially visible, maybe it simply disappeared. How come?  
   
 ## A view comes never alone
-Remember I talked about autolayout influencing the positioning of views in animations? It’s not only true for animations, it’s true for everything that has to do with the view’s _Frame_, _Bounds_ or _Center_ property? On a technical base we’re not, we only changed the _Transform_ property. But _Transform_ calculates the final visual positioning of the view and takes the layoutconstraints into accounts.  
+Remember I talked about autolayout influencing the positioning of views in animations? It’s not only true for animations, it’s true for everything that has to do with the view’s _Frame_, _Bounds_ or _Center_ property. On a technical base we’re not, we only changed the _Transform_ property. But _Transform_ calculates the final visual positioning of the view and takes the layoutconstraints into accounts.  
 These constraints define the relation between different anchors of two views. By placing the Canvas on the iOSView, we established a relationship between both. The canvas has become a child of the iOSView. In Apple’s terms that sentence reads as   
   
 > The canvas as a UIView has become a subview of the iOSView (which is another instance of a class based on UIView).  
