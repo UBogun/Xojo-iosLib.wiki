@@ -59,6 +59,12 @@ OverrideInheritedDuration | Like above, only for the duration time.
 OverrideInheritedOptions | A shortcut for both upper options: If true, will not inherit animation curve nor any other option from ongoing animations.
 Repeat | If true, repeats the animation endlessly. Should often better be combined with _AutoReverse_ fur pulsing animations.
 ShowHideTransitionViews | If you perform a transition between views (both must be children of the same superview), usually the to-transition-view is added and the from-transition view is removed from the parent's subviews. If _ShowHideTransitionViews_ is true, they are set to be hidden or shown instead.
-
-
-
+  
+Additionally, you can use one of 4 presets for frequently used options:  
+Preset Name | Description
+------------|-----------
+OptionAutoReverse | An option object with _AutoReverse_ = true
+OptionNone | The same as "New" – all options off
+OptionRepeat | An option object with _Repeat_ = true
+OptionRepeatAndReverse | An option object with _Repeat_ = true and _AutoReverse_ = true  
+  
