@@ -81,6 +81,8 @@ The transition options add another spice to the animations. Basically there's th
 **Curl** is the nice animation you know from flipping pages in ebooks: One corner of the view is lifted and pulled until the underlying object is visible. A curl can appear beginning at the top or at the bottom.  
 **CrossDissolve** performs a crossfade between starting and end animation state.  
   
+**Be aware that the transition value is only taken into respect for transition animations. See the section below. In a property animation, animations are performed like called with Transition.None.**  
+  
   
 For combining these three option values into one, use the AppleView shared method 
 ## AnimationOption
