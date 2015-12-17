@@ -142,6 +142,9 @@ Or you can use the
 **AppleView.AnimateWithDuration** (duration as Double, animations as ptr, completion as ptr, delay as double = 0, options as uinteger = 0)  
 class method which has a bit different order of parameters. _Animations_ must be the handle of your animation block, _completion_ the handle of a completion block and options the Result of the _AnimateOption_ class method.  
   
+  
+## Time for a break!
+Nice until here? Stay tuned! We are by far not finished with UIView animations.  
 
 
   
