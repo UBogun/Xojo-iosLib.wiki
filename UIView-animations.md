@@ -175,3 +175,14 @@ The standard values for velocity and damping ratio are 1.0. You should start a f
   
 That’s the shrinking and return-to-original gradient square again. We define a small _DampingRatio_ and a relatively high _Velocity_. When you tap on the _Transform_ button, the square resizes very fast, but to a smaller ratio than 0.5 and wiggles around this scale factor for a short time, then the resize is reversed. Quite bouncy!  
   
+The SpringAnimate methods all follow the parameter scheme  
+> NewValue, options as AppleViewAnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as AppleBlock = nil
+  
+Just like the animate methods, the following convenience methods are predefined in AppleView:  
+* **SpringAnimateAlpha** (NewAlpha As Double)
+* **SpringAnimateBackgroundColor** (NewColor As Color)
+* **SpringAnimateScale** (XScale as Double, _opt._ YScale as Double)
+* **SpringAnimateSize** (Width As Double, Height As Double): Animates the bounds
+* **SpringAnimateTransform** (aTransform As CGAffineTransform)
+* **SpringAnimateBlock** (Block As AppleBlock / iOSBlock): for custom or multiple animations, see below.  
+  
