@@ -152,7 +152,7 @@ Nice until here? But that's by far not all! The animations are nice and work wel
 ### Spring animations
 Spring animations work exactly like the animations you know by now, but with added elasticity: If you shoot the property towards a certain value fast enough, it will shoot over the target value and then snap back like being attached to an elastic string.  
   
-Spring animations have exactly the same syntax like the other block animations with two additional Double values at the end:  
+Spring animations have exactly the same syntax like the other block animations with two additional Double values at the beginning:  
 * DampingRatio and
 * Velocity  
 
@@ -161,4 +161,17 @@ You still define an end value to animate to and all the other (optional) paramet
 ![SpringAnimation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/SpringanimationVelDamp.png)  
 _The view with a yellow circle shoots with a velocity towards the end point._  
 
+Depending on the balance between the forces of velocity and damping, the property may swing way over the endpoint, will be pulled back and, depending on the damping ratio, could swing back below the endpoint, again over it and so fort until it finally settles. This is true for all animatable properties. A _SpringanimateColor_ with a high velocity will not produce a simple transition from startcolor to endcolor, but flicker around in different colors until it finally calms down.  
+  
+The standard values for velocity and damping ratio are 1.0. You should start a few experiments now with different values for them to get a feeling for the spring animations:  
+  
+* Replace the code in the button action event handler so that it reads  
+  
+`  dim transform as CGAffineTransform = TransformExtension.CGAffineTransformScale (canvas1.view.transform, 0.5)`  
+  `dim animationoption as AppleViewAnimationOption = AppleViewAnimationOption.OptionAutoReverse`  
+  `dim curve as appleview.UIVIewAnimationCurve = AppleView.UIVIewAnimationCurve.EaseInEaseOut`  
+  `dim block as new AppleBlock (AddressOf resetBlock)`  
+  `canvas1.view.SpringAnimateTransform (transform, animationoption, 0.1, 20, 1, curve, 0, block)`  
+  
+That’s the shrinking and return-to-original gradient square again. We define a small _DampingRatio_ and a relatively high _Velocity_. When you tap on the _Transform_ button, the square resizes very fast, but to a smaller ratio than 0.5 and wiggles around this scale factor for a short time, then the resize is reversed. Quite bouncy!  
   
