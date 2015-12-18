@@ -156,6 +156,9 @@ Spring animations have exactly the same syntax like the other block animations w
 * DampingRatio and
 * Velocity  
 
-
+You still define an end value to animate to and all the other (optional) parameters. This time you don't initiate a travel towards the end value, but you "shoot" the property wit a certain velocity towards it. The damping ratio works against this force and tries to settle the property at the endpoint.  
+  
+![SpringAnimation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/SpringanimationVelDamp.png)  
+_The view with a yellow circle shoots with a velocity towards the end point._  
 
   
