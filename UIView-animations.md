@@ -131,9 +131,9 @@ Really, I would encourage you to try a few implementations now on your own to ge
 The predefined animation methods together with their first parameter are:
 * **AnimateAlpha** (NewAlpha As Double)
 * **AnimateBackgroundColor** (NewColor As Color)
+* **AnimateBounds** (Width As Double, Height As Double)
 * **AnimateFrame** (NewFrame As FoundationFramework.NSRect)
 * **AnimateScale** (XScale as Double, _opt._ YScale as Double)
-* **AnimateSize** (Width As Double, Height As Double): Animates the bounds
 * **AnimateTransform** (aTransform As CGAffineTransform)
 * **AnimateBlock** (Block As AppleBlock / iOSBlock): for custom or multiple animations, see below.  
   
@@ -182,9 +182,11 @@ The SpringAnimate methods all follow the parameter scheme
 Just like the animate methods, the following convenience methods are predefined in AppleView:  
 * **SpringAnimateAlpha** (NewAlpha As Double)
 * **SpringAnimateBackgroundColor** (NewColor As Color)
+* **SpringAnimateBounds** (Width As Double, Height As Double)
 * **SpringAnimateFrame** (NewFrame As FoundationFramework.NSRect)
 * **SpringAnimateScale** (XScale as Double, _opt._ YScale as Double)
-* **SpringAnimateSize** (Width As Double, Height As Double): Animates the bounds
 * **SpringAnimateTransform** (aTransform As CGAffineTransform)
 * **SpringAnimateBlock** (Block As AppleBlock / iOSBlock): for custom or multiple animations.  
+  
+Again, feel free to add more – and take the freedom to send a pull request to make them available for others, please!  
   
