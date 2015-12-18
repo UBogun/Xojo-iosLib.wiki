@@ -164,8 +164,11 @@ _The view with a yellow circle shoots with a velocity towards the end point._
 
 Depending on the balance between the forces of velocity and damping, the property may swing way over the endpoint, will be pulled back and, depending on the damping ratio, could swing back below the endpoint, again over it and so fort until it finally settles. This is true for all animatable properties. A _SpringanimateColor_ with a high velocity will not produce a simple transition from startcolor to endcolor, but flicker around in different colors until it finally calms down.  
   
-The standard values for velocity and damping ratio are 1.0. You should start a few experiments now with different values for them to get a feeling for the spring animations:  
+The standard value for velocity is 0.5 and for damping ratio 1.0. You should start a few experiments now with different values for them to get a feeling for the spring animations. In general,  
+> **DampingRatio:** To smoothly decelerate the animation without oscillation, use a value of 1. Employ a damping ratio closer to zero to increase oscillation.  
+> **Velocity:** A value of 1 corresponds to the total animation distance traversed in one second. For example, if the total animation distance is 200 points and you want the start of the animation to match a view velocity of 100 pt/s, use a value of 0.5.  
   
+### Practice 
 * Replace the code in the button action event handler so that it reads  
   
 `  dim transform as CGAffineTransform = TransformExtension.CGAffineTransformScale (canvas1.view.transform, 0.5)`  
