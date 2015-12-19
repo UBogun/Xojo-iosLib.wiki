@@ -179,7 +179,7 @@ The standard value for velocity is 0.5 and for damping ratio 1.0. You should sta
   
 That’s the shrinking and return-to-original gradient square again. We define a small _DampingRatio_ and a relatively high _Velocity_. When you tap on the _Transform_ button, the square resizes very fast, but to a smaller ratio than 0.5 and wiggles around this scale factor for a short time, then the resize is reversed. Quite bouncy!  
   
-![SpringAnimation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/SpringAnimateRectangle.gif)  
+![SpringAnimation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/SpringAnimateRectanglefast.gif)  
 _In slow motion: The rectangle snapping back to original size._  
   
   
