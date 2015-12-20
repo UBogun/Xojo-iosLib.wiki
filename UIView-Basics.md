@@ -39,7 +39,7 @@ _Frame, View and Center properties for a view with a width of 700 and a height o
 ### … and animating it.  
 Sure: iOS could exist (and probably work even a bit faster) without all those nice animations. iOSViews and alerts could just appear, an eBook reader could flip pages without animation. But those features tend to make the GUI feel more organic, and the user being in most cases a human likes that in general. That’s why the UIView class comes with an arsenal of different animation methods, and subclasses often add even more to your toolbox. 
 These animations take a lot of input parameters and are therefore not the easiest to handle. And most of all, you cannot animate each property smoothly. You will find which ones you can use by looking at Apple’s developers docs which list the _animatable properties_ on the top of each view subclass if it has such.  
-Animation is a rather complex topic. That's why you find it in a separate chapter.  
+Animation is a rather complex topic. That's why you find it in [a separate chapter](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-animations).  
   
 ### The other animatable properties of UIView are:  
 Transparency is a feature that's often used in modern GUIs. You can add a touch of it if you change the view’s  
