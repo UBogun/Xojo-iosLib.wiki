@@ -129,10 +129,13 @@ How about adding a small, short pulse to the action event handler view of a butt
 Really, I would encourage you to try a few implementations now on your own to get a feeling for the animations. Remember, with a custom completion method you can even chain animations: Make one completion block invoke another animation. 
   
 The predefined animation methods together with their first parameter are:
-* **AnimateAlpha** (NewAlpha As Double)
+* **AnimateAlpha** (NewAlpha As Double)  
 ![Alpha animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateAlpha.gif)  
 _Alpha animation on the gradient rectangle_  
 * **AnimateBackgroundColor** (NewColor As Color)
+> Caution: Some UIView subtypes (and UIView itself being one of them) cannot animate their backgroundcolor. Any change to this property during a block animation will change the color immediately. You can use this method on an iOSView for example:  
+![BackgroundColor animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateBGColor.gif)  
+_BackgroundColor animation on the iOSView_  
 * **AnimateBounds** (Width As Double, Height As Double)
 * **AnimateFrame** (NewFrame As FoundationFramework.NSRect)
 * **AnimateScale** (XScale as Double, _opt._ YScale as Double)
