@@ -21,6 +21,8 @@ You can combine these transitions with property animations, but again not every 
 ![FlipFromBottom](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionFrameFlipFromBottom.gif)  
 _TransitionWithFrame on gradient rectangle: **FlipFromBottom**_  
   
+  
+
 ![FlipFromLeft](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionAlphaFlipFromLeft.gif)  
 _TransitionWithAlpha on gradient rectangle: **FlipFromLeft**_  
   
