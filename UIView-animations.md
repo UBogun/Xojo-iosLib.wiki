@@ -128,7 +128,7 @@ Run the project: Voilà!
 How about adding a small, short pulse to the action event handler view of a button to make it look alive when it's clicked? A textfield that shakes after a wrong value was entered? A pulsating control light?  
 Really, I would encourage you to try a few implementations now on your own to get a feeling for the animations. Remember, with a custom completion method you can even chain animations: Make one completion block invoke another animation. 
   
-The predefined animation methods together with their first parameter are:
+The predefined animation methods together with their first parameter that are accessible for every Xojo control via the iOSControlExtension module of iOSLib are:
 * **AnimateAlpha** (NewAlpha As Double)   
 > Additionally, two convenience methods  
 **FadeIn** (Seconds As Double) and  
@@ -145,8 +145,9 @@ Caution: Some UIView subtypes (and UIView itself being one of them) cannot anima
 ![BackgroundColor animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateBGColor.gif)  
 _BackgroundColor animation on the iOSView_  
   
-* **AnimateBounds** (Width As Double, Height As Double)
-* **AnimateFrame** (NewFrame As FoundationFramework.NSRect)
+* **AnimateBounds** (Width As Double, Height As Double)  
+* **AnimateCenter** (X As Double, Y as Double)
+* **AnimateFrame** (NewFrame As Xojo.Core.Rect)  
 * **AnimateScale** (XScale as Double, _opt._ YScale as Double)
 * **AnimateTransform** (aTransform As CGAffineTransform)
 * **AnimateBlock** (Block As AppleBlock / iOSBlock): for custom or multiple animations, see below.  
