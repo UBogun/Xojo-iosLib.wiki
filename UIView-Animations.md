@@ -231,6 +231,9 @@ Just like the animate methods, the following convenience methods are predefined 
 * **SpringAnimateTransform** (aTransform As CGAffineTransform)
 * **SpringAnimateBlock** (Block As AppleBlock / iOSBlock): for custom or multiple animations.  
   
+And like MoveTo:
+* **SpringMoveTo** (X as Double, Y As Double): Performs a _Frame_ spring animation.
+  
 Again, feel free to add more – and take the freedom to send a pull request to make them available for others, please!  
 I will not add any animated screenshots here; I guess it's much better to do some experiments on your own to get an idea about the optimum SpringAnimation parameters for your purpose.  
   
