@@ -16,8 +16,11 @@ CrossDissolve | The original view fades
 CurlDown | A "pages" animation starting at the top
 CurlUp | A "pages" animation starting at the bottom
   
-You can combine these transitions with property animations, but again not every type of UIView will react fully. Here are the transition animations, partly combined with a property animation (and usually reversed):  
-
+You can combine these transitions with property animations, but again not every type of UIView will react fully. Here are the transition animations, partly combined with a property animation (and usually reversed, so only one for bottom and left and none for top and right):  
+  
 ![FlipFromBottom](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionFrameFlipFromBottom.gif)  
-_TransitionWithFrame on gradient rectangle; **FlipFromBottom**_  
+_TransitionWithFrame on gradient rectangle: **FlipFromBottom**_  
+  
+![FlipFromLeft](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionAlphaFlipFromLeft.gif)  
+_TransitionWithAlpha on gradient rectangle: **FlipFromLeft**_  
   
