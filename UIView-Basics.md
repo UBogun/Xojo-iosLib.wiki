@@ -5,10 +5,11 @@ If you take a closer look into the [AppleView](https://github.com/UBogun/Xojo-io
 Contents | where to find  
 ---------| -------------
 Alpha | This document
-Animatable properties | this document
+Animatable properties | This document
 Animations | [Part II](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-animations)
-BackgroundColor | this document
-Constructor | this document
+BackgroundColor | This document
+Constructor | This document
+Transitions | [Part III](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Transitions)
 Positioning | This document
 
 
