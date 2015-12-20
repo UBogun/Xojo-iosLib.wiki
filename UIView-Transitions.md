@@ -29,3 +29,9 @@ _TransitionWithFrame on gradient rectangle: **FlipFromBottom**_
 ![FlipFromLeft](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionAlphaFlipFromLeft.gif)  
 _TransitionWithAlpha on gradient rectangle: **FlipFromLeft**_  
   
+
+***
+
+![CurlDown](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionBGColorCurlDown.gif)  
+_TransitionWithColor on iOSVIew: **CurlDown**_  
+  
