@@ -140,7 +140,8 @@ _Alpha animation on the gradient rectangle_
   
 * **AnimateBackgroundColor** (NewColor As Color)   
 >   
-Caution: Some UIView subtypes (and UIView itself being one of them) cannot animate their backgroundcolor. Any change to this property during a block animation will change the color immediately. You can use this method on an iOSView for example:   
+Caution: Some UIView subtypes (and UIView itself being one of them) cannot animate their backgroundcolor. Any change to this property during a block animation will change the color immediately. You can use this method on an iOSView for example:  
+>   
 ![BackgroundColor animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateBGColor.gif)  
 _BackgroundColor animation on the iOSView_  
   
