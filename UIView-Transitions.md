@@ -1,0 +1,22 @@
+After block and spring animations, transitions are another type of animation you can perform on every iOS control. They come in two flavors: transitions which perform a pseudo 3D-operation like flipping and transitions between two different views which must both be subviews of the same superview. 
+  
+And then there‘s another system animation to remove a view from its superview which I include in this section too.  
+  
+## Transitions on Views
+Now, the third animation parameter that was discussed in part I comes into play: UIViewAnimationTransition. Its values are:  
+  
+Name | Effect
+-----|-------
+None | No transition
+FlipFromBottom | The view is flipped from its lower side to its "backside"  
+FlipFromLeft | The view is flipped from its left side to its "backside"  
+FlipFromRight | The view is flipped from its right side to its "backside"  
+FlipFromTop | The view is flipped from its upper side to its "backside"  
+CrossDissolve | The original view fades
+CurlDown | A "pages" animation starting at the top
+CurlUp | A "pages" animation starting at the bottom
+  
+You can combine these transitions with property animations, but again not every type of UIView will react fully. Here are the transition animations, partly combined with a property animation (and usually reversed):  
+
+
+
