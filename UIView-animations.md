@@ -145,16 +145,16 @@ Caution: Some UIView subtypes (and UIView itself being one of them) cannot anima
 ![BackgroundColor animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateBGColor.gif)  
 _BackgroundColor animation on the iOSView_  
   
-* **AnimateBounds** (Width As Double, Height As Double)
-* **AnimateCenter** (X As Double, Y as Double)
+* **AnimateBounds** (Width As Double, Height As Double)  
+* **AnimateCenter** (X As Double, Y as Double)  
 * **AnimateFrame** (NewFrame As Xojo.Core.Rect)  
->   
-> As written before, these animation properties are interconnected – a change of the _Frame_ will influence the bounds if width or height are changed and change the _Center_ property too.  
-> **Please note that these animations do not force a redraw of the control, thus they are much faster than a manual repositioning + invalidation of the view.**  
+>    
+> Like written before, these animation properties are interconnected – a change of the _Frame_ will influence the bounds if width or height are changed and change the _Center_ property too.  
+**Please note that these animations do not force a redraw of the control, thus they are much faster than a manual repositioning + invalidation of the view.**  
 >   
 > ![Frame animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateFrame.gif)  
 _Frame animation on the gradient rectangle_  
-  
+>   
 > ![Frame animation on iOSView](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateFrameiOSView.gif)  
 _Never forget you can animate the iOSView too!_  
     
