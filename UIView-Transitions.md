@@ -18,5 +18,6 @@ CurlUp | A "pages" animation starting at the bottom
   
 You can combine these transitions with property animations, but again not every type of UIView will react fully. Here are the transition animations, partly combined with a property animation (and usually reversed):  
 
-
-
+![FlipFromBottom](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionFrameFlipFromBottom.gif)  
+_TransitionWithFrame on gradient rectangle; **FlipFromBottom**_  
+  
