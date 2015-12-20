@@ -130,6 +130,8 @@ Really, I would encourage you to try a few implementations now on your own to ge
   
 The predefined animation methods together with their first parameter are:
 * **AnimateAlpha** (NewAlpha As Double)
+![Alpha animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateAlpha.gif)  
+_Alpha animation on the gradient rectangle_  
 * **AnimateBackgroundColor** (NewColor As Color)
 * **AnimateBounds** (Width As Double, Height As Double)
 * **AnimateFrame** (NewFrame As FoundationFramework.NSRect)
