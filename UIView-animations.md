@@ -157,10 +157,18 @@ _Frame animation on the gradient rectangle_
 >   
 > ![Frame animation on iOSView](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateFrameiOSView.gif)  
 _Never forget you can animate the iOSView too!_  
-    
-* **AnimateScale** (XScale as Double, _opt._ YScale as Double)
-* **AnimateTransform** (aTransform As CGAffineTransform)
+   
+* **AnimateScale** (XScale as Double, _opt._ YScale as Double)  
+* **AnimateTransform** (aTransform As CGAffineTransform)  
 * **AnimateBlock** (Block As AppleBlock / iOSBlock): for custom or multiple animations, see below.  
+>  
+> ![Block animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateBlock.gif)  
+_Animating a block with the following content:_  
+  
+> Canvas1.view.Scale(0.4)  
+> Canvas1.view.center = FoundationFrameWork.NSMakePoint(self.Size.Width/2, self.size.Height/2)  
+> Canvas1.Rotate (180)   
+   
   
 ### Animating several views at once
 And when you’re done with that, remember that the Animation method is a class method, not an instance method. Which means you do not have to restrict yourself to animating one view only. There’s another animation convenience method in the AppleView class:  
