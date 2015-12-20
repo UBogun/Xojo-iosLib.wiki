@@ -35,3 +35,17 @@ _TransitionWithAlpha on gradient rectangle: **FlipFromLeft**_
 ![CurlDown](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionBGColorCurlDown.gif)  
 _TransitionWithColor on iOSVIew: **CurlDown**_  
   
+  
+
+***
+
+![CrossResolve](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionTransformXResolve.gif)  
+_TransitionWithTransform on gradient rectangle: **CrossResolve**_  
+  
+The transform property was created by  
+>  dim angle as double = 300  
+>  dim transform as CGAffineTransform = TransformExtension.CGAffineTransformScale (canvas1.view.transform, 0.5)  
+>  transform =TransformExtension.CGAffineTransformRotate (transform, angle.DegreeToRadian)  
+  
+> **Please note that because their is no real rotation method, an angle of 300 degree clockwise results in a 30 degree rotation counterclockwise.**
+  
