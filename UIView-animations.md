@@ -130,6 +130,11 @@ Really, I would encourage you to try a few implementations now on your own to ge
   
 The predefined animation methods together with their first parameter are:
 * **AnimateAlpha** (NewAlpha As Double)   
+> Additionally, two convenience methods  
+**FadeIn** (Seconds As Double) and  
+**FadeOut** (Seconds As Double) 
+enable the transition to an alpha end value of 1.0 or 0.0, repectively.  
+>  
 > ![Alpha animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateAlpha.gif)  
 _Alpha animation on the gradient rectangle_  
   
