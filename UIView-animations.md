@@ -150,11 +150,14 @@ _BackgroundColor animation on the iOSView_
 * **AnimateFrame** (NewFrame As Xojo.Core.Rect)  
 >   
 > As written before, these animation properties are interconnected – a change of the _Frame_ will influence the bounds if width or height are changed and change the _Center_ property too.  
-> Please note these animations do not force a redraw of the control, thus they are much faster than a manual repositioning + invalidation of the view.  
+> **Please note that these animations do not force a redraw of the control, thus they are much faster than a manual repositioning + invalidation of the view.**  
 >   
 > ![Frame animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateFrame.gif)  
 _Frame animation on the gradient rectangle_  
   
+> ![Frame animation on iOSView](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateFrameiOSView.gif)  
+_Never forget you can animate the iOSView too!_  
+    
 * **AnimateScale** (XScale as Double, _opt._ YScale as Double)
 * **AnimateTransform** (aTransform As CGAffineTransform)
 * **AnimateBlock** (Block As AppleBlock / iOSBlock): for custom or multiple animations, see below.  
