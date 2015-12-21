@@ -10,7 +10,11 @@ This is an implementation of UIView, a base class for most of the visible object
 ## Xojo integration
 Many of the properties and methods built into AppleView are forwarded transparently and converted to Xojo classes by the iOSControlExtension of iOSLib that integrates into each Xojo iOSControl. Features that make use of iOS(Lib) classes that cannot be converted can be addressed via the controlExtension’s  
 **view** As AppleView (read-only) property.  
-
+  
+_Please note that the enhanced events cannot be forwarded to the Xojo controls automatically – the Xojo controls simply don't know them. If you want to make use of the events, you can either  
+* attach a local property to your project view that you assign to the AppleView object of the control you are watching and use AddHandler to tweak selected events to your own methods or
+* use the _iOSLibCanvas_ custom control which is a wrapper for the AppleView class.  
+  
 ## Constructor
 **Constructor** (aFrame AS NSRect): Creates a View with the passed dimensions.  
   
