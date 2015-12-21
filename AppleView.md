@@ -13,7 +13,8 @@ Many of the properties and methods built into AppleView are forwarded transparen
   
 Please note that the enhanced events cannot be forwarded to the Xojo controls automatically – the Xojo controls simply don't know them. If you want to make use of the events, you can either  
 * attach a local property to your project view that you assign to the AppleView object of the control you are watching and use AddHandler to tweak selected events to your own methods or
-* use the _iOSLibCanvas_ custom control which is a wrapper for the AppleView class.  
+* use the _iOSLibCanvas_ custom control which is a wrapper for the AppleView class. In it, I have not installed all the properties and methods yet again. Instead, use the  
+**ID** As AppleView object to manipulate it. (I might add the properties later for more convenience).  
   
 ## Constructor
 **Constructor** (aFrame AS NSRect): Creates a View with the passed dimensions.  
