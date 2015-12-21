@@ -84,3 +84,5 @@ method that is available for every Xojo control under its View As AppleView prop
 ![TransitionToView](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionToView.gif)  
 _TransitionToView gradient rectangle replaced by a new view with a gray background: **FlipFromRight**_  
   
+## Animated View Removals
+Finally, there's a PerformSystemAnimation class method you theoretically can use to remove several views at once. Theoretically, because I have not figured out how to use it yet.  
