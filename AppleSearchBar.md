@@ -62,8 +62,6 @@ Usually you will not use the AppleSearchBar object for itself in your projects b
 
 **PositionAdjustment** (Icon As UISeachBarIcon) As UIOffset: Virtual property for the offset of a certain icon.    
   
-**ResizableTiledImage** (Insets As UICapInsets) As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. Its interior will be tiled. _This is an ideal method for creating custom button images and similar things._    
-  
 **ScopeBarButtonDividerImage** (LeftState, Rightstate As UIControlState) As AppleImage: Again a virtual property to set and get the divider images between different control states.   
   
 **ScopeBarButtonTitleTextAttributes** (State As UIControlState) As Apple(Mutable)Dictionary: A dictionary describing the font attributes for a certain state. You may specify the font, text color, text shadow color, and text shadow offset, using the keys found in NSString UIKit Additions Reference.  
