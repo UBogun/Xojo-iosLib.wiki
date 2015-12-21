@@ -6,6 +6,7 @@ This is an implementation of UISearchBar, the iOS control for easy search reques
 ![Different search bar styles](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/Searchbars.png)  
 _Different search bar styles_  
   
+## Xojo integration
 Usually you will not use the AppleSearchBar object for itself in your projects but rather the custom control **iOSLibSearchBar**. This features many convenience methods for handling the control with native xojo types and classes.  
 
 ## Constructor
