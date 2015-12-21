@@ -2,7 +2,7 @@
 **Memory leak check: not yet done.**  
 **Status: completed.**
 
-_This is an implementation of UIImageView, a UIView subclass made for handling images. Unlike the Xojo iOSImageView which is the Xojo representative of this class, UIImageView features properties for Highlighted images (which means images to display in highlighted state) and animation images for both states in Form of an array of UIImages._  
+_This is an implementation of UIImageView, a UIView subclass made for handling images. Unlike the Xojo iOSImageView which is the Xojo representative of this class, UIImageView features properties for highlighted images (which means images to display in highlighted state) and animation images for both states in form of an array of UIImages._  
 > **The DrawRect event of UIView is not available here.**  
 > **A UIImageView does not respond to user events unless you set UserInteractionEnabled to True.**    
   
