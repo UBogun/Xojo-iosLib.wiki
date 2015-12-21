@@ -69,7 +69,7 @@ Additionally, a
   
   
 ## Transitions to Views
-In the Transitions description, I talked about the flip transitions give the idea of flipping a view to its backside, but no real backside exists. Well, truth is you can simulate one. The  
+In the Transitions description, I talked about that while the flip transitions give the idea of flipping a view to its backside, but no real backside exists. Well, truth is you can simulate one. The  
 * **TransitionToView** (newView as AppleView, Transition as AppleView.UIViewanimationTransition, seconds As Double, options As AppleViewAnimationOption = AppleViewAnimationoption.None, Curve as AppleView.UIViewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut)  
 is intended mainly for views containing subviews.  
 **It works on the SuperView(!) of the view you are addressing and performs a Transition just like above while it removes the view you are running this method on from its superview and replaces it with its subview.**  
