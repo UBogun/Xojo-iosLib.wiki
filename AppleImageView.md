@@ -1,5 +1,5 @@
 **Inherits from [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView)**  
-**Memory leak check: not yet donw.**  
+**Memory leak check: not yet done.**  
 **Status: completed.**
 
 _This is an implementation of UIImageView, a UIView subclass made for handling images. Unlike the Xojo iOSImageView which is the Xojo representative of this class, UIImageView features properties for Highlighted images (which means images to display in highlighted state) and animation images for both states in Form of an array of UIImages._  
