@@ -23,7 +23,7 @@ UIKit is iOS' main framework for the graphical user interface and connected clas
 * [AppleTraitCollection](https://github.com/UBogun/Xojo-iosLib/wiki/AppleTraitCollection): A class managing traits for handling device orientation.  
 * [AppleTouch](https://github.com/UBogun/Xojo-iosLib/wiki/AppleTouch): Implementation of UITouch, a class containing touch event information.  
 * [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView): Besides NSObject as the base class for most iOS classes, AppleView is a base object in itself: Every visible control has an AppleView (UIView) objects as a higher-level base class. A UIView defines a rectangular surface that can be used to draw or show something, like an image or a control. The UIView of Xojo controls is defined by their handle property usually.   
- * AppleImageView
+ * [AppleImageView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImageView): A AppleView subclass for displaying images.
  * ApplePickerView
  * ApplePickerViewDataSource
  * [AppleScrollView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleScrollView): A subclass of AppleView which enables you to scroll and zoom content. Custom Class Implementation: **AppleScrollViewer**
