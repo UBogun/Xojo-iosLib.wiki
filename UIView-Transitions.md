@@ -63,5 +63,8 @@ With the exception of the _MoveTo_ animation, you will find convenience methods 
 * **TransitionWithTransform** (aTransform As CGAffineTransform, Transition as AppleView.UIViewAnimationTransition)  
 * **TransitionWithBlock** (Block As AppleBlock / iOSBlock, Transition as AppleView.UIViewAnimationTransition): for custom or multiple transitions.  
   
+Additionally, a  
+* **Transition** (Transition as AppleView.UIViewAnimationTransition)  convenience method is available in the iOSControlExtension module that passes an empty block to the AppleView class  
+* **TransitionWithDuration** (id as ptr, duration as Double, animations as ptr, completion as ptr, options as uinteger) method.
   
-
+  
