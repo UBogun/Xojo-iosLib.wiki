@@ -19,8 +19,6 @@ Usually you will not use the AppleSearchBar object for itself in your projects b
   
 **BarTintColor** As AppleColor: Tint color for the search bar background. Translucent by default unless you set _Translucent_ = False.  
   
-**ConfirmChangesInEvents** As Boolean: If true, the searchbar will fire its _Should …_ events and process their result. False by default so the standard behavior is applied.   
-  
 **Placeholder** As Text: The text that is shown when no user text was entered.   
   
 **Prompt** As Text: A single text line above the search bar.  
@@ -97,8 +95,8 @@ Usually you will not use the AppleSearchBar object for itself in your projects b
 **TextDidEndEditing**(): Finished editing the searchfield. 
   
 ###The following events fire only on the custom control AppleSearchBarControl and if _ConfirmChangesInEvents_ is true. They expect a return value – true to process, false to ignore the usual action.  
-**ShouldBeginEditing**() As Boolean: The user wants to edit.  
+**ShouldNotBeginEditing**() As Boolean: The user wants to edit.  
   
-**ShouldEndEditing**() As Boolean: User wants to leave the searchfield.  
+**ShouldNotEndEditing**() As Boolean: User wants to leave the searchfield.  
   
-**TextShouldChange** (Location As Integer, Length As Integer, NewText As Text) As Boolean: Tells you at what position and for how many characters the user wants to change the searchfieldtext (and into what).  
+**TextShouldNotChange** (Location As Integer, Length As Integer, NewText As Text) As Boolean: Tells you at what position and for how many characters the user wants to change the searchfieldtext (and into what).  
