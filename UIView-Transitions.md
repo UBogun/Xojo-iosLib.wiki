@@ -78,5 +78,5 @@ In other words: While you flip a view, you can replace its before-shown subview 
 If both views are already part of your view hierarchy, you can include the UIViewAnimationOptionShowHideTransitionViews option in the options parameter to simply hide or show them – the initial view will not be removed.  
   
 ![TransitionToView](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionToView.gif)  
-TransitionToView gradient rectangle replaced by a new view with a gray background: **FlipFromRight**_  
+_TransitionToView gradient rectangle replaced by a new view with a gray background: **FlipFromRight**_  
   
