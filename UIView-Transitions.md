@@ -49,3 +49,15 @@ The transform property was created by
   
 > **Please note that because of the absence of a real rotation method, an angle of 300 degree clockwise results in a 60 degree rotation counterclockwise.**
   
+  
+With the exception of the _MoveTo_ animation, you will find convenience methods for transitions very much like for the former animations, now with an added _Transition_ parameter and the usual optional properties Seconds and Curve:  
+* **TransitionWithAlpha** (NewAlpha As Double, Transition as AppleView.UIViewAnimationTransition)  
+* **TransitionWithBackgroundColor** (NewColor As Color, Transition as AppleView.UIViewAnimationTransition)  
+* **TransitionWithBounds** (Width As Double, Height As Double, Transition as AppleView.UIViewAnimationTransition)  
+* **TransitionWithFrame** (NewFrame As Xojo.Core.Rect, Transition as AppleView.UIViewAnimationTransition)
+* **TransitionWithScale** (XScale as Double, _opt._ YScale as Double, Transition as AppleView.UIViewAnimationTransition)  
+* **TransitionWithTransform** (aTransform As CGAffineTransform, Transition as AppleView.UIViewAnimationTransition)  
+* **TransitionWithBlock** (Block As AppleBlock / iOSBlock, Transition as AppleView.UIViewAnimationTransition): for custom or multiple transitions.  
+  
+  
+
