@@ -3,8 +3,10 @@
 **Status: complete**
 
 This is an implementation of UISearchBar, the iOS control for easy search requests. Core of the control is a textfield, but it features some additional views and methods:  
-![](https://dl.dropboxusercontent.com/u/21200221/Xojo/SearchBar.png)   
-Usually you will not use the AppleSearchBar object for itself in your projects but rather the custom control **AppleSearchBarControl**. This features many convenience methods for handling the control with native xojo types and classes.  
+![Different search bar styles](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/Searchbars.png)  
+_Different search bar styles_  
+  
+Usually you will not use the AppleSearchBar object for itself in your projects but rather the custom control **iOSLibSearchBar**. This features many convenience methods for handling the control with native xojo types and classes.  
 
 ## Constructor
 **Constructor** (aRect As NSRect): Creates a new UISearchbar with the selected dimensions.    
