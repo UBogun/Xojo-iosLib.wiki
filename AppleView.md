@@ -6,6 +6,10 @@ This is an implementation of UIView, a base class for most of the visible object
   
 ## General information
 [UIVIew Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics)
+  
+## Xojo integration
+Many of the properties and methods built into AppleView are forwarded transparently and converted to Xojo classes by the iOSControlExtension of iOSLib that integrates into each Xojo iOSControl. Features that make use of iOS(Lib) classes that cannot be converted can be addresses via the controlExtension’s  
+**view** As AppleView (read-only) property.  
 
 ## Constructor
 **Constructor** (aFrame AS NSRect): Creates a View with the passed dimensions.  
