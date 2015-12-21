@@ -138,6 +138,9 @@ enable the transition to an alpha end value of 1.0 or 0.0, repectively.
 > ![Alpha animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateAlpha.gif)  
 _Alpha animation on the gradient rectangle_  
   
+
+***
+
 * **AnimateBackgroundColor** (NewColor As Color)   
 >   
 Caution: Some UIView subtypes (and UIView itself being one of them) cannot animate their backgroundcolor. Any change to this property during a block animation will change the color immediately. You can use this method on an iOSView for example:  
@@ -145,6 +148,9 @@ Caution: Some UIView subtypes (and UIView itself being one of them) cannot anima
 ![BackgroundColor animation](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateBGColor.gif)  
 _BackgroundColor animation on the iOSView_  
   
+
+***
+
 * **AnimateBounds** (Width As Double, Height As Double)  
 * **AnimateCenter** (X As Double, Y as Double)  
 * **AnimateFrame** (NewFrame As Xojo.Core.Rect)  
@@ -161,6 +167,9 @@ _Frame animation on the gradient rectangle_
 > ![Frame animation on iOSView](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/AnimateFrameiOSView.gif)  
 _Never forget you can animate the iOSView too!_  
    
+
+***
+
 * **AnimateScale** (XScale as Double, _opt._ YScale as Double)  
 * **AnimateTransform** (aTransform As CGAffineTransform)  
 * **AnimateBlock** (Block As AppleBlock / iOSBlock): for custom or multiple animations, see below.  
@@ -171,6 +180,10 @@ _Animating a block with the following content:_
 > Canvas1.view.Scale(0.4)  
 > Canvas1.view.center = FoundationFrameWork.NSMakePoint(self.Size.Width/2, self.size.Height/2)  
 > Canvas1.Rotate (180)   
+  
+
+***
+
    
   
 ### Animating several views at once
