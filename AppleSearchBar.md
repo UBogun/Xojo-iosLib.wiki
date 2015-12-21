@@ -75,7 +75,7 @@ Usually you will not use the AppleSearchBar object for itself in your projects b
   
   
 ## Events
-### The following events fire when a button on the searchfield was clicked:  
+> The following events fire when a button on the searchfield was clicked:  
   
 **BookmarkButtonClicked**()
   
@@ -94,9 +94,12 @@ Usually you will not use the AppleSearchBar object for itself in your projects b
   
 **TextDidEndEditing**(): Finished editing the searchfield. 
   
-###The following events fire only on the custom control AppleSearchBarControl and if _ConfirmChangesInEvents_ is true. They expect a return value – true to process, false to ignore the usual action.  
+> Usually, you will not need the following events except for specil cases where you want to influence the standard behavior of the SearchBar. Return true to inhibit standard functionality.  
+  
 **ShouldNotBeginEditing**() As Boolean: The user wants to edit.  
   
 **ShouldNotEndEditing**() As Boolean: User wants to leave the searchfield.  
   
 **TextShouldNotChange** (Location As Integer, Length As Integer, NewText As Text) As Boolean: Tells you at what position and for how many characters the user wants to change the searchfieldtext (and into what).  
+  
+> Additionally, the full feature set of AppleView events is available, with the exception of DrawRect and LayoutSubviews.
