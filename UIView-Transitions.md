@@ -77,6 +77,10 @@ is intended mainly for views containing subviews.
 In other words: While you flip a view, you can replace its before-shown subview with another view for its back side. Be aware that the initial view is removed. If you want to reuse it, you need to buffer it in a local property.  
 If both views are already part of your view hierarchy, you can include the UIViewAnimationOptionShowHideTransitionViews option in the options parameter to simply hide or show them – the initial view will not be removed.  
   
+Because of this method aiming mainly for subview replacing, you will most probably want to call it on the AppleView object of a control, which means by addressing the  
+* **ViewTransition** (fromview as appleview, toView as Appleview, Transition as UIViewAnimationTransition, options as AppleViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, completion as appleblock = nil)  
+method that is available for every Xojo control under its View As AppleView property.  
+  
 ![TransitionToView](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionToView.gif)  
 _TransitionToView gradient rectangle replaced by a new view with a gray background: **FlipFromRight**_  
   
