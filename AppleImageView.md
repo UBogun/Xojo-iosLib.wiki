@@ -8,7 +8,11 @@ _This is an implementation of UIImageView, a UIView subclass made for handling i
   
 ## General information
 [UIVIew Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics)
+  
 
+## Xojo integration
+Many of the properties and methods built into AppleImageView are forwarded transparently and converted to Xojo classes by the iOSimageViewExtension of iOSLib that integrates into each Xojo iosImageView. See the remarks about integration in the  [AppleView class](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) too.  
+  
 ## Constructors
 **Constructor** (anImage As AppleImage / iOSImage): Creates an ImageView with the dimensions and content of the passed image.  
   
@@ -35,3 +39,6 @@ _This is an implementation of UIImageView, a UIView subclass made for handling i
 **StartAnimating**(): Starts animating the images in the control with the first image.  
   
 **StopAnimating**(): Stops animating the images in the control.  
+  
+## Events
+All the events inherited from [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) are available, with the exception of **DrawRect**.
