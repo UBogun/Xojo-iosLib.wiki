@@ -48,7 +48,7 @@ The transform property was created by
 >  transform =TransformExtension.CGAffineTransformRotate (transform, angle.DegreeToRadian)  
   
 > **Please note that because of the absence of a real rotation method, an angle of 300 degree clockwise results in a 60 degree rotation counterclockwise.  
-If you want to attain a continuous rotation, define a completion block start starts another 180 degrees rotation.  
+If you want to attain a continuous rotation, define a completion block that starts another 180 degrees rotation.  
 If you want to change the rotation angle, pass a negative value.**
   
   
