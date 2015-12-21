@@ -94,7 +94,7 @@ Usually you will not use the AppleSearchBar object for itself in your projects b
   
 **TextDidEndEditing**(): Finished editing the searchfield. 
   
-> Usually, you will not need the following events except for specil cases where you want to influence the standard behavior of the SearchBar. Return true to inhibit standard functionality.  
+> Usually, you will not need the following events except for special cases where you want to influence the standard behavior of the SearchBar. Return true to inhibit standard functionality.  
   
 **ShouldNotBeginEditing**() As Boolean: The user wants to edit.  
   
