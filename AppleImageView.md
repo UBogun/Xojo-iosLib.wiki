@@ -12,6 +12,7 @@ _This is an implementation of UIImageView, a UIView subclass made for handling i
 
 ## Xojo integration
 Many of the properties and methods built into AppleImageView are forwarded transparently and converted to Xojo classes by the iOSimageViewExtension of iOSLib that integrates into each Xojo iosImageView. See the remarks about integration in the  [AppleView class](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) too.  
+**For full access to events too, use the iOSLibImageView custom control.**  
   
 ## Constructors
 **Constructor** (anImage As AppleImage / iOSImage): Creates an ImageView with the dimensions and content of the passed image.  
