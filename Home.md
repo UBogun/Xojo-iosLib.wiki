@@ -8,6 +8,8 @@ That's all you need to get started. You do not have to care about iOS classes an
  
 ## Basics
 Here you will find a few tutorial wiki pages for a better start:
+[UIView Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics): UIViews, in iOSLib AppleViews, are the class behind each visible control. The Xojo equivalent is a control. Here you find basic information about UIViews, their properties and (animation!) features.  
+  
 
 iOSLib currently features:
 
