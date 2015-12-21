@@ -34,4 +34,4 @@ _This is an implementation of UIImageView, a UIView subclass made for handling i
 ## Methods
 **StartAnimating**(): Starts animating the images in the control with the first image.  
   
-**StopsAnimating**(): Stops animating the images in the control.  
+**StopAnimating**(): Stops animating the images in the control.  
