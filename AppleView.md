@@ -17,7 +17,7 @@ Please note that the enhanced events cannot be forwarded to the Xojo controls au
 **ID** As AppleView object to manipulate it. (I might add the properties later for more convenience).  
   
 ## Constructor
-**Constructor** (aFrame AS NSRect): Creates a View with the passed dimensions.  
+**Constructor** (aFrame AS NSRect): Creates a View with the specified dimensions.  
   
 ## Properties
 **Alpha** As Double: The alpha value / transparency of the object, with 0 being fully transparent and 1 being fully opaque.  
