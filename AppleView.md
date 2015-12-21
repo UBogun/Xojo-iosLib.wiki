@@ -211,6 +211,7 @@ The other TransitionWith methods are:
   
 ## Events
 _It may be difficult to catch an event from a programmatical instantiated Xojo view. For this purpose, the AppleViewControl class exists that is a custom control view implementation you can use in conjunction with its (still to add) convenience method and its *ViewObject* property to catch events forwarded from the view._  
+To give you a full overview, AppleResponder event definitions have been included in this list too:  
   
 **AnimationFinished** (completion as Boolean): Fires when a blockanimation method finishes.  
   
@@ -222,6 +223,8 @@ _It may be difficult to catch an event from a programmatical instantiated Xojo v
   
 **DrawRect** (Rect As NSRect): The view is about to draw a portion of itself. Unlike in Xojo, you do not get the GraphicsContext delivered from this event. To perfom your own drawings, start with `dim context as AppleCGContext = AppleCGContext.CurrentContext` and perform your drawing routines on this object.
   
+**EstimatedPropertiesUpdated** (Touchset As AppleSet): Fires when the estimated properties of a touch event change, which means the force of a touch event. _Available since iOS 9.1._   
+  
 **LayoutSubviews**(): The view is about to send layout orders to its subviews. This usually happens after a view resize, so here's a good place to react on device orientation changes and the like.   
   
 **MotionBegan** (type as AppleNSEvent.UIEventSubtype, anEvent as AppleNSEvent): (An Event of the AppleResponder class): Some kind of device motion was started. You can get information about it by examining the Event properties.  
@@ -229,6 +232,18 @@ _It may be difficult to catch an event from a programmatical instantiated Xojo v
 **MotionCancelled** (type as AppleNSEvent.UIEventSubtype, anEvent as AppleNSEvent): (An Event of the AppleResponder class): Some kind of device motion was cancelled. You can get information about it by examining the Event properties.    
   
 **MotionEnded** (type as AppleNSEvent.UIEventSubtype, anEvent as AppleNSEvent): (An Event of the AppleResponder class): Some kind of device motion was finished. You can get information about it by examining the Event properties.    
+  
+**PressesBeganwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a physical button is pressed in the associated view. _Available since iOS 9._ 
+  
+**PressesCancelledwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a system event cancels a press event. _Available since iOS 9._   
+
+**PressesChangedwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when the force of a press changed. _Available since iOS 9._      
+  
+**PressesEndedwithEvent** (Touchset As AppleSet, anEvent as ApplePressesEvent): Fires when a press event has finished.  _Available since iOS 9._   
+  
+**TintColorDidChange**(): Fires when the tintcolor changed.  
+  
+**TraitCollectionDidChange** (PreviousCollection As AppleTraitCollection): Fires when the trait collection has changed, like when the device orientation changed.  
   
 **TouchesBegan** (Touchset as AppleSet, anEvent as AppleNSEvent): (An Event of the AppleResponder class): The user has begun touching the view. You can get information about the touch by examining the Event properties. The touchset may contain more than only one touch. If you want finer event registration, use custom AppleGestureRecognizers.  
   
