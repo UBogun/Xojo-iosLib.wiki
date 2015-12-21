@@ -68,3 +68,15 @@ Additionally, a
 * **TransitionWithDuration** (id as ptr, duration as Double, animations as ptr, completion as ptr, options as uinteger) method.
   
   
+## Transitions to Views
+In the Transitions description, I talked about the flip transitions give the idea of flipping a view to its backside, but no real backside exists. Well, truth is you can simulate one. The  
+* **TransitionToView** (newView as AppleView, Transition as AppleView.UIViewanimationTransition, seconds As Double, options As AppleViewAnimationOption = AppleViewAnimationoption.None, Curve as AppleView.UIViewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut)  
+is intended mainly for views containing subviews.  
+**It works on the SuperView(!) of the view you are addressing and performs a Transition just like above while it removes the view you are running this method on from its superview and replaces it with its subview.**  
+  
+In other words: While you flip a view, you can replace its before-shown subview with own painting its back side. Be aware that the initial view is removed. If you want to reuse it, you need to buffer it in a local property.  
+If both views are already part of your view hierarchy, you can include the UIViewAnimationOptionShowHideTransitionViews option in the options parameter to simply hide or show them – the initial view will not be removed.  
+  
+![TransitionToView](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TransitionToView.gif)  
+TransitionToView gradient rectangle replaced by a new view with a gray background: **FlipFromRight**_  
+  
