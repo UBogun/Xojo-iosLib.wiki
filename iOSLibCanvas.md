@@ -24,7 +24,7 @@ _AppleView properties not listed here can be accessed via the **ID** object of t
   
 **CanBecomeFocused** As Boolean (read-only): Asks the view whether it is currently capable of being focused. (read-only) _Available since iOS 9.0._  
   
-**Center** As FoundationFramework.NSPoint: A normalized point that defines the center on which image manipulations or _Transform_ changes are centered. Normalized means the value is between (0,0) and (1,1) with a default of (0.5,0.5).  
+**Center** As Xojo.Core.Point: A normalized point that defines the center on which image manipulations or _Transform_ changes are centered. Normalized means the value is between (0,0) and (1,1) with a default of (0.5,0.5).  
   
 **ClearsContextBeforeDrawing** As Boolean: If True, the view's content is cleared before redrawing it. Setting this property to False may speed up performance but cause redraw errors.  
   
