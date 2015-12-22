@@ -46,6 +46,8 @@ _AppleView properties not listed here can be accessed via the **ID** object of t
   
 **Hidden** As Boolean: If True, the receiver is hidden and disabled.  
   
+**ID** As AppleView (read-only): The view object itself. Use it for fast access or for features not implemented in the custom control.  
+  
 **LayoutMargins** As UIEdgeInsets: The distance from the edge of the view to its subviews.  
   
 **Left** As Double: Shortcut for _Frame.Origin.x._  
