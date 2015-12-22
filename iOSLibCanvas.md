@@ -10,7 +10,7 @@ Like all iOSLib custom controls, if you want to attain maximum performance, you 
   
 
 ## Properties
-_AppleView properties not listed here can be accessed via the **ID** object of the custom control**  
+_AppleView properties not listed here can be accessed via the **ID** object of the custom control_  
   
 **Alpha** As Double: The alpha value / transparency of the object, with 0 being fully transparent and 1 being fully opaque.  
   
