@@ -8,7 +8,10 @@ Like all iOSLib custom controls, if you want to attain maximum performance, you 
 ## General information
 [UIVIew Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics)
   
-
+## Inspector Properties
+!Inspector properties](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/iOSLibCanvasInspectorBehavior.png)  
+_Inspector behavior properties of iOSLibCanvas_  
+  
 ## Properties
 _AppleView properties not listed here can be accessed via the **ID** object of the custom control_  
   
