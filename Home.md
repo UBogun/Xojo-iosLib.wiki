@@ -34,7 +34,7 @@ iOSLib currently features:
 * [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.  
   
 ## Custom Controls
-* [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas): A full-featured custom control for drawings of all kind.  
+* [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas): A full-featured custom control for drawings of all kind. Core is an AppleView/UIView object.   
 
 ## Extension Modules
 * [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
