@@ -30,10 +30,11 @@ iOSLib currently features:
 **Optional (you can remove this folder)**
 * [SpriteKit](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki): Apple's Framework for creating 2D games and physics simulations based on OpenGL ES.  
 
-## Classes
-
+## Custom Classes
 * [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.  
-
+  
+## Custom Controls
+* [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas): A full-featured custom control for drawings of all kind.  
 
 ## Extension Modules
 * [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
