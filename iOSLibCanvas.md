@@ -88,42 +88,42 @@ _All Animate… and TransitionWith… Methods are just examples for what can be 
   
 **AddGestureRecognizer** (Recognizer As AppleGestureRecognizer): Allows you to add a GestureRecognizer to the _GestureRecognizers_ property.  
   
-**AddSubview** (aView As AppleView): Adds a view layer to the view (on the deepest layer, which means, behind other existing subviews.  
+**AddSubview** (aView As AppleView): Adds a view layer to the view (on the deepest layer, which means, behind other existing subviews).  
   
-**AnimateAlpha** (Alpha as Double, Options as AppleViewAnimationOption, _opt._ Seconds as Double = 0.2, _opt._ Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut,_opt._ Delay as double = 0): Animates the alpha value with a duration of _Seconds_, a chosen UIViewAnimationCurve and after a delay of _Delay_ seconds. Uses a block animation for this, enabling you to catch the _AnimationFinished_ Event.  
+**AnimateAlpha** (Alpha as Double, Options as AppleViewAnimationOption, _opt._ Seconds as Double = 0.2, _opt._ Curve as AppleView.UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut,_opt._ Delay as double = 0, completion as appleblock = nil): Animates the alpha value with a duration of _Seconds_, a chosen UIViewAnimationCurve and after a delay of _Delay_ seconds. Uses a block animation for this, enabling you to catch the _AnimationFinished_ Event or perform different things by passing a custom completion block.  
   
 _The following methods follow the same scheme and are all block animation implementations:_  
-**AnimateBounds** (NewBounds as NSRect, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Bounds_.  
-**AnimateCenter** (NewCenter as NSPoint, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Center_.  
-**AnimateColor** (NewColor as iOSLibColor, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Backgroundcolor_.  
-**AnimateFrame** (NewFrame as NSRect, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Frame_.  
-**AnimateTransform** (NewTransform as CGAffineTransform, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0): Block animation for the view's _Transform_.   
+**AnimateBounds** (NewBounds as Xojo.Core.Rect, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0, completion as appleblock = nil): Block animation for the view's _Bounds_.  
+**AnimateCenter** (NewCenter as xojo.core.point, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0, completion as appleblock = nil): Block animation for the view's _Center_.  
+**AnimateColor** (NewColor as Color, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0, completion as appleblock = nil): Block animation for the view's _Backgroundcolor_.  
+**AnimateFrame** (NewFrame as xojo.core.rect, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleViewAnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0, completion as appleblock = nil): Block animation for the view's _Frame_.  
+**AnimateTransform** (NewTransform as CGAffineTransform, Options as [AppleViewAnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = UIViewAnimationCurve.EaseInEaseOut, delay as double = 0, completion as appleblock = nil): Block animation for the view's _Transform_.   
 _For fully customized animations, create an own AppleBlock that modifies the properties of your desires views and pass it to the method_  
-**AnimateProperties** (ChangeBlock as AppleBlock, options as AppleViewAnimationOption, Seconds as Double = 0.2, Curve as appleview.UIVIewAnimationCurve = appleview.uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as appleblock = nil): Starts a custom method from a block which you can use to change different properties of views using the specified duration, delay, options, and completion handler. _Please note the animate block methods run on a class method, so you are not limited to the properties of the current view inside the changeblock method._  
+**AnimateBlock** (ChangeBlock as AppleBlock, options as AppleViewAnimationOption, Seconds as Double = 0.2, Curve as appleview.UIVIewAnimationCurve = appleview.uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as appleblock = nil, completion as appleblock = nil): Starts a custom method from a block which you can use to change different properties of views using the specified duration, delay, options, and completion handler. _Please note the animate block methods run on a class method, so you are not limited to the properties of the current view inside the changeblock method._  
   
 **BringSubviewToFront** (aView as AppleView): brings the subview to the furthermost layer of the view hierarchy.  
   
 **CombineTransformations** (Transform1 as CGAffineTransform, Transform2 as CGAffineTransform): Sets the _Transform_ property to the concatenation of both supplied CGAffineTransforms.  
   
-**ConvertPointfromView** (aPoint As NSPoint, aView As iOView) As NSPoint: Converts a Point from the coodinate system of aView to the coordinate system of the current AppleView.  The same, just vice versa, is  
-**ConvertPointfromView** (aPoint As NSPoint, aView As AppleView) As NSPoint  
+**ConvertPointfromView** (aPoint As Xojo.Core.Point, aView As AppleView) As Xojo.Core.Point: Converts a Point from the coodinate system of aView to the coordinate system of the current AppleView.  The same, just vice versa, is  
+**ConvertPointfromView** (aPoint As Xojo.Core.Point, aView As AppleView) As Xojo.Core.Point  
   
-**ConvertRectfromView** (aRect As NSRect, aView As AppleView) As NSRect: This is the same as above, just for NSRects. And there is Also the counterpart  
-**ConvertRecttoView** (aRect As NSRect, aView As AppleView) As NSRect  
+**ConvertRectfromView** (aRect As Xojo.Core.Rect, aView As AppleView) As Xojo.Core.Rect: This is the same as above, just for NSRects. And there is Also the counterpart  
+**ConvertRecttoView** (aRect As Xojo.Core.Rect, aView As AppleView) As Xojo.Core.Rect  
 
 **Copy**() As AppleView: Returns a copy of the current view.  
   
+**DrawViewHierarchy** (ARect as Xojo.Core.Rect, AfterScreenUpdates) As Boolean: Renders a snapshot of the complete view hierarchy 8or a part of it) as visible onscreen into the current context. Returns Success. Pass _Bounds_ for a fullsize capture.   
+  
 **EndEditing** (optional _enforce_ As Boolean): Causes the view (or one of its embedded text fields) to resign the first responder status. If enforced, regardless of what the view currently is doing.  
   
-**ExchangeSubviewsAtIndices** (Index1 As Integer, Index2 As Integer): Swaps the subviews at view hierarchy position index1 with that from index2.  
+**ExchangeSubviews** (Index1 As Integer, Index2 As Integer): Swaps the subviews at view hierarchy position index1 with that from index2.  
 
 **ExerciseAmbiguityInLayout**(): If your object has an ambigous layout (see respective property), this method call changes the conflicting constraints so you can easily see where the constraint problems are. Very useful for debugging.  
   
 **GestureRecognizers()** As AppleGestureRecognizers: An array of the AppleGestureRecognizers attached to this view.  
    
-**HitTest** (Point as FoundationFramework.NSPoint, anEvent As AppleNSEvent) As AppleView: Checks to see if point is contained in a subview of the view and returns the furthest descendant of the view that fulfills this query. If you do not check from inside a touch or similar event, pass NIL as anEvent. See also _PointInside_    
-  
-**IsDescendantOfView** (aView As AppleView) as Boolean (read-only): Returns True if the object is a subview of aView.
+**HitTest** (Point as xojo.core.point, anEvent As AppleNSEvent = nil) As AppleView: Checks to see if point is contained in a subview of the view and returns the furthest descendant of the view that fulfills this query. If you do not check from inside a touch or similar event, pass NIL as anEvent. See also _PointInside_    
   
 **InsertSubviewAbove** (aView as AppleView, aboveView as AppleView): Inserts aView above the view hierarchy position of aboveView.  
   
@@ -131,11 +131,18 @@ _For fully customized animations, create an own AppleBlock that modifies the pro
 
 **InsertSubviewBelow** (aView as AppleView, BelowView as AppleView): Inserts aView below the view hierarchy position of BelowView.  
   
+**Invalidate()**: The equivalent of a Xojo invalidate method call.  
+**Invalidate(Rect as Xojo.Core.Rect)**: Like above, but only for a certain rectangle.   
+  
 **InvertTransform**(): Performs a CGAffineTransformationInvert call on _Transform_, in other words, inverts it.  
   
-**LayoutIfNeeded**(): Lays out the subviews immediately.
+**IsDescendantOfView** (aView As AppleView) as Boolean (read-only): Returns True if the object is a subview of aView.
+ 
+**PointInside** (Point as Xojo.Core.Point, anEvent As AppleNSEvent = nil) As Boolean: Checks to see if point is contained in a subview of the view. If you do not check from inside a touch or similar event, pass NIL as anEvent. See also _HitTest_   
   
-**PointInside** (Point as FoundationFramework.NSPoint, anEvent As AppleNSEvent) As Boolean: Checks to see if point is contained in a subview of the view. If you do not check from inside a touch or similar event, pass NIL as anEvent. See also _HitTest_   
+**Refresh**(): Lays out the subviews immediately.
+  
+**RefreshFocus**(): Tells the focus engine to force a focus update immediately. _Available since iOS 9.1._  
   
 **RemoveFromSuperview**(): Removes the view from its superview. If it is not held by another owner (or is treated with a _Retain_ call), it will go out of scope. 
   
@@ -143,17 +150,12 @@ _For fully customized animations, create an own AppleBlock that modifies the pro
 
 **ResetTransform**(): Resets the _Transform_ property (sets it to CGAffineTransform.Identity).  
   
-**Rotate** (Radians As Double): Performs a CGAffineTransformRotate method call on _Transform_. _Please note this method expects the angle in radians. If you prefer to use degrees, use the **MathExtension.RadianToDegree** method on a Double._  
+**Rotate** (Degrees As Double): Performs a CGAffineTransformRotate method call on _Transform_. _Please note this method expects the angle in degrees. If you prefer to use radians, use the **MathExtension.RadianToDegree** method on a Double._  
   
 **Scale** (Xfactor as Double, _opt._ YFactor as Double = 0): Performs a CGAffineTransformScale method call on _Transform_. If YFactor is 0, uses XFactor for both dimensions, in other words, scales proportionally.  
   
 **SendSubviewToBack** (Aview As AppleView): Sends aView straight down the view hierarchy.  
   
-**SetNeedsDisplay()**: The equivalent of a Xojo invalidate method call.  
-**SetNeedsDisplay(Rect as FoundationFrameworkNSRect)**: ThLike above, but only for a certain rectangle.   
-  
-**SetNeedsFocusUpdate()**: Submits a request to the focus engine for a focus update in this environment. _Available since iOS 9.1._   
-      
 **SetNeedsLayout**(): Invalidates the current layout of the receiver and triggers a layout update during the next update cycle.
 
 **SetRotation** (Radians As Double): Performs a CGAffineMakeRotate method call on _Transform_. _Please note this method expects the angle in radians. If you prefer to use degrees, use the **MathExtension.RadianToDegree** method on a Double._  
@@ -195,9 +197,9 @@ The other TransitionWith methods are:
 **TransitionWithTransform** (NewTransform as CGAffineTransform, Transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Transform animation.  
   
 **Translate** (DeltaX as Double, DeltaY as Double): Performs a CGAffineTransformTranslate operation on _Transform_, in other words, moves the visual appearance.  
-  
-**UpdateFocusIfNeeded**(): Tells the focus engine to force a focus update immediately. _Available since iOS 9.1._  
-  
+
+**InvalidateFocus()**: Submits a request to the focus engine for a focus update in this environment. _Available since iOS 9.1._   
+      
 **ViewWithTag** (Tag As Integer) As AppleView: Returns the view you tagged with the matching _Tag_ property value.  
 
 ## Shared Properties
