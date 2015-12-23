@@ -72,6 +72,10 @@ Please note that the enhanced events cannot be forwarded to the Xojo controls au
   
 **PreservesSuperviewLayoutMargins** As Boolean: If True, the superview's margins are also considered when laying out content.  
   
+**RestorationIdentifier** As Text: The identifier that determines whether the view supports state restoration. _Assign a value to this property only if you are implementing a custom view that implements the encodeRestorableStateWithCoder and decodeRestorableStateWithCoder methods for saving and restoring state. You use those methods to write any view-specific state information and subsequently use that data to restore the view to its previous configuration._
+  
+_Simply setting the value of this property is not enough to ensure that the view is preserved and restored. Its owning view controller, and all of that view controller's parent view controllers, must also have a restoration identifier._  
+  
 **SizeThatFits** As NSSize (read-only): The calculated size that is needed to display the full content of the view.  See _SizeToFit._  
   
 **Snapshot** (AfterScreenUpdates As Boolean = false) As Appleview: Returns a Snapshot of the view in its current state.  
