@@ -138,6 +138,8 @@ _For fully customized animations, create an own AppleBlock that modifies the pro
 **Invalidate()**: The equivalent of a Xojo invalidate method call.  
 **Invalidate(Rect as Xojo.Core.Rect)**: Like above, but only for a certain rectangle.   
   
+**InvalidateLayout**(): Invalidates the current layout of the receiver and triggers a layout update during the next update cycle.
+
 **InvertTransform**(): Performs a CGAffineTransformationInvert call on _Transform_, in other words, inverts it.  
   
 **IsDescendantOfView** (aView As AppleView) as Boolean (read-only): Returns True if the object is a subview of aView.
@@ -160,9 +162,7 @@ _For fully customized animations, create an own AppleBlock that modifies the pro
   
 **SendSubviewToBack** (Aview As AppleView): Sends aView straight down the view hierarchy.  
   
-**SetNeedsLayout**(): Invalidates the current layout of the receiver and triggers a layout update during the next update cycle.
-
-**SetRotation** (Radians As Double): Performs a CGAffineMakeRotate method call on _Transform_. _Please note this method expects the angle in radians. If you prefer to use degrees, use the **MathExtension.RadianToDegree** method on a Double._  
+**SetRotation** (Degrees As Double): Performs a CGAffineMakeRotate method call on _Transform_. _Please note this method expects the angle in degrees. If you prefer to use radians, use the **MathExtension.RadianToDegree** method on a Double._  
 _All 3 following Set… methods are similar. The difference between the _Rotate, Scale_ etc. calls is these methods do not modify the existing _Transform_ property but overwrite it with a new one.  
   
 **SetScale** (Xfactor as Double, _opt._ YFactor as Double = 0): See _Scale_ and the sentence above.  
@@ -177,44 +177,47 @@ _All 3 following Set… methods are similar. The difference between the _Rotate,
 
 **SpringAnimate_XXX**: _The SpringAnimate methods are all block animation methods like the Animate_XXX methods, with the exception that the animation is performed with a timing curve like a physical spring. For this effect, the SpringAnimate methods expect two additional (optional) Double values: **Velocity** and **DampingRatio**. A velocity value of 1 corresponds to the animation distance traveled in 1 second. A DampingRatio of 1 creates a smooth damping effect. If you want the values to bounce more, reduce it. Be aware that a high Velocity with a low DampingRatio will shoot the animation over the defined bounds._  
 The Springanimation methods are:  
-**SpringAnimateAlpha** (Newalpha as Double, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the Alpha value.  
-**SpringAnimateBounds** (NewBounds As NSRect, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the bounds.  
-**SpringAnimateCenter** (NewCenter As NSPoint, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the _Center_ property.  
-**SpringAnimateColor** (NewColor As ioslibColor, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the BackgroundColor.  
-**SpringAnimateFrame** (NewFrame As NSRect, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the view's frame.  
-**SpringAnimateTransform** (NewTransform As CGAffineTransform, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Animates the _Transform_ property.  
+**SpringAnimateAlpha** (Newalpha as Double, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as appleBlock = nil): Animates the Alpha value.  
+**SpringAnimateBounds** (NewBounds As xojo.core.rect, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as appleBlock = nil): Animates the bounds.  
+**SpringAnimateCenter** (NewCenter As Xojo.Core.Point, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as appleBlock = nil): Animates the _Center_ property.  
+**SpringAnimateColor** (NewColor As Color, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as appleBlock = nil): Animates the BackgroundColor.  
+**SpringAnimateFrame** (NewFrame As Xojo.Core.Rect, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as appleBlock = nil): Animates the view's frame.  
+**SpringAnimateTransform** (NewTransform As CGAffineTransform, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as appleBlock = nil): Animates the _Transform_ property.  
 _Like with the Animate block methods, you can define a fully customized method and send it as a block to_  
-**SpringAnimateProperty** (Changeblock As Appleblock, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0): Performs a spring animation on a custom block that runs on class level, so it can change the animatable properties of several views at once.  
+**SpringAnimateBlock** (Changeblock As Appleblock, options as AppleView AnimationOption, DampingRatio As Double = 1, Velocity As Double = 0.5, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut, delay as double = 0, completion as appleBlock = nil): Performs a spring animation on a custom block that runs on class level, so it can change the animatable properties of several views at once.  
   
 **Subviews**() As AppleView: The control’s immediate subviews. Use _Addsubview_ and _RemoveSubview_ to modify.  
   
+**toImage**() As iOSImage: Returns the current look of the Canvas as image.  
+  
+**Transition** (Transition as UIViewAnimationTransition, options as AppleViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut)
 **TransitionWithAlpha** (NewAlpha as Double, Transition as UIViewAnimationTransition, Options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): This, like all the _TransitionWith_ methods, is a function very similar to the _Animate…_ methods. They all use a block animation too and the passed properties are almost identical. The differences are:
 * You can use one of the _UIViewAnimationTransition_ enumeration values to make the view flip from one side to the other or use a curl up/down effect on it.
 * There is no Delay value, therefore the animation starts instantaneously.  
 
 Please refer to the _Animate_ methods for a description.  
 The other TransitionWith methods are:  
-**TransitionWithBounds** (newBounds as NSRect, transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Bounds animation with transition.  
-**TransitionWithCenter** (NewCenter as NSPoint, Transition as UIViewAnimationTransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Center animation.  
-**TransitionWithColor** (newColor as iosLibColor, Transition As UIViewAnimationTransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Backgroundcolor animation.  
-**TransitionWithFrame** (newFrame as NSRect, Transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Frame animation.  
+**TransitionWithBounds** (newBounds as xojo.core.rect, transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Bounds animation with transition.  
+**TransitionWithCenter** (NewCenter as xojo.core.point, Transition as UIViewAnimationTransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Center animation.  
+**TransitionWithColor** (newColor as Color, Transition As UIViewAnimationTransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Backgroundcolor animation.  
+**TransitionWithFrame** (newFrame as xojo.core.rect, Transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Frame animation.  
 **TransitionWithTransform** (NewTransform as CGAffineTransform, Transition as uiviewanimationtransition, options as [AppleView AnimationOption](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView AnimationOption), Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Transform animation.  
   
 **Translate** (DeltaX as Double, DeltaY as Double): Performs a CGAffineTransformTranslate operation on _Transform_, in other words, moves the visual appearance.  
 
 **InvalidateFocus()**: Submits a request to the focus engine for a focus update in this environment. _Available since iOS 9.1._   
       
+**ViewTransition** (fromview as appleview, toView as Appleview, Transition as appleview.UIViewAnimationTransition, options as AppleViewAnimationOption, Seconds as Double = 0.2, Curve as appleview.UIVIewAnimationCurve = appleview.uiviewanimationcurve.EaseInEaseOut, completion as appleblock = nil): Performs a transition between two views on their superview.  
+  
 **ViewWithTag** (Tag As Integer) As AppleView: Returns the view you tagged with the matching _Tag_ property value.  
 
 ## Shared Properties
-**Appearance** As AppleView (read-only): The appearance object which you can modify to influence the looks of every view in your project.  
-  
 **EnableAnimations** As Boolean: If Set to False, following block animations will not be animated anymore.  
+  
+**InheritedAnimationDuration** As Double: The inherited duration of the current animation. Only works within UIView animation blocks. (read-ony). _Available since iOS 9.0._  
   
 **RequiresConstraintBasedLayout** As Boolean (read-only): True if the object must be child of a ViewController/Window using constaint based layout to function properly.  
   
-## Shared Methods
-**Appearance** (Collection As AppleTraitCollection) As Appleview: Returns the appearance proxy for the receiver that has the passed trait collection. see _Appearance_ shared property.
   
 ## Events
 _It may be difficult to catch an event from a programmatical instantiated Xojo view. For this purpose, the AppleViewControl class exists that is a custom control view implementation you can use in conjunction with its (still to add) convenience method and its *ViewObject* property to catch events forwarded from the view._  
