@@ -1,0 +1,88 @@
+**Inherits from [AppleControl](https://github.com/UBogun/Xojo-iosLib/wiki/AppleControl)**  
+**Memory leak check: not yet done.**  
+**Status: completed.**
+
+_This is an implementation of UITextField, better known to you as iOSTextField. It would be wrong to translate a TextField as "a view for text values". In fact, it contains many, partly optional subviews, a border and several more options than its Xojo representation.    
+> **The DrawRect, LayoutSubviews and WillMoveToWindow events of UIView are not available here.**  
+    
+## General information
+[UIVIew Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics)
+  
+
+## Xojo integration
+Many of the properties and methods built into AppleTextField are forwarded transparently and converted to Xojo classes by the iOSTextFieldExtension of iOSLib that integrates into each Xojo iosImageView. See the remarks about integration in the  [AppleView class](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) too.  
+**For full access to events too, use the iOSLibTextField custom control.**  
+  
+## Constructors
+**Constructor** (aFrame As FoundationFramework.NSRect: Creates a TextField with the specified dimensions.  
+  
+## Properties
+**AdjustsFontSizeToFitWidth** As Boolean: Whether the font size should be reduced in order to fit the text string into the text field’s bounding rectangle.  
+  
+**AllowsEditingTextAttributes** As Boolean: Whether the user may edit the attributes of the text in the text field.  
+  
+**AttributedCaption** As AppleAttributedString: The styled text displayed by the text field.  
+  
+**AttributedPlaceholder** As AppleAttributedString: The styled string that is displayed when there is no other text in the text field.  
+  
+**AutoCapitalizationType** As UITextAutocapitalizationType: The auto-capitalization style for the text object.  
+  
+**AutoCorrectionType+* As UITextAutoCorrectionType: The autocorrection style for the text object.  
+  
+**BackgroundImage** As AppleImage: The image that represents the background appearance of the text field when it is enabled.   
+  
+**BorderRect** As FoundationFramework.NSRect (read-only): The receiver’s border rectangle. A shortcut for _BorderRectForBounds_ (_Bounds_).  
+  
+**BorderStyle** As UITextFieldBorderStyle: The border style used by the text field.  
+  
+**Caption** As Text: The text displayed by the text field.  
+  
+**ClearButtonMode** As UITextFieldViewMode: When the standard clear button appears in the text field.  
+  
+**ClearButtonRect** As FoundationFRamework.NSRect (read-only): The drawing rectangle for the built-in clear button. Shortcut for _ClearButtonRectForBounds_ (_Bounds_).  
+  
+**ClearsOnEditBegin** As Boolean: Whether the text field removes old text when editing begins.  
+  
+**ClearsOnInsertion** As Boolean: Whether inserting text replaces the previous contents.  
+  
+**DefaultTextAttributes** As AppleDictionary: The default attributes to apply to the text.  
+  
+**Delegate_** As AppleObject: The delegate for event handling, in this custom class the textfield itself.  
+  
+**DiasabledBackgroundImage** As AppleImage: The image that represents the background appearance of the text field when it is not enabled.   
+  
+**Editing** As Boolean (read-only): Whether the text field is currently in edit mode.  
+  
+**EditingRect** As FoundationFRamework.NSRect (read-only): The control’s rectangle for editable text. Shortcut for _EditingRectForBounds_ (_Bounds_).   
+  
+**EnablesReturnKeyAutomatically** As Boolean: Whether the Return key is automatically enabled when the user is entering text.  
+  
+**Font** As AppleFont: The font of the text.  
+  
+**KeyboardAppearance** As UIKeyboardAppearance: The appearance style of the keyboard that is associated with the text object.  
+  
+**KeyboardType** As UIKeyboardType: The keyboard style associated with the text object.  
+  
+**LeftView** As AppleView: The overlay view displayed on the left (or leading) side of the text field.  
+  
+**LeftViewMode** As UITextFieldViewMode: When the left overlay view appears in the text field.  
+
+**LeftViewRect** As FoundationFRamework.NSRect (read-only): The drawing rectangle of the control’s left overlay view. Shortcut for _LeftViewRectForBounds_ (_Bounds_).   
+  
+**MinimumFontSize** As Double: The size of the smallest permissible font with which to draw the text field’s text.  
+  
+**Placeholder** As Text: The string that is displayed when there is no other text in the text field.  
+  
+**PlaceholderRect** As FoundationFRamework.NSRect (read-only): The drawing rectangle for the text field’s placeholder text. Shortcut for _PlaceholderRectForBounds_ (_Bounds_).   
+  
+**ReturnKeyType** As UIReturnKeyType: The visible title of the Return key.  
+  
+**RightView** As AppleView: The overlay view displayed on the right (or trailing) side of the text field.  
+  
+**RightViewMode** As UITextFieldViewMode: When the left overlay view appears in the text field.  
+
+**RightViewRect** As FoundationFRamework.NSRect (read-only): The drawing location of the field's right overlay view. Shortcut for _RightViewRectForBounds_ (_Bounds_).   
+  
+**Secure** As Boolean: Identifies whether the text object should hide the text being entered.  
+  
+
