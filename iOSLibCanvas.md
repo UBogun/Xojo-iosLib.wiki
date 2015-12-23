@@ -267,5 +267,5 @@ To give you a full overview, AppleResponder event definitions have been included
   
 **WillRemoveSubview** (view as AppleView): Fires before the current view will remove the subview it presents you.  
   
-**WillShow** (Window as Ptr): Fires before the view attaches itself to a UIWindow (resp. in that case a viewcontroller). Delivers a ptr because there is no AppleWindow class in iOSLib yet.  
+**WillShow** (Window as AppleWindow): Fires before the view attaches itself to a UIWindow (resp. in that case a viewcontroller).  
   
