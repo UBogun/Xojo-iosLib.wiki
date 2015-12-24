@@ -113,4 +113,19 @@ Many of the properties and methods built into AppleTextField are forwarded trans
 **TextRectForBounds** (Bounds As FoundationFramework.NSRect) As FoundationFramework.NSRect: The drawing rectangle for the text field’s text.
  
   
+## Events
+**DidBeginEditing**(): The user has started an editing session, in other words, tapped on the textfield to enter or change text content.  
+  
+**DidEndEditing**(): The user has finished modifying the text content.  
+  
+**ShouldBeginEditing**() As Boolean: Use this event in cases where you want to avoid user modifications to the text. Return True to NOT start editing.  
+  
+**ShouldChangeCharactersInRange** (Start as UInteger, Length as UInteger, Replacement as Text) As Boolean: The user wants to replace the text at position/length of the textfield with Replacement. Return True if you want to deny this.  
+  
+**ShouldClear**() As Boolean: Return True if the text should not be cleared.  
+  
+**ShouldEndEditing**() As Boolean: Return true if you do not want the editing session to end.  
+  
+**ShouldReturn**() As Boolean: Return true if you want to suppress a hit on the Return button.  
+  
 
