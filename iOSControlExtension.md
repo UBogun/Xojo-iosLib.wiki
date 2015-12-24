@@ -16,12 +16,36 @@ iOSCOntrolExtension extends every iOSControl with some frequently used UIView me
 **Tintcolor** As Color: the first nondefault tint color value in the view's hierarchy, starzing with the view itself.  
   
 ## Methods
-**AnimateBackgroundColor** (Newcolor As Color, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a block animation for the backgroundcolor, in other words, transforms the backgroundcolor to Newcolor over a duration of _Seconds_.  
+**AnimateAlpha** (NewAlpha As Double, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a block animation for the alpha property, in other words, transforms _Alpha_ to _NewAlpha_ over a duration of _Seconds_.  
   
-**AnimateSize** (Width As Double, Height As Double, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a block animation for the Frame of the view.  
+**AnimateBackgroundColor** (Newcolor As Color, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a block animation for the backgroundcolor, in other words, transforms the backgroundcolor to Newcolor over a duration of _Seconds_. _On some UIVIew types, this animation is performed instantaneously (no animation but rather a change)._    
+  
+**AnimateBlock** (ChangeBlock As AppleBlock, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Use a custom block to perform operations on any control you like by changing their animatable properties to new values.  
+  
+**AnimateBounds** (NewWidth as Double, NewHeight as Double, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a _Bounds_ animation.   
+  
+**AnimateCenter** (NewX as Double, NewY as Double, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a _Center_ animation.   
+  
+**AnimateFrame** (NewFrame As Xojo.Core.Rect, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a _Frame_ animation.   
+  
+**AnimateScale** (XScale As Double, _opt._ YScale As Double, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a _Transform_ animation that scales the optical appearance of the view. Makes it proportional if you do not define YSCale.  
+  
+**AnimateSize** (Width As Double, Height As Double, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a block animation for the _Bounds_ of the view.  
   
 **AnimateTransform** (aTransform As CGAffineTransform, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a block animation for the _Transform_ property of the View.  
+ 
+**ConvertPointFromView** (aPoint As Xojo.Core.Point, aView As AppleView) As Xojo.Core.Point: Converts a point from the coordinate space of the control to the specified coordinate space. 
+**ConvertPointFromControl** (aPoint as Xojo.Core.Point, aControl As iOSControl) As Xojo.Core.Point: Shortcut for the method above, passing aControl.view to the first.  
+   
+**ConvertPointToView** (aPoint As Xojo.Core.Point, aView As AppleView) As Xojo.Core.Point: Converts a point from the coordinate space of the current view to the specified coordinate space.   
+**ConvertPointToControl** (aPoint as Xojo.Core.Point, aControl As iOSControl) As Xojo.Core.Point: Shortcut for the method above, passing aControl.view to the first.    
   
+**ConvertRectFromView** (aRect As Xojo.Core.Rect, aView As AppleView) As Xojo.Core.Rect: Converts a rectangle from the specified coordinate space to the coordinate space of the current view.  
+**ConvertRectFromControl** (aRect As Xojo.Core.Rect, aControl As iOSControl) As Xojo.Core.Rect: Shortcut for the method above, passing aControl.view to the first.  
+
+**ConvertRectToView** (aRect As Xojo.Core.Rect, aView As AppleView) As Xojo.Core.Rect: Converts a rectangle from the coordinate space of the current view to the specified coordinate space.  
+**ConvertRectFromControl** (aRect As Xojo.Core.Rect, aControl As iOSControl) As Xojo.Core.Rect: Shortcut for the method above, passing aControl.view to the first.  
+    
 **FadeIn** (_opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Changes the _Alpha_ value of the view to 1 – makes it fully opaque – during a time period of _Seconds_.  
   
 **FadeOut** (_opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Changes the _Alpha_ value of the view to 0 – makes it fully transparent – during a time period of _Seconds_.  
