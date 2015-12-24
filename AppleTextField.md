@@ -85,4 +85,32 @@ Many of the properties and methods built into AppleTextField are forwarded trans
   
 **Secure** As Boolean: Identifies whether the text object should hide the text being entered.  
   
+**SpellcheckingType** As UITextSpellCheckingType: The spell-checking style for the text object.  
+  
+**TextAlignment** As NSTextAlignment: The technique to use for aligning the text.  
+  
+**TextColor** As AppleColor: The Color of the text.  
+  
+**TextRect** As FoundationFramework.NSRect (read-only):  The drawing rectangle for the text field’s text. Shortcut for _TextRectForBounds_ (_Bounds_).  
+  
+**TypingAttributes** As AppleDictionary: The attributes to apply to new text being entered by the user.  
+  
+## Methods
+**BorderRectForBounds** (Bounds As FoundationFramework.NSRect) As FoundationFramework.NSRect: Returns the control’s border rectangle.  
+  
+**ClearButtonRectForBounds** (Bounds As FoundationFramework.NSRect) As FoundationFramework.NSRect: Returns the drawing rectangle for the built-in clear button.  
+  
+**DrawText** (Rect as Foundationframework.NSRect): Draws the field's text in the specified rectangle (if a context exists).  
+  
+**EditingRectForBounds** (Bounds As FoundationFramework.NSRect) As FoundationFramework.NSRect: Returns the rectangle in which editable text can be displayed.  
+  
+**LeftViewRectForBounds** (Bounds As FoundationFramework.NSRect) As FoundationFramework.NSRect: Returns the drawing rectangle of the field's left overlay view.  
+  
+**PlaceholderRectForBounds** (Bounds As FoundationFramework.NSRect) As FoundationFramework.NSRect: Returns the drawing rectangle for the text field’s placeholder text.  
+  
+**RightViewRectForBounds** (Bounds As FoundationFramework.NSRect) As FoundationFramework.NSRect: Returns the drawing rectangle of the field's right overlay view.    
+  
+**TextRectForBounds** (Bounds As FoundationFramework.NSRect) As FoundationFramework.NSRect: The drawing rectangle for the text field’s text.
+ 
+  
 
