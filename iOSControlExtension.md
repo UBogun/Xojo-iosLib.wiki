@@ -10,15 +10,25 @@ If you want to design your own custom control, use the [iOSLibCanvas](https://gi
 
 **BackgroundColor** As Color: Sets the background color of the view. Only visible if it is not fully filled with opaque content.  
   
+**Bounds** As Xojo.Core.Rect: The Bounds of the view, which means its dimensions normalized to its own coordinate system. _Bounds_, _Center_ and _Frame_ are connected to each other. 
+  
+**Center** As Xojo.Core.Point: The center coordinates of the view in relation to its superview.  
+  
 **ClipsToBounds** As Boolean: If true, the view's border clips the image. If false, it may overlap.  
   
 **CoreAnimationLayer** As AppleCALayer (read-only): Shortcut to the _layer_ property of the view.  
    
+**ExclusiveTouch** As Boolean: If you want your control to process every Touch event itself and not forward it to embedded subviews/subcontrols, set this property to True.  
+  
 **FittingSize** As Size (read-only): Returns the Size that the view needs for fully displaying its contents. See _SizeToFit_.   
+  
+**Frame** As Xojo.Core.Rect: The Frame of the view, which means its dimensions in relation to its superview's coordinate system. _Bounds_, _Center_ and _Frame_ are connected to each other. 
+  
+**Opaque** As Boolean: Defines if a control is opaque (= has no transparent content). Use this property to speed up drawing of fully opaque controls.  
   
 **View** As AppleView: Gives access to the _AppleView_ instance of the control.  
   
-**Tintcolor** As Color: the first nondefault tint color value in the view's hierarchy, starzing with the view itself.  
+**Tintcolor** As Color: the first nondefault tint color value in the view's hierarchy, starting with the view itself.  
   
 ## Methods
 **AnimateAlpha** (NewAlpha As Double, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a block animation for the alpha property, in other words, transforms _Alpha_ to _NewAlpha_ over a duration of _Seconds_.  
@@ -27,7 +37,7 @@ If you want to design your own custom control, use the [iOSLibCanvas](https://gi
   
 **AnimateBlock** (ChangeBlock As AppleBlock, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Use a custom block to perform operations on any control you like by changing their animatable properties to new values.  
   
-**AnimateBounds** (NewWidth as Double, NewHeight as Double, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a _Bounds_ animation.   
+**AnimateBounds** (NewBounds As Xojo.Core.Rect, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a _Bounds_ animation.   
   
 **AnimateCenter** (NewX as Double, NewY as Double, _opt._ Seconds as double = 0.2, _opt._ Curve as ioslibview.UIVIewAnimationCurve = ioslibview.UIVIewAnimationCurve.EaseInEaseOut): Triggers a _Center_ animation.   
   
@@ -75,12 +85,24 @@ If you want to design your own custom control, use the [iOSLibCanvas](https://gi
   
 **SizeToFit** Resizes the control to its minimum value with respect to its contents. Very useful for resizing buttons!  
   
+**SpringAnimateAlpha** (newAlpha as Double, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the _Alpha_ property.  
+  
 **SpringAnimateBackgroundColor** (newcolor as color, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the _BackgroundColor_ property.  
+  
+**SpringAnimateBlock** (ChangeBlock As AppleBlock, _opt._ Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Use a custom block to perform spring animations on any control you like by changing their animatable properties to new values.  
+  
+**SpringAnimateBounds** (NewBounds As Xojo.Core.Rect, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the control's _Bounds_.  
+  
+**SpringAnimateCenter** (NewX as Double, NewY as Double, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the control's _Center_.  
+  
+**SpringAnimateFrame** (NewFrame As Xojo.Core.Rect, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the control's _Frame_.  
+  
+**SpringAnimateScale** (XScale as Double, _opt._ YScale as Double, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the control's _Transform_ to scale the control, proportionally if yscale = 0.  
   
 **SpringAnimateSize** (width as Double, height as Double, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the control's _Bounds_.  
    
 **SpringAnimateTransform** (aTransform as CGAffineTransform, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a SpringAnimation on the _Transform_ property.  
   
-**SpringMoveTo** (x as Double, y as Double, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a Springanimation on the control's bounds – in other words, moves it.  
+**SpringMoveTo** (x as Double, y as Double, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a Springanimation on the control's frame – in other words, moves it.  
   
 **Translate** (DeltaX As Double, DeltaY As Double): Transforms the _Transform_ property with a translation (move) in DeltaX, DeltaY distance.
