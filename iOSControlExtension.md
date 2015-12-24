@@ -11,7 +11,7 @@ iOSCOntrolExtension extends every iOSControl with some frequently used UIView me
    
 **FittingSize** As Size (read-only): Returns the Size that the view needs for fully displaying its contents. See _SizeToFit_.   
   
-**iOSLibView** As iOSLibView: Gives access to the _iOSLibView_ instance of the control.  
+**View** As AppleView: Gives access to the _AppleView_ instance of the control.  
   
 **Tintcolor** As Color: the first nondefault tint color value in the view's hierarchy, starzing with the view itself.  
   
