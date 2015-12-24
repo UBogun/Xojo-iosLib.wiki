@@ -6,7 +6,7 @@ Definitions of enumerations, explanations of methods and properties are availabl
 If you want to design your own custom control, use the [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas) custom control as base that gives you access to all the available class events.  
   
 ## Properties 
-**Alpha** As Double: Sets the alpha value, that it, the transparency of the view. 0 is fully transparent and 1 fully opaque.  
+**Alpha** As Double: Sets the alpha value, that is, the transparency of the view. 0 is fully transparent and 1 fully opaque.  
 
 **BackgroundColor** As Color: Sets the background color of the view. Only visible if it is not fully filled with opaque content.  
   
