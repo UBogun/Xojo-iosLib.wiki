@@ -10,7 +10,7 @@ _This is an implementation of UITextField, better known to you as iOSTextField. 
   
 
 ## Xojo integration
-Many of the properties and methods built into AppleTextField are forwarded transparently and converted to Xojo classes by the iOSTextFieldExtension of iOSLib that integrates into each Xojo iosImageView. See the remarks about integration in the  [AppleView class](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) too.  
+Many of the properties and methods built into AppleTextField are forwarded transparently and converted to Xojo classes by the iOSTextFieldExtension of iOSLib that integrates into each Xojo iOSTextField. See the remarks about integration in the  [AppleView class](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) too.  
 **For full access to events too, use the iOSLibTextField custom control.**  
   
 ## Constructors
