@@ -27,7 +27,7 @@ Many of the properties and methods built into AppleTextField are forwarded trans
   
 **AutoCapitalizationType** As UITextAutocapitalizationType: The auto-capitalization style for the text object.  
   
-**AutoCorrectionType+* As UITextAutoCorrectionType: The autocorrection style for the text object.  
+**AutoCorrectionType** As UITextAutoCorrectionType: The autocorrection style for the text object.  
   
 **BackgroundImage** As AppleImage: The image that represents the background appearance of the text field when it is enabled.   
   
