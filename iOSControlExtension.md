@@ -8,7 +8,7 @@ iOSCOntrolExtension extends every iOSControl with some frequently used UIView me
   
 **ClipsToBounds** As Boolean: If true, the view's border clips the image. If false, it may overlap.  
   
-**CoreAnimationLayer** As iOSLibCALayer (read-only): Shortcut to the _layer_ property of the view.  
+**CoreAnimationLayer** As AppleCALayer (read-only): Shortcut to the _layer_ property of the view.  
    
 **FittingSize** As Size (read-only): Returns the Size that the view needs for fully displaying its contents. See _SizeToFit_.   
   
