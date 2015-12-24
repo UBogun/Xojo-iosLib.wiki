@@ -1,11 +1,12 @@
 iOSControlExtension extends every iOSControl with some frequently used UIView methods and properties and gives access to the underlying UIView/AppleView class instance.  
-> Being a module, the properties are only "virtual" properties being realized via methods, which means you cannot view them in debugger. You can if you copy the _View_ As _AppleView_ representation before returning to the debugger.  
-  
+    
 ## General information
 Definitions of enumerations, explanations of methods and properties are available under [UIView Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics) and the subsections listed there.  
 If you want to design your own custom control, use the [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas) custom control as base that gives you access to all the available class events.  
   
 ## Properties 
+> Being a module, the properties are only "virtual" properties being realized via methods, which means you cannot view them in debugger. You can if you copy the _View_ As _AppleView_ representation before returning to the debugger.  
+  
 **Alpha** As Double: Sets the alpha value, that is, the transparency of the view. 0 is fully transparent and 1 fully opaque.  
 
 **BackgroundColor** As Color: Sets the background color of the view. Only visible if it is not fully filled with opaque content.  
