@@ -2,7 +2,7 @@
 **Memory leak check: not yet done.**  
 **Status: completed.** (with the exception of TextInputProtocol)
 
-_This is an implementation of UITextField, better known to you as iOSTextField. It would be wrong to translate a TextField as "a view for text values". In fact, it contains many, partly optional subviews, a border and several more options than its Xojo representation.    
+_This is an implementation of UITextField, better known to you as iOSTextField. It would be wrong to translate a TextField as "a view for text values". In fact, it contains many, partly optional subviews, a border and several more options than its Xojo representation._    
 > **The DrawRect, LayoutSubviews and WillMoveToWindow events of UIView are not available here.**  
     
 ## General information
