@@ -1,4 +1,5 @@
-iOSCOntrolExtension extends every iOSControl with some frequently used UIView methods and properties and gives access to the underlying UIView/iOSLibView class instance.
+iOSCOntrolExtension extends every iOSControl with some frequently used UIView methods and properties and gives access to the underlying UIView/iOSLibView class instance.  
+> Being a module, the properties are only "virtual" properties being realized via methods, which means you cannot view them in debugger. You can if you copy the _View_ As _AppleView_ representation before returning to the debugger.  
 
 ## Properties 
 **Alpha** As Double: Sets the alpha value, that it, the transparency of the view. 0 is fully transparent and 1 fully opaque.  
