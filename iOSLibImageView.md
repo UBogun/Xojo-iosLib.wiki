@@ -25,7 +25,7 @@ _Inspector behavior properties of iOSLibImageView._
   
 **Highlighted** As Boolean: Determines whether the image is highlighted.  
   
-**HighlightedAnimationImages** As iOSImage()s: An array of iOSImage objects to use for an animation when the control is in highlighted state.  
+**HighlightedAnimationImages** As iOSImage()s: An array of iOSImage objects to use for an animation when the control is in highlighted state.  _Realized via methods_    
   
 **HighlightedImage** As iOSImage: The highlighted image displayed in the image view.  
   
