@@ -7,4 +7,21 @@ UIImageView has no custom events. In most cases the use of this extnesion module
 ## Properties 
 > Being a module, the properties are only "virtual" properties being realized via methods, which means you cannot view them in debugger. You can if you copy the _View_ As _AppleImageView_ representation before returning to the debugger.  
   
-**Alpha**
+**Animating** As Boolean (read-only): True when the view plays an animation.  
+  
+**AnimationDuration** As Double: The amount of time in seconds it takes to go through one cycle of the images.  
+  
+**AnimationImages** As iOSImage(): An array of iOSImage objects to use for an animation.
+  
+**AnimationRepeatCount** As Integer: The number of times to repeat the animation.  
+  
+**Highlighted** As Boolean: Determines whether the image is highlighted.  
+  
+**HighlightedAnimationImages** As iOSImage()s: An array of iOSImage objects to use for an animation when the control is in highlighted state.
+  
+**HighlightedImage** As iOSImage: The highlighted image displayed in the image view.  
+  
+## Methods
+**StartAnimating**(): Starts animating the images in the control with the first image.  
+  
+**StopAnimating**(): Stops animating the images in the control.  
