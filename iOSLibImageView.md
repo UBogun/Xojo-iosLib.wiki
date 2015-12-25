@@ -12,7 +12,7 @@ Like all iOSLib custom controls, if you want to attain maximum performance, you 
   
 ## Inspector Properties
 ![Inspector properties](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/iOSLibImageViewInspectorBehavior.png)  
-_Inspector behavior properties of iOSLibImageView  
+_Inspector behavior properties of iOSLibImageView._  
   
 ## Properties
 **Animating** As Boolean (read-only): True when the view plays an animation.  
