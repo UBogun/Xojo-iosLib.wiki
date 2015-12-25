@@ -35,6 +35,7 @@ iOSLib currently features:
   
 ## Custom Controls
 * [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas): A full-featured custom control for drawings of all kind. Core is an AppleView/UIView object.   
+* [iOSLibImageView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibImageView): An extended iOSImageView replacement featuring properties for highlighted state and for animations.  
 
 ## Extension Modules
 * [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
