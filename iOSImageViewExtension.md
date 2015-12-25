@@ -21,6 +21,8 @@ UIImageView has no custom events. In most cases the use of this extnesion module
   
 **HighlightedImage** As iOSImage: The highlighted image displayed in the image view.  
   
+**View** As AppleImageView (read-only): The underlying AppleImageView object of the control.  
+  
 ## Methods
 **StartAnimating**(): Starts animating the images in the control with the first image.  
   
