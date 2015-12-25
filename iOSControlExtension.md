@@ -1,7 +1,7 @@
 iOSControlExtension extends every iOSControl with some frequently used UIView methods and properties and gives access to the underlying UIView/AppleView class instance.  
     
 ## General information
-Definitions of enumerations, explanations of methods and properties are available under [UIView Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics) and the subsections listed there.  
+Definitions of enumerations, explanations of animations, other methods and properties are available under [UIView Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics) and the subsections listed there.  
 If you want to design your own custom control, use the [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas) custom control as base that gives you access to all the available class events.  
   
 ## Properties 
