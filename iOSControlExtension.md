@@ -106,4 +106,26 @@ If you want to design your own custom control, use the [iOSLibCanvas](https://gi
   
 **SpringMoveTo** (x as Double, y as Double, Seconds as double = 0.2, curve as ioslibview.UIVIewAnimationCurve = ioslibview.uiviewanimationcurve.EaseInEaseOut, DampingRatio as Double = 1, Velocity As Double = 1): Performs a Springanimation on the control's frame – in other words, moves it.  
   
+**Transition** (Transition as UIViewAnimationTransition, options as AppleViewAnimationOption, Seconds as Double = 0.2, Curve as UIVIewAnimationCurve = uiviewanimationcurve.EaseInEaseOut): Creates a view transition without changing other animatable properties.  
+
+**TransitionToView** (newview as appleview, transition as appleview.uiviewanimationtransition, options as AppleViewAnimationOption, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates a transition animation between the view and NewView using the given parameters.  
+  
+**TransitionWithAlpha** (newAlpha as double, transition as appleview.uiviewanimationtransition, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates an _Alpha_ transition animation for the view.  
+  
+**TransitionWithBackgroundColor** (NewColor as Color, transition as appleview.uiviewanimationtransition, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates a _BackgroundColor_ transition animation for the view.   
+  
+**TransitionWithBlock** (Block as AppleBlock, transition as appleview.uiviewanimationtransition, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates a transition animation while performing the code within _Block_ for the view.   
+  
+**TransitionWithBounds** (NewBounds as Xojo.Core.Rect, transition as appleview.uiviewanimationtransition, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates a _Bounds_ transition animation for the view.   
+  
+**TransitionWithCenter** (NewX as Double, NewY as Double, transition as appleview.uiviewanimationtransition, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates a _Center_ transition animation for the view.   
+  
+**TransitionWithFrame** (NewFrame as Xojo.Core.Rect, transition as appleview.uiviewanimationtransition, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates a _Frame_ transition animation scaling the view.   
+  
+**TransitionWithScale** (XSCale as Double, YScale as Double, transition as appleview.uiviewanimationtransition, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates a _Transform_ transition animation scaling the view (proportionally if YScale = 0).     
+  
+**TransitionWithSize** (Width as Double, Height as Double, transition as appleview.uiviewanimationtransition, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates a _Bounds_ transition animation resizing the view.     
+  
+**TransitionWithTransform** (Transform As CGAffineTransform, transition as appleview.uiviewanimationtransition, Seconds as double = 0.2, curve as appleview.UIViewAnimationCurve = appleview.UIViewAnimationCurve.EaseInEaseOut): Creates a _Transform_ transition animation.     
+  
 **Translate** (DeltaX As Double, DeltaY As Double): Transforms the _Transform_ property with a translation (move) in DeltaX, DeltaY distance.
