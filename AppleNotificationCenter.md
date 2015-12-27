@@ -3,7 +3,7 @@
 **Status: completed.**
 
 _This is an implementation of NSNotificationCenter, the class you can use to catch system notifications and forward them to events or custom methods.  
-You can even create your won custom notifications and use the notification center for distribution. I have not compared the performance against Xojo communication features._   
+You can even create your own custom notifications and use the notification center for distribution. I have not compared the performance against Xojo communication features._   
     
 > **NSNotificationCenter is a singleton object. You do not create instances of it but use the shared _DefaultCenter_ for attaching and removing notification links.  
 All methods are shared methods, and you do not have to worry about addressing the DefaultCenter. Instead, simply use the methods like described below:**  
