@@ -32,6 +32,7 @@ iOSLib currently features:
 
 ## Custom Classes
 * [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.  
+* [iOSLibKeyboardEventDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleWindow): A helper class for the keyboard related events used by AppleWindow.  
   
 ## Custom Controls
 * [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas): A full-featured custom control for drawings of all kind. Core is an AppleView/UIView object.   
