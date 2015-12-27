@@ -3,7 +3,7 @@
 **Status: completed.**
 
 _This is an implementation of UIWindow, a UIView subclass that is the basic view subclass behind all your views. Unless your app can display content on an external device screen, an app has only one window.  
-UIWindow is the place to catch keyboard display events. The related events carry a custom iOSLibKeyboardEventDictionary subclass of AppleDictionary to read the properties easily._  
+UIWindow is the place to catch keyboard display events. The related events carry a custom **iOSLibKeyboardEventDictionary** (see Definition below) subclass of AppleDictionary to read the properties easily._  
     
 > **The events of UIView are not available here, you will usually use this class derived from the UIWindow that was already created by the IDE for you.**  
   
