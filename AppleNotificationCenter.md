@@ -14,16 +14,20 @@ Notifications that are registered on an object will fire the block you define as
 See above. Simply use the shared methods.  
 For registering notifications, take this example from the _AppleWindow_ class:  
   
-`  dim VisibleBlock as new AppleBlock (addressof BecameVisibleBlock)`  
-  `call AppleNotificationCenter.DefaultCenter.addObserverForName (kUIWindowDidBecomeVisibleNotification, id, AppleOperationQueue.MainQueue, VisibleBlock.Handle)`  
+`dim result as iOSLibNotificationObject  `  
+  `dim VisibleBlock as new AppleBlock (addressof BecameVisibleBlock)`  
+  `result = AppleNotificationCenter.DefaultCenter.addObserverForName (kUIWindowDidBecomeVisibleNotification, id, AppleOperationQueue.MainQueue, VisibleBlock.Handle)`  
+  `NotificationObjects.Value(result) = result`  
+     
   
 where _BecameVisibleBlock_ is a hidden shared method:  
 `  dim notificationobject as new AppleNotification (notification)`  
   `dim ego as  AppleWindow = AppleWindow.MakefromPtr(notificationobject.NotificationObject.id)`  
   `if ego <> nil then ego.informonshown`  
   
-and _informonShown_ raises the _Shwon_ Event on the instance.  
+and _informonShown_ raises the _Shown_ Event on the instance.  
   
+The _iOSLibNotificationObject_ is buffered in a dictionary to use the _RemoveObserver_ method on deconstruction time.  
   
 ## Constructor
 See above. There is no constructor, instead you use shared methods on a shared singleton object.  
@@ -32,5 +36,9 @@ See above. There is no constructor, instead you use shared methods on a shared s
 **DefaultCenter** As AppleNotificationCenter (read-only): The singleton instance.  
   
 ## Shared methods
-**AddObserverForName** (NotificationName as CFStringRef, Obj as appleobject, queue as AppleOperationQueue, block as appleblock) As Ptr: Adds an entry to the NotificationCenter’s dispatch table with a notification queue and a block that will be called when the notification occurs, and optional criteria: notification name and sender.  
+**AddObserverForName** (NotificationName as CFStringRef, Obj as appleobject, queue as AppleOperationQueue, block as appleblock) As iOSLibNotificationObject: Adds an entry to the NotificationCenter’s dispatch table with a notification queue and a block that will be called when the notification occurs, and optional criteria: notification name and sender.  
 If you don't define a notification name, all notifications from obj will be used to fire the block. You can pass nil instead of a queue to use the main queue.  
+Returns an iOSLibNotificationObject that you can use to deregister the notification.  
+_See the integration example above._  
+  
+**AddObserverForSelector** (selector as ptr, NotificationName as CFStringRef, Obj as appleobject): 
