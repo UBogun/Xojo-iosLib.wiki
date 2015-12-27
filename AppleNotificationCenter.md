@@ -12,7 +12,8 @@ Notifications that are registered on an object will fire the block you define as
   
 ## Xojo integration
 See above. Simply use the shared methods.  
-For registering notifications, take this example from the _AppleWindow_ class:
+For registering notifications, take this example from the _AppleWindow_ class:  
+  
 `  dim VisibleBlock as new AppleBlock (addressof BecameVisibleBlock)`  
   `call AppleNotificationCenter.DefaultCenter.addObserverForName (kUIWindowDidBecomeVisibleNotification, id, AppleOperationQueue.MainQueue, VisibleBlock.Handle)`  
   
