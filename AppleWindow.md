@@ -12,7 +12,7 @@ UIWindow is the place to catch keyboard display events. The related events carry
   
 
 ## Xojo integration
-Although AppleWindow is an [AppleView subclass](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView), you will usually not address its vies parameters for screen handling directly. Therefore there is no Xojo control.  
+Although AppleWindow is an [AppleView subclass](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView), you will usually not address its view parameters for screen handling directly. Therefore there is no Xojo control.  
 To make use of AppleWindow's features, create an object somewhere in your app  
 `myWindow = self.view.window  `
 and tweak the event handlers to your own methods or create a subclass that handles the events. In the first case, don’t forget to remove the handlers on app quit.    
