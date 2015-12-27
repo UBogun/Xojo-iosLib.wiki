@@ -1,0 +1,35 @@
+**Inherits from [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject)**  
+**Memory leak check: not yet done.**  
+**Status: completed.**
+
+_This is an implementation of NSNotificationCenter, the class you can use to catch system notifications and forward them to events or custom methods._   
+    
+> **NSNotificationCenter is a singleton object. You do not create instances of it but use the shared _DefaultCenter_ for attaching and removing notification links.  
+All methods are shared methods, and you do not have to worry about addressing the DefaultCenter. Instead, simply use the methods like described below:**  
+  
+## General information
+Notifications that are registered on an object will fire the block you define as an AppleBlock. The Block must take a Notification as ptr value which it can use to build an AppleUserNotification object and examine its userDict and object properties.  
+  
+## Xojo integration
+See above. Simply use the shared methods.  
+For registering notifications, take this example from the _AppleWindow_ class:
+`  dim VisibleBlock as new AppleBlock (addressof BecameVisibleBlock)`  
+  `call AppleNotificationCenter.DefaultCenter.addObserverForName (kUIWindowDidBecomeVisibleNotification, id, AppleOperationQueue.MainQueue, VisibleBlock.Handle)`  
+  
+where _BecameVisibleBlock_ is a hidden shared method:  
+`  dim notificationobject as new AppleNotification (notification)`  
+  `dim ego as  AppleWindow = AppleWindow.MakefromPtr(notificationobject.NotificationObject.id)`  
+  `if ego <> nil then ego.informonshown`  
+  
+and _informonShown_ raises the _Shwon_ Event on the instance.  
+  
+  
+## Constructor
+See above. There is no constructor, instead you use shared methods on a shared singleton object.  
+  
+## Shared properties
+**DefaultCenter** As AppleNotificationCenter (read-only): The singleton instance.  
+  
+## Shared methods
+**AddObserverForName** (NotificationName as CFStringRef, Obj as appleobject, queue as AppleOperationQueue, block as appleblock) As Ptr: Adds an entry to the NotificationCenter’s dispatch table with a notification queue and a block that will be called when the notification occurs, and optional criteria: notification name and sender.  
+If you don't define a notification name, all notifications from obj will be used to fire the block. You can pass nil instead of a queue to use the main queue.  
