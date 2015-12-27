@@ -41,4 +41,10 @@ If you don't define a notification name, all notifications from obj will be used
 Returns an iOSLibNotificationObject that you can use to deregister the notification.  
 _See the integration example above._  
   
-**AddObserverForSelector** (selector as ptr, NotificationName as CFStringRef, Obj as appleobject): 
+**AddObserverForSelector** (selector as ptr, NotificationName as CFStringRef, Obj as appleobject): Adds an entry to the NotificationCenter’s dispatch table with an observer, a notification selector and optional criteria: notification name and sender.  
+If you don’t define a notification name, all notification received from Obj will be forwarded. If you don't define an object, all notifications of the name will be forwarded.  
+This method returns no value because the object registers itself. Forward the object to the RemoveObserver Method on deconstruction.  
+  
+**RemoveObserver** (Observer As AppleObject): Call this method to remove an Observer (either an iOSLibNotificationObserver or a Object that added itself for a selector) from the Notification center’s dispatch list.  
+  
+**RemoveObserver** (Observer As AppleObject, _opt._ NotificationName As CFStringRef, _opt._ sender as appleobject): Call this method to remove an Observer (either an iOSLibNotificationObserver or a Object that added itself for a selector) from the Notification center’s dispatch list for only a certain notification or a certain sender object.  
