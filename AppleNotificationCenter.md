@@ -17,7 +17,7 @@ For registering notifications, take this example from the _AppleWindow_ class:
   
 `dim result as iOSLibNotificationObject  `  
   `dim VisibleBlock as new AppleBlock (addressof BecameVisibleBlock)`  
-  `result = AppleNotificationCenter.DefaultCenter.addObserverForName (kUIWindowDidBecomeVisibleNotification, id, AppleOperationQueue.MainQueue, VisibleBlock.Handle)`  
+  `result = AppleNotificationCenter.AddObserverForName (kUIWindowDidBecomeVisibleNotification, id, AppleOperationQueue.MainQueue, VisibleBlock.Handle)`  
   `NotificationObjects.Value(result) = result`  
      
   
