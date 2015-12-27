@@ -45,6 +45,12 @@ _See the integration example above._
 If you don’t define a notification name, all notification received from Obj will be forwarded. If you don't define an object, all notifications of the name will be forwarded.  
 This method returns no value because the object registers itself. Forward the object to the RemoveObserver Method on deconstruction.  
   
+**PostNotification** (Notification As AppleNotification): Posts an AppleNotification to the registered receiver.  
+  
+**PostNotification** (notificationName as CFStringRef, sender as appleobject = nil): Creates a notification with a given name and sender and posts it to the receiver.  
+  
+**PostNotification** (notificationName as CFStringRef, userInfo as AppleDictionary, sender as appleobject = nil): Creates a notification with a given name, userInfo Dictionary and sender and posts it to the receiver.  
+  
 **RemoveObserver** (Observer As AppleObject): Call this method to remove an Observer (either an iOSLibNotificationObserver or a Object that added itself for a selector) from the Notification center’s dispatch list.  
   
 **RemoveObserver** (Observer As AppleObject, _opt._ NotificationName As CFStringRef, _opt._ sender as appleobject): Call this method to remove an Observer (either an iOSLibNotificationObserver or a Object that added itself for a selector) from the Notification center’s dispatch list for only a certain notification or a certain sender object.  
