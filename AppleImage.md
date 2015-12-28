@@ -78,7 +78,7 @@ _YScale_ = 0 makes the scale propotional.
 _Scale_ = 0 takes the original image's scale property for the scale of the new image.  
   
 **Resize** (NewSize As FoundationFramework.NSSize, _opt._ proportional As Boolean = False, _opt._ InterpolationQuality As CGInterpolationQuality = CGInterpolationQuality.Default, _opt._ Scale As Double = 0) As AppleImage: Returns a new image that is resized to the new size.  
-_Proportional_ = true makes the image git proportional into the size.  
+_Proportional_ = true makes the image fit proportionally into the size.  
 _Scale_ = 0 takes the original image's scale property for the scale of the new image.  
   
 **ResizableStretchedImage** (Insets As UICapInsets) As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. Its interior will be stretched. _This is an ideal method for creating custom button images and similar things._    
