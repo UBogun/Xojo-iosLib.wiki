@@ -22,4 +22,7 @@ Use the features described below.
   
 **NotificationObject** As AppleObject (read-only): The object associated with the notification.  
   
-**UserInfo** As AppleDictionary (read-only): The user information dictionary associated with the receiver.
+**UserInfo** As AppleDictionary (read-only): The user information dictionary associated with the receiver.  
+  
+## Methods
+**Post**(): A Shortcut for _AppleNotificationCenter.PostNotification_ (Notification) – sends the notification to its registered receivers.  
