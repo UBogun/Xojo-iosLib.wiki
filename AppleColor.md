@@ -18,7 +18,14 @@ iOSColor is an immutable object. If you want to change its values, you have to d
 **Constructor** (AColor As Color): Returns an AppleColor with the values of a Xojo color.  
   
 **Constructor** (anImage As AppleImage / iOSImage): Creates a "color" with the image tiled as background pattern.  
-  
+![Color From Image](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/PatternColor.png)  
+_A Color created from an image tiles the image._  
+_Example Code:_  
+`  dim logo as new AppleImage(iosLibLogo)`  
+  `dim smallogo as AppleImage= logo.Resize(0.02)`  
+  `dim c as new applecolor (smallogo)`  
+  `me.view.BackgroundColor= c   `  
+   
 **Constructor** (Red As Double, Green As  Double, Blue As Double, Alpha As Double): Creates a new color with the defined values (ranging from 0 to 1).  
   
 **Constructor** (White As Double, Alpha As Double): Creates a grayscale color with the specified white and alpha values.
@@ -81,4 +88,3 @@ iOSColor is an immutable object. If you want to change its values, you have to d
   
 **FromHSBA** (Hue As Double, Saturation As Double, Brightness as Double, Alpha As Double) as AppleColor: Creates a new Applecolor from HSBA values.  
   
-
