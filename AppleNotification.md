@@ -10,7 +10,7 @@ A notification can be defined by its name only (you can find the notification na
 Additionally, you can attach a UserDictionary (in form of an AppleDictionary) with information to be read on the receiver's part.   
   
 ## Xojo integration
-Use the features described below.  
+No special wrapper yet. Use the features described below.  
   
 ## Constructors
 **Constructor** (notificationName As CFStringRef, _opt._ SourceObject As AppleObject): Returns a new notification object with a specified name and object.  
