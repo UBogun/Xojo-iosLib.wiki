@@ -2,8 +2,14 @@
 **Memory leak check: passed**  
 **Status: complete**
 
-This is an implementation of UIColor, the iOS native color class. Here you find many methods to convert one color type into another and to create background colors filled with a tiled image.
-
+_This is an implementation of UIColor, the iOS native color class. Here you find many methods to convert one color type into another and to create background colors filled with a tiled image._  
+  
+## General information
+Unlike iOSColor that is treated as a data type, containing mainly its color component values and an alpha value, AppleColor is a class built on AppleObject. In general, you can use it like iOSColor and in case make use of its many conversion features.  
+Like usual for iOS, the color values are Doubles ranging from 0.0 to 1.0.  
+iOSColor is an immutable object. If you want to change its values, you have to define another color.  
+> **Please note that the conversions to different color modes (HSB, RGBA …) depend on the convertibility of the color into the desired color mode, and the properties (BlueValue, Brightness …) depend on that too. If a color is not convertible, the properties will be 0. You should check the _ConvertibleTo_ properties befoe you take the values for granted. 
+  
 ## Constructors
 **Constructor** (aColor As AppleCGColor): Creates a new AppleColor from a CGColor.
 
@@ -14,9 +20,11 @@ This is an implementation of UIColor, the iOS native color class. Here you find 
 **Constructor** (anImage As AppleImage / iOSImage): Creates a "color" with the image tiled as background pattern.  
   
 **Constructor** (Red As Double, Green As  Double, Blue As Double, Alpha As Double): Creates a new color with the defined values (ranging from 0 to 1).  
+  
+**Constructor** (White As Double, Alpha As Double): Creates a grayscale color with the specified white and alpha values.
 
 
-## Properties
+## Properties (all read-only)
 **AlphaValue, RedValue, GreenValue, BlueValue** As Double (read-only): Returns the values of the alpha channel and the Red, Green and Blue values if applicable.  
   
 **Hue, Saturation, Brightness** As Double (read-only): If _ConvertibleToHSB_ is True, you find here the HSB values of the color.
@@ -39,6 +47,12 @@ This is an implementation of UIColor, the iOS native color class. Here you find 
   
 **CIColor**() As AppleCIColor: Returns the CIColor if the color was initialized with a CIColor. Else raises an exception.  
   
+**SetFill**(): Sets the color of subsequent fill operations to the color that the receiver represents. Useful in a context draw operation.  
+  
+**SetStroke**(): Sets the color of subsequent stroke operations to the color that the receiver represents. Useful in a context draw operation.  
+  
+**SetStrokeAndFill**(): Sets the color of subsequent stroke and fill operations to the color that the receiver represents. Useful in a context draw operation.  
+  
 ## Shared Methods
 **FromColor** (aColor As AppleCGColor) As AppleColor: A convenience class method implementation for the Acolor As CGColor constructor to emulate Xojo new Framework behavior.  
 
@@ -55,3 +69,16 @@ This is an implementation of UIColor, the iOS native color class. Here you find 
   
 ## Shared Properties
 **BlackColor, BlueColor, BrownColor, ClearColor, CyanColor, DarkGrayColor, DarkTextColor, GrayColor, GreenColor, GroupTableViewBackgroundColor, LightGrayColor, LightTextColor, MagentaColor, OrangeColor, PurpleColor, RedColor, WhiteColor, YellowColor** As AppleColor: Pre-defined system colors for easy access.  
+  
+## Shared methods
+**FromCGColor** (AColor As AppleCGColor) As AppleColor: Conversion, same as new AppleColor(CGColor).  
+  
+**FromCIColor** (AColor As AppleCIColor) As AppleColor: Conversion, same as new AppleColor(CGColor).  
+  
+**FromColor** (AColor As Color) As AppleColor: Conversion, same as new AppleColor(Color).  
+  
+**FromGrayscale** (White As Double, Alpha As Double) As AppleColor: Same as new AppleColor(white, Alpha).  
+  
+**FromHSBA** (Hue As Double, Saturation As Double, Brightness as Double, Alpha As Double) as AppleColor: Creates a new Applecolor from HSBA values.  
+  
+
