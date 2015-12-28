@@ -3,7 +3,7 @@
 **Status: completed.**
 
 _This is an implementation of NSNotification, the class iOS uses for exchanging system notifications between different classes.  
-You will usually use an AppleNotificationCenter to register objects for existing notifications, but you can also definde custom notifications and send them to the registered objects._   
+You will usually use an [AppleNotificationCenter](https://github.com/UBogun/Xojo-iosLib/wiki/AppleNotificationCenter) to register objects for existing notifications, but you can also definde custom notifications and send them to the registered objects._   
   
 ## General information
 A notification can be defined by its name only (you can find the notification names in Apple’s developer docs or as constants in iOSLib classes) or by a combination of a name and a sourceobject, which means the notification carries information about the object where the circumstances firing the notification happened. 
