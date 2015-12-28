@@ -71,9 +71,7 @@ _Example Code:_
 **FromGrayscale** (White As Double, Alpha As Double): Creates a new grayscale color.   
   
 **FromHSBA** (Hue As Double, Saturation As Double, Brightness as Double, Alpha As Double) As AppleColor: Creates a new AppleColor from HSBA values.
-  
-**SetFill, SetStroke, SetStrokeAndFill**(): Sets the fill or stroke color of the current CGContext to the current color.  
-   
+     
   
 ## Shared Properties
 **BlackColor, BlueColor, BrownColor, ClearColor, CyanColor, DarkGrayColor, DarkTextColor, GrayColor, GreenColor, GroupTableViewBackgroundColor, LightGrayColor, LightTextColor, MagentaColor, OrangeColor, PurpleColor, RedColor, WhiteColor, YellowColor** As AppleColor: Pre-defined system colors for easy access.  
