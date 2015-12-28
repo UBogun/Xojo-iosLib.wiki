@@ -25,7 +25,8 @@ _Example Code:_
   `dim smallogo as AppleImage= logo.Resize(0.02)`  
   `dim c as new applecolor (smallogo)`  
   `me.view.BackgroundColor= c   `  
-   
+> In this case you have to use the _view_ As AppleView property of the canvas and the AppleColor; you cannot use the converted Xojo color and the module methods because a tiled image color cannot be converted to a Xojo color. 
+     
 **Constructor** (Red As Double, Green As  Double, Blue As Double, Alpha As Double): Creates a new color with the defined values (ranging from 0 to 1).  
   
 **Constructor** (White As Double, Alpha As Double): Creates a grayscale color with the specified white and alpha values.
