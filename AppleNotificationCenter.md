@@ -46,7 +46,7 @@ _See the integration example above._
 If you don’t define a notification name, all notification received from Obj will be forwarded. If you don't define an object, all notifications of the name will be forwarded.  
 This method returns no value because the object registers itself. Forward the object to the RemoveObserver Method on deconstruction.  
   
-**PostNotification** (Notification As AppleNotification): Posts an AppleNotification to the registered receiver.  
+**PostNotification** (Notification As [AppleNotification](https://github.com/UBogun/Xojo-iosLib/wiki/AppleNotification)): Posts an AppleNotification to the registered receiver.  
   
 **PostNotification** (notificationName as CFStringRef, sender as appleobject = nil): Creates a notification with a given name and sender and posts it to the receiver.  
   
