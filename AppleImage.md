@@ -72,7 +72,15 @@ _Please note that all draw methods work on the current AppleCGContext (aka iosGr
 **FlipHorizontal**() As AppleImage: Returns a copy of the image horizontally flipped (useful if you use right to left layout direction). **iOS 9 and above only!**  
   
 **JPEGData** (compressionQuality As Double) As AppleData: Returns the image as an AppleData object containing the image's JPEG representation with a compression quality between 0 and 1 or NIL if there was an error.  
-
+  
+**Resize** (XScale As Double, _opt._ YScale As Double = 0, _opt._ InterpolationQuality As CGInterpolationQuality = CGInterpolationQuality.Default, _opt._ Scale As Double = 0) As AppleImage: Returns a new image that is resized with along the x and y axis with the values you provide.  
+_YScale_ = 0 makes the scale propotional.  
+_Scale_ = 0 takes the original image's scale property for the scale of the new image.  
+  
+**Resize** (NewSize As FoundationFramework.NSSize, _opt._ proportional As Boolean = False, _opt._ InterpolationQuality As CGInterpolationQuality = CGInterpolationQuality.Default, _opt._ Scale As Double = 0) As AppleImage: Returns a new image that is resized to the new size.  
+_Proportional_ = true makes the image git proportional into the size.  
+_Scale_ = 0 takes the original image's scale property for the scale of the new image.  
+  
 **ResizableStretchedImage** (Insets As UICapInsets) As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. Its interior will be stretched. _This is an ideal method for creating custom button images and similar things._    
   
 **ResizableTiledImage** (Insets As UICapInsets) As AppleImage: Returns a sizable image from the current image that preserves the size and looks of its borders and corners and only scales the inside of the CapInsets you specify. Its interior will be tiled. _This is an ideal method for creating custom button images and similar things._    
