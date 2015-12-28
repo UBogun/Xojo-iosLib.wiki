@@ -17,7 +17,7 @@ Many of the external methods are currently unused but will come into use once th
 * AppleMethodSignature
 * AppleMethodDescription
 * AppleNumber
-* AppleNotification
+* [AppleNotification](https://github.com/UBogun/Xojo-iosLib/wiki/AppleNotification): The class defining notifications sent by AppleNotificationCenter.  
 * [AppleNotificationCenter](https://github.com/UBogun/Xojo-iosLib/wiki/AppleNotificationCenter): Implementation o NSNotificationCenter, a class for catching, forwarding and creating notifications.  
 * AppleOperationQueue
 * AppleProtocol
