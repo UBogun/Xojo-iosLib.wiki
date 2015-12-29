@@ -21,7 +21,7 @@ You can tell a Foundation class by its name beginning with "NS" – an abbreviat
 * [**AppleNotificationCenter**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleNotificationCenter): Implementation of NSNotificationCenter, a class for catching, forwarding and creating notifications.  
 * AppleOperationQueue
 * AppleProtocol
-* [AppleResponder](https://github.com/UBogun/Xojo-iosLib/wiki/AppleResponder): Implementation of UIResponder, base class for controls that react on user input. 
+* [**AppleResponder**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleResponder): Implementation of UIResponder, base class for controls that react on user input. 
 * AppleStringDrawingContext
 * AppleStringDrawingOptions
 * AppleURL
