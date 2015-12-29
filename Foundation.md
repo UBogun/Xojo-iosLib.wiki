@@ -22,7 +22,7 @@ You can tell a Foundation class by its name beginning with "NS" – an abbreviat
 * AppleOperationQueue
 * AppleProtocol
 * [**AppleResponder**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleResponder): Implementation of UIResponder, base class for controls that react on user input. 
-* AppleStringDrawingContext
+* [**AppleStringDrawingContext**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleStringDrawingContext): Implementation of NSStringDrawingContext, a class to test AttributedString dimensions before drawing.  
 * AppleStringDrawingOptions
 * AppleURL
 * AppleURLRequest
