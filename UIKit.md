@@ -14,7 +14,7 @@ UIKit is iOS' main framework for the graphical user interface and connected clas
 * AppleNavigationBar 
 * [**AppleNib**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleNib): A class for handling and reusing XCode Interface Builder files.  
 * [AppleNSEvent](https://github.com/UBogun/Xojo-iosLib/wiki/AppleNSEvent): Implementation of UIEvent, a class for handling system and gesture events.  
- * [ApplePressesEvent](https://github.com/UBogun/Xojo-iosLib/wiki/ApplePressesEvent): Implementation of UIPressesEvent, a class for handling remote control events.  
+ * [**ApplePressesEvent**](https://github.com/UBogun/Xojo-iosLib/wiki/ApplePressesEvent): Implementation of UIPressesEvent, a class for handling remote control events.  
 * [AppleResponder](https://github.com/UBogun/Xojo-iosLib/wiki/AppleResponder): An implementation of UIResponder, base class of objects reacting to user input.
 * [AppleSearchBar](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSearchBar): UISearchbar implementation together with a custom control **AppleSearchBarControl**. 
 * AppleSlider
