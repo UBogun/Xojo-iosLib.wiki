@@ -8,6 +8,7 @@ AppleBundle is not interchangeable with AppleCFBundle_
 ## General information
 It is not necessary to get the bundle four your app via one of the constructor methods. The _MainBundle_ shared property represents it already.  
 The constructors expect rather complicated pathnames, especially for debugbuilds. Examine the _MainBundle_ properties to get an idea of how they are formed.   
+**Localization** identifiers that are used by some methods require the form of "en" or "en_GB" etc.  
 
 ## Constructors
 **Constructor** (Path as CFStringRef): Returns the bundle for the path to a directory. This must be a full pathname for a directory; if it contains any symbolic links, they must be resolvable.  
@@ -100,7 +101,33 @@ The constructors expect rather complicated pathnames, especially for debugbuilds
   
 **URLs** (Extension As CFStringRef, SubDirectory As CFStringRef) As AppleArray: Returns an array of file URLs for all resources identified by the specified file extension and located in the specified bundle subdirectory.  
   
-
+## Shared Properties
+*AllBundles** As AppleArray (read-only): An array of all the application’s non-framework bundles.  
+  
+*AllFrameworks** As AppleArray (read-only): An array of all of the application’s bundles that represent frameworks.
+  
+**MainBundle** As AppleBundle (read-only): The NSBundle object that corresponds to the directory where the current application executable is located.  
+  
+## Shared Methods
+**BundleForClass** (aClass As Ptr) As AppleBundle: Returns the NSBundle object with which the specified class is associated.  
+  
+**BundleWithIdentifier** (Identifier As CFStringRef) As AppleBundle: Returns a previously created NSBundle instance that has the specified bundle identifier.  
+  
+**ClassPath** (Name As CFStringRef, Type As CFStringRef, Directory As CFStringRef As Text: Returns the full pathname for the resource file identified by the specified name and extension and residing in a given bundle directory.  
+  
+**Paths** (Extension As CFStringRef, Directory As CFStringRef) As AppleArray: Returns an array containing the pathnames for all bundle resources having the specified extension and residing in the bundle directory at the specified path.  
+  
+**PreferredLocalizations** (LocalizationsArray As AppleArray, _opt._ PreferencesArray As AppleArray) As AppleArray: Returns the localizations that a bundle object would prefer, given the specified bundle and user’s language preferences.  
+  
+**URLinBundle** (Name As CFStringRef, Extension As CFStringRef, Directory As CFStringRef, URL As AppleURL) As AppleURL: Creates and returns a file URL for the resource with the specified name and extension in the specified bundle.  
+  
+**URLsInBundle** (Extension As CFStringRef, Directory As CFStringRef, URL As AppleURL) As AppleArray: Returns an array containing the file URLs for all bundle resources having the specified filename extension, residing in the specified resource subdirectory, within the specified bundle.  
+  
+## Constants
+**NSBundleDidLoadNotification** As Text: Use this constant for registering an AppleNotificationReceiver to receive BundleLoad notifications.  
+  
+**NSBundleExecutableArchitecturexxx**: 4 Integer values for deciphering the meaning of _ExeutableArchitectures_ values.  
+  
 
 
 
