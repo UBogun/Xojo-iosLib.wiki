@@ -2,7 +2,7 @@
 **Memory leak check: not yet done.**  
 **Status: completed.**
 
-_This is an implementation of NSStringDrawingContext, a class you can use to test your attributed string settings before real drawing.  
+_This is an implementation of NSStringDrawingContext, a class you can use to test your attributed string settings before real drawing._  
 
 ## General information
 To use this class, allocate and initialize a new instance, set the minimum values, and pass your object to one of the corresponding NSAttributedString methods that take the context object as a parameter. Upon completion of drawing, you can use the actual drawing values to make adjustments or record where the string was actually drawn.  
