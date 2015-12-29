@@ -1,6 +1,5 @@
-This is a module holding constants and external methods for low-level Objective C methods. It is used internally by many iOSLib classes 
-
-Many of the external methods are currently unused but will come into use once this library grows. It is a direct copy of a MacOSX library and the methods need to be checked for existence in iOS yet. Further documentation will follow.  
+_Foundation is Apple’s shared framework for core classes: NSObject, Arrays, Dictionaries – the most frequently used classes are part of Foundation.  
+You can tell a Foundation class by its name beginning with "NS" – an abbreviation for NextStep, which is where the basics for these classes stem from._  
   
 ## Classes
 * [**AppleObject**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject): An implementation of NSObject, the base class of iOS Objects.  
