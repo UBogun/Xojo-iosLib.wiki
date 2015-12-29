@@ -124,7 +124,7 @@ The constructors expect rather complicated pathnames, especially for debugbuilds
 **URLsInBundle** (Extension As CFStringRef, Directory As CFStringRef, URL As AppleURL) As AppleArray: Returns an array containing the file URLs for all bundle resources having the specified filename extension, residing in the specified resource subdirectory, within the specified bundle.  
   
 ## Constants
-**NSBundleDidLoadNotification** As Text: Use this constant for registering an AppleNotificationReceiver to receive BundleLoad notifications.  
+**NSBundleDidLoadNotification** As Text: Use this constant for registering an [AppleNotificationCenter](https://github.com/UBogun/Xojo-iosLib/wiki/AppleNotificationCenter) to receive BundleLoad notifications.  
   
 **NSBundleExecutableArchitecturexxx**: 4 Integer values for deciphering the meaning of _ExeutableArchitectures_ values.  
   
