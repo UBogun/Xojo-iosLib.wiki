@@ -6,6 +6,17 @@ _This is an implementation of UIBezierPath, the iOS native class for vector shap
   
 ## General information
 Compared to iOSPath you will find a few more construction features, more fine-tunings and the ability to draw directly into an AppleCGContext object, plus the conversion to and from AppleCGPaths. Sadly, because of the limitations stated above, there is no conversion between iOSPath and AppleBezierPath at this moment.  
+Please keep in mind that one object of AppleBezierPath can contain an arbitrary number of subpaths.  
+> Like many UIKit graphical classes, AppleBezierPath has features to work directly on the current context. So inside the draw event of an iOSLibCanvas this is perfectly working code (taken from the flatness image code below):  
+  
+`  AppleColor.RedColor.SetStroke`  
+   `p = new AppleBezierPath`  
+  `p.MoveToPoint FoundationFrameWork.NSMakePoint (0,0)` 
+  `p.AddCurve FoundationFrameWork.NSMakePoint (me.Width, me.Height), FoundationFrameWork.NSMakePoint (me.Width /3, 0), _`
+  `FoundationFrameWork.NSMakePoint (me.Width /1.5, me.Height)`  
+  `p.Flatness = 0`  
+  `p.Stroke`  
+  
   
 ## Constructors
 **Constructor** (): Creates and returns a new BezierPath object.  
@@ -38,8 +49,29 @@ If the ratio of the miter length—that is, the diagonal length of the miter joi
   
 ## Methods
 > For a better picture of the path method’s parameters, refer to [Apple’s UIBezierPath documentation](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIBezierPath_class/#//apple_ref/occ/instm/UIBezierPath/addArcWithCenter:radius:startAngle:endAngle:clockwise:)  
+> **Please note that a new empty AppleBezierPath has no _CurrentPoint_ set. If you want to start constructing it with one of the _addxx_ methods, you have to call _MoveToPoint_ first.**  
   
-**AddArc** (Center as FoundationFrameWork.NSPoint, radius as Double, startAngle as Double, endAngle As Double, optional clockwise as Boolean): Appends an arc to the path.
+**AddArc** (Center as FoundationFrameWork.NSPoint, radius as Double, startAngle as Double, endAngle As Double, optional clockwise as Boolean): Appends an arc to the path.  
+  
+**AddClip**(): Intersects the area enclosed by the path with the clipping path of the current graphics context and makes the resulting shape the current clipping path.
+  
+**AddCurve** (EndPoint as FoundationFrameWork.NSPoint, ControlPoint1 as FoundationFrameWork.NSPoint, ControlPoint2 as FoundationFrameWork.NSPoint): Appends a cubic Bézier curve to the path.  
+  
+**AddLine** (Point as FoundationFrameWork.NSPoint): Appends a straight line to the path, beginning from _CurrentPoint_.  
+  
+**AddQuadCurve** (EndPoint as FoundationFrameWork.NSPoint, ControlPoint as FoundationFrameWork.NSPoint): Appends a quadratic Bézier curve to the path.  
+  
+**AppendPath** (Path As AppleBezierPath): Appends the contents of another path object to the path.  
+  
+**ApplyTransform** (Transform as CGAffineTransform): Transforms all points in the path using the specified affine transform matrix.  
+  
+**Close**(): Closes the most recently added subpath.  
+  
+**ContainsPoint** (Point As FoundationFramework.NSPoint) As Boolean: Whether the area enclosed by the path contains the specified point.  
+  
+**Fill**(): 
+
+
 
   
  
