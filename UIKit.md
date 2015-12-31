@@ -4,6 +4,7 @@ UIKit is iOS' main framework for the graphical user interface and connected clas
 * AppleAlertAction
 * AppleAlertController
 * AppleActionSheet
+* [**AppleBezierPath**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleBezierPath): The extended version of Xojo‘s iOSPath.  
 * AppleButton
 * [**AppleColor**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleColor): UIKit's color class.
 * AppleGestureReconizers
