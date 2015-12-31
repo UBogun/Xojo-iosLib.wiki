@@ -21,7 +21,6 @@ Compared to iOSPath you will find a few more construction features, more fine-tu
   
 **Empty** As Boolean (read-only): True if the path object contains no elements.  
   
-**Flatness** As Double: The factor that determines the rendering accuracy for curved path segments.
+**Flatness** As Double: The factor that determines the rendering accuracy for curved path segments.  
 ![Flatness](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/FlatnessValues.png)  
 _A curved path with a flatness of 0 (in red) and the same path with a flatness of 500 (in black)_  
-
