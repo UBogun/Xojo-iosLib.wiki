@@ -31,7 +31,8 @@ None|Adjust text relative to the top-left corner of the bounding box. This is th
   
 **NumberOfLines** As Integer: The maximum number of lines to use for rendering text. Default = 1. Unlimited = 0.  
   
-**MultiLineMaxWidth** As Double: The preferred maximum width (in points) for a multiline label. _not accessible in Inspector, only via module.  
+**MultiLineMaxWidth** As Double: The preferred maximum width (in points) for a multiline label.  
+> Not accessible in Inspector, only via module.  
   
 **ShadowColor** As Color: The shadow color of the text.  
   
