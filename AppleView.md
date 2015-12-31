@@ -234,7 +234,7 @@ To give you a full overview, AppleResponder event definitions have been included
   
 **DidMoveToWindow**(): Another option for initialization, making it clearer that the view was attached to a new UIWindow/iOSView instead of just to some view that may not be visible or attached anywhere.  
   
-**DrawRect** (Rect As NSRect): The view is about to draw a portion of itself. Unlike in Xojo, you do not get the GraphicsContext delivered from this event. To perfom your own drawings, start with `dim context as AppleCGContext = AppleCGContext.CurrentContext` and perform your drawing routines on this object.
+**DrawRect** (Rect As NSRect): The view is about to draw a portion of itself. Unlike in Xojo, you do not get the GraphicsContext delivered from this event. To perfom your own drawings, start with `dim context as AppleCGContext = AppleCGContext.CurrentContext` and perform your drawing routines on this object if you want to use a context. On the other hand, many UIKit classes offer drawing features that influence the current context directly, so you do not even have to.  
   
 **EstimatedPropertiesUpdated** (Touchset As AppleSet): Fires when the estimated properties of a touch event change, which means the force of a touch event. _Available since iOS 9.1._   
   
