@@ -10,7 +10,7 @@ Please keep in mind that one object of AppleBezierPath can contain an arbitrary 
 > Like many UIKit graphical classes, AppleBezierPath has features to work directly on the current context. So inside the draw event of an iOSLibCanvas this is perfectly working code (taken from the flatness image code below):  
   
 `  AppleColor.RedColor.SetStroke`  
-   `p = new AppleBezierPath`  
+   `Dim p as new AppleBezierPath`  
   `p.MoveToPoint FoundationFrameWork.NSMakePoint (0,0)` 
   `p.AddCurve FoundationFrameWork.NSMakePoint (me.Width, me.Height), FoundationFrameWork.NSMakePoint (me.Width /3, 0), _`
   `FoundationFrameWork.NSMakePoint (me.Width /1.5, me.Height)`  
@@ -22,6 +22,8 @@ Please keep in mind that one object of AppleBezierPath can contain an arbitrary 
 **Constructor** (): Creates and returns a new BezierPath object.  
   
 **Constructor** (ARect as FoundationFramework.NSRect): Creates and returns a new BezierPath object initialized with a rectangular path.  
+  
+> More constructors are available as Shared methods.  
   
 ## Properties
 **Bounds** As FoundationFramework.NSRect (read-only): The bounding rectangle of the path.  
@@ -69,8 +71,38 @@ If the ratio of the miter length—that is, the diagonal length of the miter joi
   
 **ContainsPoint** (Point As FoundationFramework.NSPoint) As Boolean: Whether the area enclosed by the path contains the specified point.  
   
-**Fill**(): 
+**Fill**(): Paints the region enclosed by the path using the current drawing properties. Useful for CGContext drawing.  
+  
+**FillWithBlendmode** (blendmode as CoreGraphicsFramework.CGBlendMode, alpha as double): Paints the region enclosed by the path using the specified blend mode and transparency values. Blend mode offers you color blending features that even exceed those of Photoshop. Useful for CGContext drawing.   
+> This method automatically saves the current graphics state prior to drawing and restores that state when it is done, so you do not have to save the graphics state yourself.
 
+**GetLineDash** (byref count as integer, byref phase as double) As Double(): Retrieves the line-stroking pattern for the path. The returned Array of Doubles is the lengths of lines and gaps in your pattern. _Count_ tells you on return the number of Double values, in other words, Doubles().ubound +1. _Phase_ Is the beginning point of the pattern. For a value of 4 in a pattern of 2 - 3 - 3 - 4 it would be the middle of the first gap.  
+  
+**MoveToPoint** (Point As FoundationFrameworkNSPoint): Moves the path’s current point to the specified location. Ends the current subpath (if there is one) without closing it and sets the potential beginning point for a new one.  
+  
+**RemoveAllPoints**(): Removes all points from the path, effectively deleting all subpaths.  
+  
+**ReversePath**() As AppleBezierPath: Creates and returns a new bezier path object with the reversed contents of the current path. 
+  
+**SetLineDash**(Pattern() As Double, count as integer = 0, phase as double = 0): Sets the line-stroking pattern for the path. See _GetLineDash_ for parameter information. A value of _count_ below _Pattern_.ubound + 1 would restrict the pattern to the appropriate number of lines and gaps.  
+  
+**Stroke**(): Draws a line along the path using the current drawing properties. Useful inside CGContext.  
+  
+**StrokeWithBlendMode**(blendmode as CoreGraphicsFramework.CGBlendMode, alpha as double = 1): Draws a line along the path using the specified blend mode and transparency values. Useful inside CGContext.  
+  
+## Shared Methods
+**FromCGPath** (Path As AppleCGPath) As AppleBezierPath: Creates and returns a new UIBezierPath object initialized with the contents of a Core Graphics path.  
+  
+**PathWithArc** (ArcCenter as FoundationFrameWork.NSPoint, radius as Double, startAngle as Double, endAngle as Double, optional clockwise as boolean) As AppleBezierPath: Creates and returns a new UIBezierPath object initialized with an arc of a circle.  
+  
+**PathWithOval** (aRect as FoundationFrameWork.NSRect) As AppleBezierPath: Creates and returns a new BezierPath object initialized with an oval path inscribed in the specified rectangle.  
+  
+**PathWithRect** (aRect as FoundationFrameWork.NSRect) As AppleBezierPath: The same as Constructor (aRect).  
+  
+**PathWithRoundedRect** (aRect as FoundationFrameWork.NSRect, CornerRadius As Double) As AppleBezierPath: Creates and returns a new BezierPath object initialized with a rounded rectangular path.  
+  
+**PathWithRoundedRect** (aRect as FoundationFrameWork.NSRect, CornerRadii As FoundationFramework.NSSize, topLeft as boolean, topRight as Boolean, bottomLeft as Boolean, BottomRight as Boolean) As AppleBezierPath: Creates and returns a new UIBezierPath object initialized with a rectangular path where the specified corners are rounded.
+  
 
 
   
