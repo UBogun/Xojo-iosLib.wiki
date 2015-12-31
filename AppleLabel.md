@@ -7,7 +7,7 @@ This is an implementation of UILabel, the iOS native class known to you as iOSLa
 > AppleLabel currently uses no custom class – the events available in iOSLabel will be sufficient in most cases. If you ever should need, you can by implementing a custom class in the _ClassPtr_ shared property with the necessary events copied from _AppleLabel_’s _ClassPtr_.
   
 ## Xojo integration
-The recommended way to use AppleLabel is to stick with iOSLabel and use the features of the _iOSLabelExtension_ module, or use the subclass _iOSLabeliOSLibEnhanced_ for easy inspector setup.  
+The recommended way to use AppleLabel is to stick with iOSLabel and use the features of the _iOSLabelExtension_ module, or use the subclass https://github.com/UBogun/Xojo-iosLib/wiki/iOSLabeliOSLibEnhanced for easy inspector setup. The translated properties for both are explained in the link above.   
   
 ## Constructor
 **Constructor** (aRect as FoundationFrameWork.NSRect): Creates a new label with the selected dimensions.  
