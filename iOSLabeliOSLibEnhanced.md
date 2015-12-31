@@ -1,5 +1,5 @@
 **Native class: [AppleLabel](https://github.com/UBogun/Xojo-iosLib/wiki/AppleLabel)**  
-**Inherits from:  [iOSLabel](http://developer.xojo.com/ioslabel)**  
+**Inherits from: [iOSLabel](http://developer.xojo.com/ioslabel)**  
   
 iOSLabeliOSLibEnhanced is not a custom control, but a simple subclass of iOSLabel with additional inspector properties.  
 In this class, like in the iOSLabelExtension module, you can address the additional features of AppleLabel with Xojo values and data types.    
@@ -10,26 +10,34 @@ In this class, like in the iOSLabelExtension module, you can address the additio
 _Inspector behavior properties of iOSLabeliOSLibEnhanced._  
   
 ## Properties
-**Animating** As Boolean (read-only): True when the view plays an animation.  
+**AdjustFontSize** As Boolean: Whether the font size should be reduced in order to fit the title string into the label’s bounding rectangle.  
   
-**AnimationDuration** As Double: The amount of time in seconds it takes to go through one cycle of the images.  
+**AllowTightening** As Boolean: Whether the label tightens text before truncating. _Available since iOS 9.0._  
   
-**AnimationImages** As iOSImage(): An array of iOSImage objects to use for an animation. _Realized via methods_  
+**BaselineAdjustment** As UIBaselineAdjustment: How text baselines are adjusted when text needs to shrink to fit in the label.  
   
-**AnimationRepeatCount** As Integer: The number of times to repeat the animation.  
+###UIBaseLineAdjustment
+Value | Definition
+---|---
+Baselines| Adjust text relative to the position of its baseline.
+Centers|Adjust text based relative to the center of its bounding box.
+None|Adjust text relative to the top-left corner of the bounding box. This is the default adjustment.  
   
-**Highlighted** As Boolean: Determines whether the image is highlighted.  
+**Highlighted** As Boolean: Whether the control should be drawn with a highlight.  
   
-**HighlightedAnimationImages** As iOSImage()s: An array of iOSImage objects to use for an animation when the control is in highlighted state.  _Realized via methods_    
+**HighlightedTextColor** Color: The highlight color applied to the label’s text.  
   
-**HighlightedImage** As iOSImage: The highlighted image displayed in the image view.  
+**MinimumScaleFactor** As Double: The minimum scale factor supported for the label’s text.  
   
-**Image** As iOSImage: The image displayed in the image view.  
-
-## Methods
-**StartAnimating**(): Starts animating the images in the control with the first image.  
+**NumberOfLines** As Integer: The maximum number of lines to use for rendering text. Default = 1. Unlimited = 0.  
   
-**StopAnimating**(): Stops animating the images in the control.  
+**MultiLineMaxWidth** As Double: The preferred maximum width (in points) for a multiline label. _not accessible in Inspector, only via module.  
+  
+**ShadowColor** As Color: The shadow color of the text.  
+  
+**ShadowOffset** As Xojo.Core.Size: The shadow offset (measured in points) for the text.  
+> In Inspector, the properties **ShadowXOffset** and **ShadowYOffset** are available for direct input of X and Y as Double.  
+  
   
 ## Events
-All the events inherited from [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas) are available, with the exception of **Draw**.
+Being a direct subclass, all the events of [iOSLabel](http://developer.xojo.com/ioslabel) are available. If you need to access certain UIView event, refer to the [AppleLabel](https://github.com/UBogun/Xojo-iosLib/wiki/AppleLabel) documentation.
