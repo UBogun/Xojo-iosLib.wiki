@@ -35,8 +35,9 @@ iOSLib currently features:
 * [iOSLibKeyboardEventDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleWindow): A helper class for the keyboard related events used by AppleWindow.  
   
 ## Custom Controls
-* [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas): A full-featured custom control for drawings of all kind. Core is an AppleView/UIView object.   
-* [iOSLibImageView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibImageView): An extended iOSImageView replacement featuring properties for highlighted state and for animations.  
+* [**iOSLibCanvas**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas): A full-featured custom control for drawings of all kind. Core is an AppleView/UIView object.   
+* [**iOSLibImageView**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibImageView): An extended iOSImageView replacement featuring properties for highlighted state and for animations.  
+* [**iOSLabeliOSLibEnhanced**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLabeliOSLibEnhanced): A subcclass of iOSLabel with additional features.  
 
 ## Extension Modules
 * [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
