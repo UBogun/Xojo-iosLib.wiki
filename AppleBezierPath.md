@@ -71,7 +71,8 @@ If the ratio of the miter length—that is, the diagonal length of the miter joi
 **ContainsPoint** (Point As FoundationFramework.NSPoint) As Boolean: Whether the area enclosed by the path contains the specified point.  
   
 **Fill**(): Paints the region enclosed by the path using the current drawing properties. Useful for CGContext drawing.  
-  
+> This method automatically saves the current graphics state prior to drawing and restores that state when it is done, so you do not have to save the graphics state yourself.  
+    
 **FillWithBlendmode** (blendmode as CoreGraphicsFramework.CGBlendMode, alpha as double): Paints the region enclosed by the path using the specified blend mode and transparency values. Blend mode offers you color blending features that even exceed those of Photoshop. Useful for CGContext drawing.   
 > This method automatically saves the current graphics state prior to drawing and restores that state when it is done, so you do not have to save the graphics state yourself.
 
@@ -86,8 +87,10 @@ If the ratio of the miter length—that is, the diagonal length of the miter joi
 **SetLineDash**(Pattern() As Double, count as integer = 0, phase as double = 0): Sets the line-stroking pattern for the path. See _GetLineDash_ for parameter information. A value of _count_ below _Pattern_.ubound + 1 would restrict the pattern to the appropriate number of lines and gaps.  
   
 **Stroke**(): Draws a line along the path using the current drawing properties. Useful inside CGContext.  
+> This method automatically saves the current graphics state prior to drawing and restores that state when it is done, so you do not have to save the graphics state yourself.  
   
 **StrokeWithBlendMode**(blendmode as CoreGraphicsFramework.CGBlendMode, alpha as double = 1): Draws a line along the path using the specified blend mode and transparency values. Useful inside CGContext.  
+> This method automatically saves the current graphics state prior to drawing and restores that state when it is done, so you do not have to save the graphics state yourself.  
   
 ## Shared Methods
 **FromCGPath** (Path As AppleCGPath) As AppleBezierPath: Creates and returns a new UIBezierPath object initialized with the contents of a Core Graphics path.  
