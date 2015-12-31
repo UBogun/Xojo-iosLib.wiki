@@ -25,3 +25,29 @@ Baselines| Adjust text relative to the position of its baseline.
 Centers|Adjust text based relative to the center of its bounding box.
 None|Adjust text relative to the top-left corner of the bounding box. This is the default adjustment.  
   
+**Highlighted** As Boolean: Whether the control should be drawn with a highlight.  
+  
+**HighlightedTextColor** As AppleColor: The highlight color applied to the label’s text.  
+  
+**LineBreakMode** As NSLineBreakMode: The technique to use for wrapping and truncating the label’s text.  
+  
+### NSLineBreakMode
+Value|Description
+---|----
+WordWrap|Wrap or clip the string only at word boundaries. This is the default wrapping option.
+CharacterWrap|  Wrap or clip the string at the closest character boundary.
+Clip|Clip the text when the end of the drawing rectangle is reached. This option could result in a partially rendered character at the end of a string.
+TruncateHead|Truncate text (as needed) from the beginning of the line. For multiple lines of text, only text on the first line is truncated.
+TruncateTail|The reverse of above: The last characters at the end of the text are truncated.  
+TruncateMiddle|Truncate text (as needed) from the middle of the line. For multiple lines of text, text is truncated only at the midpoint of the line.  
+  
+**MinimumScaleFactor** As Double: The minimum scale factor supported for the label’s text.  
+  
+**NumberOfLines** As Integer: The maximum number of lines to use for rendering text. Default = 1. Unlimited = 0.  
+  
+**PreferredMaxLayoutWidth** As Double: The preferred maximum width (in points) for a multiline label.  
+  
+**ShadowColor** As AppleColor: The shadow color of the text.  
+  
+**TextAlignment** As NSTextAlignment: The technique to use for aligning the text.  
+  
