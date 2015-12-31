@@ -8,4 +8,18 @@ _This is an implementation of UIBezierPath, the iOS native class for vector shap
 Compared to iOSPath you will find a few more construction features, more fine-tunings and the ability to draw directly into an AppleCGContext object, plus the conversion to and from AppleCGPaths. Sadly, because of the limitations stated above, there is no conversion between iOSPath and AppleBezierPath at this moment.  
   
 ## Constructors
-**Constructor** (): Creates and returns a new BezierPath object.
+**Constructor** (): Creates and returns a new BezierPath object.  
+  
+**Constructor** (ARect as FoundationFramework.NSRect): Creates and returns a new BezierPath object initialized with a rectangular path.  
+  
+## Properties
+**Bounds** As FoundationFramework.NSRect (read-only): The bounding rectangle of the path.  
+  
+**CGPath** As AppleCGPath: The Core Graphics representation of the path. Can also be used to define the AppleBezierpath via a AppleCGPath.  
+  
+**CurrentPoint** As FoundationFramework.NSPoint (read-only): The current point in the graphics path.  
+  
+**Empty** As Boolean (read-only): True if the path object contains no elements.  
+  
+**Flatness** As Double: The factor that determines the rendering accuracy for curved path segments.
+
