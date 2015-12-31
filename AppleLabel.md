@@ -49,5 +49,13 @@ TruncateMiddle|Truncate text (as needed) from the middle of the line. For multip
   
 **ShadowColor** As AppleColor: The shadow color of the text.  
   
+**ShadowOffset** As Foundationframework.NSSize: The shadow offset (measured in points) for the text.
+  
 **TextAlignment** As NSTextAlignment: The technique to use for aligning the text.  
   
+**TextColor** As AppleColor: The color of the text.  
+  
+**TextRect** As FoundationFramework.NSRect: The computed drawing rectangle for the label’s text. Convenience property calling _TextRectForBounds_(_me.bounds_, _me.NumberOfLines_)  
+  
+## Method
+**TextRectForBounds** (aRect As FoundationFramework.NSRect, Lines As Integer) As FoundationFramework.NSRect: Returns the computed drawing rectangle for the label’s text.
