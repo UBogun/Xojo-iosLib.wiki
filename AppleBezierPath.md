@@ -11,8 +11,8 @@ Please keep in mind that one object of AppleBezierPath can contain an arbitrary 
   
 `  AppleColor.RedColor.SetStroke`  
    `Dim p as new AppleBezierPath`  
-  `p.MoveToPoint FoundationFrameWork.NSMakePoint (0,0)` 
-  `p.AddCurve FoundationFrameWork.NSMakePoint (me.Width, me.Height), FoundationFrameWork.NSMakePoint (me.Width /3, 0), _`
+  `p.MoveToPoint FoundationFrameWork.NSMakePoint (0,0)`  
+  `p.AddCurve FoundationFrameWork.NSMakePoint (me.Width, me.Height), FoundationFrameWork.NSMakePoint (me.Width /3, 0), _`  
   `FoundationFrameWork.NSMakePoint (me.Width /1.5, me.Height)`  
   `p.Flatness = 0`  
   `p.Stroke`  
