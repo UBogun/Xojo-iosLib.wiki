@@ -1,5 +1,5 @@
 **Inherits from [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject)**  
-**Memory leak check: not yet done**  
+**Memory leak check: creating millions of Paths raised the memory consumption, but only up to small limit.**  
 **Status: complete**
   
 _This is an implementation of UIBezierPath, the iOS native class for vector shapes. It is exactly the same class that is used for Xojo’s iOSPath class, only that AppleBezierPath has all of the class feature's available. It would have been nicce to add the features as additions via a module only, but I haven't found a way to retrieve the handle of an iOSPath object yet. So, sadly, both are not interchangeable, although they can be used together for graphics purposes._  
