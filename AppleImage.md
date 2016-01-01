@@ -128,4 +128,11 @@ _You can override this method to forward a meaningful object (a dictionary maybe
 ## Events
 **PhotoSaved** (context as ptr): Fires when a WriteToPhotoAlbum call was successful. _Context_ can be set in a custom WriteToPhotoAlbum method you'd have to create.  
   
-**PhotoSaveError** (Error As AppleError, Context As Ptr): As above but in case of a save error. 
+**PhotoSaveError** (Error As AppleError, Context As Ptr): As above but in case of a save error.  
+  
+## Helper class
+### iOSLibImageDelegate
+is a custom class built on AppleObject that only features one private method:  
+**impl_wroteToPhotoAlbum**  
+which forwards the reply of a  _WriteToPhotoAlbum_ method call to the image itself, firing its _Photosaved_ or _PhotoSaveError_ event.  
+In many cases, you will rather want to implement the method to your view controller. Use it as a template for a custom view controller class.
