@@ -28,8 +28,12 @@ A great way to build custom controls is to use resizable images. They feature th
 > **Example:**  
 > Here’s a typical design problem solvable by ResizableImages: I created a button with a slight 3D touch which I’d like to use in an app – take that, flat design! If I would just scale it to different sizes, the corner radii would change or suffer from lower resolution in bigger sizes.  
 > ![UIEdgeInsets](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/UIEdgeInsets.png)  
-> To avoid this, you can define a UIRectInsets structure with top, bottom, left and right insets at positions where the design does not change anymore (whre the fille colors stay the same and the corners are finished. Creating a resizable image from it, the corners will never be scaled, the outer lines only in their respective direction, and the inside will be transformed in two different ways:
-
+  
+To avoid this, you can define a UIEdgeInsets structure with top, bottom, left and right insets at positions where the design does not change anymore (whre the fille colors stay the same and the corners are finished. Creating a resizable image from it, the corners will never be scaled, the outer lines only in their respective direction, and the inside will be transformed in two different ways:
+* In one of the ResizableTiledImage methods, the following considerations take place:  
+ * If resizable areas have a width or height of 1 pixel—that is, a horizontally resizable area is 1 pixel wide, a vertically resizable area is 1 pixel tall, or the center region of the image is 1 x 1 pixel—iOS draws the image by stretching the 1-pixel region. This mode provides the fastest performance (for nonzero cap insets).  
+ * If resizable areas have a width or height greater than 1 pixel, iOS draws the image by tiling the region. This mode provides reduced performance, but can be useful for images with textured (rather than solid-color) content in their resizable areas.  
+ * If the entire image is resizable—that is, the capInsets parameter is UIEdgeInsetsZero—and its size is greater than 1 x 1 pixel, iOS draws the image by tiling the entire image. This mode is faster than the tiling mode for nonzero cap insets.
 
 ## Constructors
 **Constructor** (anImage as iOSImage): Creates a new AppleImage from an iOSImage (or rather only takes its handle to allow all features; see above).  
