@@ -6,10 +6,10 @@ This is an implementation of UIImage, the iOS high-level class for handling and 
 _Please note that like iOSImage AppleImage is an immutable class._  
 
 ## General information
-Supported image formats are  
+**Supported image formats** are  
   
-Format | Filename extensions  
-==== |=====   
+Format | Filename extensions
+------------|-----------
 TIFF|.tiff, .tif
 JPEG|.jpg, .jpeg
 GIF|.gif
@@ -19,6 +19,16 @@ Windows Icon Format|.ico
 Windows Cursor|.cur
 X Window System bitmap|.xbm
   
+**Animated images**
+A UIImage isn’t simply some bitmap information. It’s rather a container class, with [AppleCGImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGImage) (or [AppleCIImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCIImage)) being the picture itself. As a multi-purpose container, AppleImage can contain several images that can be played in an [AppleImageView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleImageView) control, where the duration for the sequence in seconds is passed to one of the _AnimatedImagexxx_ shared methods.  
+  
+**Resizable images**  
+A great way to build custom controls is to use resizable images. They feature the [UIEdgeInsets](https://github.com/UBogun/Xojo-iosLib/wiki/UIEdgeInsets) structure to define limits inside the image that will not be scaled – or just in a certain direction – and the core for which several ways to scale it are available.  
+  
+> **Example:**  
+> Here’s a typical design problem solvable by ResizableImages: I created a button with a slight 3D touch which I’d like to use in an app – take that, flat design! If I would just scale it to different sizes, the corner radii would change or suffer from lower resolution in bigger sizes.  
+To avoid this, you can define a UIRectInsets structure with top, bottom, left and right insets at positions where the design does not change anymore (whre the fille colors stay the same and the corners are finished. Creating a resizable image from it, the corners will never be scaled, the outer lines only in their respective direction, and the inside will be transformed in two different ways:
+
 
 ## Constructors
 **Constructor** (anImage as iOSImage): Creates a new AppleImage from an iOSImage (or rather only takes its handle to allow all features; see above).  
@@ -33,6 +43,7 @@ X Window System bitmap|.xbm
   
 **Constructor** (ImagePath As FolderItem): Creates an AppleImage from the file. _This image will not be added to the system image cache. If you only need to use an image in one place in your app, you should use this constructor to lower memory consumption._    
   
+> **Constructors for animated, empty and resizable images as well as images created from code are availalble as shared methods.**  
   
 ## Properties
 **AlignmentRectInsets** As UIEdgeInsets (read-only): The alignment rect insets of the image. _See SetAlignmentRect_  
