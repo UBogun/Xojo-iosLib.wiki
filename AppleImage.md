@@ -91,6 +91,8 @@ _Scale_ = 0 takes the original image's scale property for the scale of the new i
   
 **SetAlignmentRect** (Insets As UICapInsets) As AppleImage: Returns a copy of the current image with the new alignment rect insets. With these, you can fine-tune the positioning of an image. If for example you have a 20 x 20 points sized image with a shine effect of 2 points, you can set the alignment rect to 2,2,16,16 to define the underlying original image.  
   
+**SetInsets** (Insets As UIEdgeInsets) As AppleImage: Returns a new version of the image that uses the specified alignment insets.  
+  
 **SetRenderingMode** (RenderingMode As UIImageRenderingMode) As AppleImage: Returns a copy of the image with a selected rendering mode. _With this feature it is possible to tell the system to always use the original image or always treat it as a template image._    
   
 **WriteToPhotoAlbum**(): Tries to save the image to the cameraroll or saved photo album. Creates an iOSLibImageDelegate object that will inform the image about the result of the save, raising an event. _I would be grateful for a thorough test on this method. I am uncertain i I would have to create a Retain Dictionary for the delegate. In tests it seemed to work._  
