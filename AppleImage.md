@@ -95,7 +95,7 @@ _Scale_ = 0 takes the original image's scale property for the scale of the new i
   
 **SetRenderingMode** (RenderingMode As UIImageRenderingMode) As AppleImage: Returns a copy of the image with a selected rendering mode. _With this feature it is possible to tell the system to always use the original image or always treat it as a template image._    
   
-**WriteToPhotoAlbum**(): Tries to save the image to the cameraroll or saved photo album. Creates an iOSLibImageDelegate object that will inform the image about the result of the save, raising an event. _I would be grateful for a thorough test on this method. I am uncertain i I would have to create a Retain Dictionary for the delegate. In tests it seemed to work._  
+**WriteToPhotoAlbum**(): Tries to save the image to the cameraroll or saved photo album. Creates an iOSLibImageDelegate object that will inform the image about the result of the save, raising an event. _The delegate object can only inform the image itself as long as it is kept alive as an object. It is probably better to install a custom delegate method somewhere inside a picker controller._  
 _You can override this method to forward a meaningful object (a dictionary maybe) to the receiver of the delegate – it doesn't have to be an AppleImage._  
   
   
