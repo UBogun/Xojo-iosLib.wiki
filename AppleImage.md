@@ -27,7 +27,8 @@ A great way to build custom controls is to use resizable images. They feature th
   
 > **Example:**  
 > Here’s a typical design problem solvable by ResizableImages: I created a button with a slight 3D touch which I’d like to use in an app – take that, flat design! If I would just scale it to different sizes, the corner radii would change or suffer from lower resolution in bigger sizes.  
-To avoid this, you can define a UIRectInsets structure with top, bottom, left and right insets at positions where the design does not change anymore (whre the fille colors stay the same and the corners are finished. Creating a resizable image from it, the corners will never be scaled, the outer lines only in their respective direction, and the inside will be transformed in two different ways:
+> ![UIEdgeInsets](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/UIEdgeInsets.png)  
+> To avoid this, you can define a UIRectInsets structure with top, bottom, left and right insets at positions where the design does not change anymore (whre the fille colors stay the same and the corners are finished. Creating a resizable image from it, the corners will never be scaled, the outer lines only in their respective direction, and the inside will be transformed in two different ways:
 
 
 ## Constructors
