@@ -10,6 +10,8 @@ _This is an implementation of UITextField, better known to you as iOSTextField. 
 The textfield is, like stated above, a container for several optional subviews: One on the left and one on the right side of the control. You can get the NSRects for these views (and the views themselves, or replace them) and use them for displaying icons or additional information. By replacing the views, you can even change their size and easily create a custom control like in this animation:  
 [SwitchTextField](https://dl.dropboxusercontent.com/u/21200221/Xojo/SwitchTextField.mov)  
   
+With the help of a resizable _AppleImage_, you can create your own custom controls by using the _BackgroundImage_ and _DiasbaledBackgroundimage_ properties.  
+  
 
 ## Xojo integration
 Many of the properties and methods built into AppleTextField are forwarded transparently and converted to Xojo classes by the iOSTextFieldExtension of iOSLib that integrates into each Xojo iOSTextField. See the remarks about integration in the  [AppleView class](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) too.  
