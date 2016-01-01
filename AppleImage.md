@@ -5,6 +5,20 @@
 This is an implementation of UIImage, the iOS high-level class for handling and displaying images. iOS uses different kinds of image objects throughout its framework; most of them can be converted via UIImage. Xojo's iOSImage class *is* basically a UIImage, only you will not find all of its features in the Xojo class.  
 _Please note that like iOSImage AppleImage is an immutable class._  
 
+## General information
+Supported image formats are  
+Format|Filename extensions
+-----|------
+TIFF|.tiff, .tif
+JPEG|.jpg, .jpeg
+GIF|.gif
+PNG|.png
+Windows Bitmap Format (DIB)|.bmp, .BMPf
+Windows Icon Format|.ico
+Windows Cursor|.cur
+X Window System bitmap|.xbm
+  
+
 ## Constructors
 **Constructor** (anImage as iOSImage): Creates a new AppleImage from an iOSImage (or rather only takes its handle to allow all features; see above).  
 
