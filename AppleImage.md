@@ -112,6 +112,19 @@ _You can override this method to forward a meaningful object (a dictionary maybe
   
 **FromIOSImage** (Image As iOSImage) As AppleImage: Convenience method for the constructor (iOSImage).  
   
+**ImageFromContext** (asize as FoundationFrameWork.nssize, paintmethod as ptr, opaque as boolean = false, scale as double = 1) As AppleImage: A Convenience method that enables you to create a custom image from context drawing code. Given a size and the address of a paint method (without parameters), this method is called with a AppleCGBitmap context prefabricated. You can use context drawing methods and will receive a new image in return. _Be aware of possible difficulties with different scale factors!_  
+> Example:  
+> This is the draw event handler of an IosLibCanvas:
+>  `Dim pic as  AppleImage = AppleImage.ImageFromContext (FoundationFrameWork.nsmakesize(300,350), AddressOf contextpaint)`    >  `pic.DrawAtPoint FoundationFrameWork.NSMakePoint (20,20)`  
+>  
+> And this the contextpaint method:
+>  `dim context as AppleCGBitmapContext = AppleCGBitmapContext.CurrentContext`  
+>  // to get the dimensions of the context:  
+>  `dim p as  AppleBezierPath = AppleBezierPath.PathWithOval (FoundationFrameWork.NSMakeRect (0,0,context.Width, context.height))`  
+>  `AppleColor.GreenColor.SetStrokeAndFill`  
+>  `p.FillWithBlendMode (CoreGraphicsFramework.CGBlendMode.Multiply, 0.6)`  
+  
+  
 ## Events
 **PhotoSaved** (context as ptr): Fires when a WriteToPhotoAlbum call was successful. _Context_ can be set in a custom WriteToPhotoAlbum method you'd have to create.  
   
