@@ -14,7 +14,7 @@ _Please note that like iOSImage AppleImage is an immutable class._
   
 **Constructor** (anImage AS AppleCIImage, _opt._ Scale As Double, _opt._ Orientation As UIImageOrientation = UIImageOrientation.Normal): Creates a new AppleImage from a CIImage, optionally scaled and rotated.  
   
-**Constructor** (ImageName As CFStringRef, _opt._ bundle as AppleCFBundle, _opt._ traitCollection as [AppleTraitCollection](https://github.com/UBogun/Xojo-iosLib/wiki/AppleTraitCollection)): Creates an AppleImage from the system image cache or from the app's bundle. You can also search in another bundle by passing an optional bundle. If you don't define a TraitCollection to search an image that belongs to this collection, images belonging the the current screen's collection will be searched. _May return NIL. Check the Image's IsNIL property._     
+**Constructor** (ImageName As CFStringRef, _opt._ bundle as AppleBundle, _opt._ traitCollection as [AppleTraitCollection](https://github.com/UBogun/Xojo-iosLib/wiki/AppleTraitCollection)): Creates an AppleImage from the system image cache or from the app's bundle. You can also search in another bundle by passing an optional bundle. If you don't define a TraitCollection to search an image that belongs to this collection, images belonging the the current screen's collection will be searched. _May return NIL. Check the Image's IsNIL property._     
   
 **Constructor** (ImagePath As FolderItem): Creates an AppleImage from the file. _This image will not be added to the system image cache. If you only need to use an image in one place in your app, you should use this constructor to lower memory consumption._    
   
