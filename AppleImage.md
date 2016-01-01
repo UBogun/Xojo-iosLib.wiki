@@ -36,6 +36,11 @@ To avoid this, you can define a UIEdgeInsets structure with top, bottom, left an
  * If the entire image is resizable—that is, the capInsets parameter is UIEdgeInsetsZero—and its size is greater than 1 x 1 pixel, iOS draws the image by tiling the entire image. This mode is faster than the tiling mode for nonzero cap insets.
 * And in one of the _ResizableStretchedImage_ methods, the same applies, but the interior will be stretched instead of tiled.  
    
+## Xojo integration
+Currently there's only one method available in **iOSImageExtenstion**:  
+**AppleImage**() As AppleImage which is a shortcut for iOSimage.toAppleImage. Because iOSImage is exactly the same as UIImage and in this case we have a handle, conversion is indeed just swapping the mantles for an instance ptr and very fast.  
+Finally, it would be best to declare the AppleImage features on the iOSImage handle directly in a module and get rid of handling AppleImage. But that’s a case for future refinements.  
+  
 ## Constructors
 **Constructor** (anImage as iOSImage): Creates a new AppleImage from an iOSImage (or rather only takes its handle to allow all features; see above).  
 
