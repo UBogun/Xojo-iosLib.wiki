@@ -7,8 +7,9 @@ _Please note that like iOSImage AppleImage is an immutable class._
 
 ## General information
 Supported image formats are  
-Format|Filename extensions
------|------
+  
+Format | Filename extensions  
+==== |=====   
 TIFF|.tiff, .tif
 JPEG|.jpg, .jpeg
 GIF|.gif
