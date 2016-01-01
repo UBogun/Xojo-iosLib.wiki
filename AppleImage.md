@@ -24,6 +24,10 @@ _Please note that like iOSImage AppleImage is an immutable class._
   
 **CapInsets** As UIEdgeInsets (read-only): The end cap insets. _see the ResizableImage shared methods._  
   
+**CGImage** As [AppleCGImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGImage) (read-only): The CGImage representation of the AppleImage. NIL if the image was created from a CIImage.    
+  
+**CIImage** As [AppleCIImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCIImage) (read-only): The CIImage representation of the AppleImage. NIL if the image was created from a CGImage.   
+  
 **Duration** As Double (read-only): The time in seconds between two animation images for an animated image.  
   
 **FlipsInRightToLeftLayout** As Boolean (read-only): If true, the image flips automatically in a layout using right to left direction. **iOS 9 and above only!**    
@@ -45,10 +49,6 @@ _Please note that like iOSImage AppleImage is an immutable class._
 **Scale** As Double (read-only): The scale factor of the image.  
   
 **Size** As NSSize (read-only): The size of the image, taking _ImageOrientation_ into account. 
-  
-**toCGImage** As [AppleCGImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCGImage) (read-only): The CGImage representation of the AppleImage. NIL if the image was created from a CIImage.    
-  
-**toCIImage** As [AppleCIImage](https://github.com/UBogun/Xojo-iosLib/wiki/AppleCIImage) (read-only): The CIImage representation of the AppleImage. NIL if the image was created from a CGImage.   
   
 **toIOSImage** As iOSImage (read-only): Converts the image to a Xojo iOSImage.    
   
