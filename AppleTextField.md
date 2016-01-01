@@ -6,7 +6,9 @@ _This is an implementation of UITextField, better known to you as iOSTextField. 
 > **The DrawRect, LayoutSubviews and WillMoveToWindow events of UIView are not available here.**  
     
 ## General information
-[UIVIew Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics)
+[UIVIew Basics](https://github.com/UBogun/Xojo-iosLib/wiki/UIView-Basics)  
+The textfield is, like stated above, a container for several optional subviews: One on the left and one on the right side of the control. You can get the NSRects for these views (and the views themselves, or replace them) and use them for displaying icons or additional information. By replacing the views, you can even change their size and easily create a custom control like in this animation:  
+[SwitchTextField](https://dl.dropboxusercontent.com/u/21200221/Xojo/SwitchTextField.mov)  
   
 
 ## Xojo integration
@@ -128,4 +130,3 @@ Many of the properties and methods built into AppleTextField are forwarded trans
   
 **ShouldReturn**() As Boolean: Return true if you want to suppress a hit on the Return button.  
   
-
