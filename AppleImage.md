@@ -108,6 +108,8 @@ _You can override this method to forward a meaningful object (a dictionary maybe
   
 **AnimatedTiledResizableImage** (imagename as cfstringref, capInsets as UIEdgeInsets, duration as double) As AppleImage: Like the first AnimatedImage method, but creates an animated image with cap insets whose interior will be tiled.  
   
+**EmptyImage** (ASize As Foundationframework.NSSize): Creates an empty image with the specified size.  
+  
 **FromIOSImage** (Image As iOSImage) As AppleImage: Convenience method for the constructor (iOSImage).  
   
 ## Events
