@@ -44,3 +44,11 @@ Like all iOSLib custom controls, if you want to attain maximum performance, you 
   
 **StopLoading**(): Does exactly that.  
   
+## Events
+**LoadFailed**(Error As Integer, Reason As Text): Loading web content failed. Gives you error number and localized reason.  
+  
+**LoadFinished**(): The control has loaded content successfully.  
+  
+**LoadStarted**(): The control started loading web content.  
+  
+**SuppressLoad** (URLPath as text, NavigationType As AppleWebView.UIWebViewNavigationType) As Boolean: Fires before the control starts to process a URLRequest. Return true to suppress fulfilling it.  
