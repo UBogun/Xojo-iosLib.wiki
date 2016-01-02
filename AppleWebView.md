@@ -17,9 +17,9 @@ In most cases, using the HTMLViewerExtension will be sufficient for work with a 
   
 **AllowsPictureInPicturePlayback** As Boolean: Whether Picture in Picture playback is allowed from this view. _Available since iOS 9.0._	  
   
-**CanGoBack** As Boolean (read-only): True if you cn use the _GoBack_ method.  
+**CanGoBack** As Boolean (read-only): True if you can use the _GoBack_ method.  
   
-**CanGoForward** As Boolean (read-only): True if you cn use the _GoForward_ method.  
+**CanGoForward** As Boolean (read-only): True if you can use the _GoForward_ method.  
   
 **DataDetectors** As [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): Allows you to toggle the internal HTML data detectors.  
   
