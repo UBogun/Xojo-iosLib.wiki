@@ -2,7 +2,17 @@
 **Memory leak check: not yet done.**  
 **Status: complete.**
 
-This is an implementation of UIScrollView, a subclass of UIView that can contain a ContentView that is bigger than its own bounds which it can scroll and zoom. To make easy use of a Scrollview, instantiate the customcontrol **AppleScrollViewer** which is described here too. In addition to being a simple scroll/zoomview, AppleScrollViewer features a SetMultiViewScrollContent custom method too which enables you to use it for displaying vertically scrolling user interfaces.  
+_This is an implementation of UIScrollView, a subclass of UIView that can contain a ContentView that is bigger than its own bounds which it can scroll and zoom. It is the base class for other scrollable views too._  
+  
+## General information
+A ScrollView works on another [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) as its _ContentView_. By default, there is none. The usual first action (preferable in the _Shown_ event or shortly before) will be therefore to create a new _AppleView_ and assign it to the _ContentView_ property of the ScrollView. Its bounds will determine the scrollable area.  
+You can use the convenience method *CreateContentView* (Width as Double, Height As Double) to perform this action.  
+
+This custom implementation features two additional standard GestureRecognizers like proposed on [this Ray Wenderlich tutorial](http://www.raywenderlich.com/10518/how-to-use-uiscrollview-to-scroll-and-zoom-content):  
+* a **DoubleTapRecognizer** for zooming into the view and  
+* a **TwoFingerTapRecognizer** for zooming out again.  
+
+To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollView** which is described here too. In addition to being a simple scroll/zoomview, AppleScrollViewer features a SetMultiViewScrollContent custom method too which enables you to use it for displaying vertically scrolling user interfaces._  
   
 
 ## Constructor
@@ -17,13 +27,15 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **BouncesZoom** As Boolean: Whether the scroll view bounces past the maximum dimensions during a Zoom operation or simply stops at the limit.  
   
+**CanCancelContentTouches** As Boolean: Whether touches in the content view always lead to tracking.  
+  
 **ContentInset** As UIEdgeInsets: The distance that the content view is inset from the enclosing scroll view.  
   
 **ContentOffset** As NSPoint: The point at which the origin of the content view is offset from the origin of the scroll view.  
   
 **ContentSize** As NSSize / Xojo.Core.Size: The size of the content.  
   
-**ContentView** As AppleView: This is the content the Scrollview should display. On the AppleScrollViewer control, you can use the convenience write-only property _ScrollContent_ to assign views for different objects automatically before casting them to this property.  
+**ContentView** As AppleView: This is the content the Scrollview should display.  
   
 **Decelerating** As Boolean (read-only): True if the content is moving after the user has lifted his finger.  
   
@@ -57,8 +69,6 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **ScrollIndicatorInsets** As UIEdgeInsets: The distance from the scroll indicators to the border of the view. _AppleScrollView property only, on view use *SetScrollIndicatorInsets* method._  
   
-**ScrollContent** As iOSControl / iOSImage / iOSView (write-only): AppleScrollViewer convenience property for easier _ContentView_ handling. Pass one object of the upper kinds to this property to make it appear as the content to show up in the ScrollView.  
-  
 **ScrollsToTop** As Boolean: If True, a double tap on the status bar scrolls the top of the content to the upper border of the view. Default True.  
   
 **ShowsHorizontalScrollIndicator** As Boolean: the potential visibility of the horizontal scroll bar.  
@@ -84,15 +94,13 @@ This is an implementation of UIScrollView, a subclass of UIView that can contain
   
 **CenterContentView**(): a convenience method for centering the contentView after a rescale of the content so that a minification will not push the content to the upper left corner. Called automatically by the _DidZoom_ event. Override informOnDidZoom or didZoom if you don't want this to happen.  
   
+**CreateContentView** (Width as double, height as Double): Creates a ContentView with the specified dimensions.  
+  
 **FlashScrollIndicators**(): Makes the scrollbars show shortly.  
   
 **SetContentInset** (Top, Left, bottom, right as double): Sets the distance of the content to the outer borders. _AppleScrollViewer convenience method for contentInset._ 
   
 **SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview. _AppleScrollViewer convenience method for contentOffset/AnimateContentOffset._  
-  
-**SetMultiViewScrollContent** (ParamArray Views() As iOSView): Builds one scrollContent from the different view instances vertically stacked and sets some parameters to enable smooth vertical pages scrolling.
-  
-**SetScrollIndicatorInsets** (Top, Left, bottom, right as double): Sets the distance the scroll indicators are inset from the edge of the scroll view.. _AppleScrollViewer convenience method for scrollIndicatorInsets._  
 
 **ScrollToRect** (Rect As NSRect / X, Y, W, H As Double (AppleScrollViewer): Animates the visible content to the defined rect if within the zoom parameters.  
   
@@ -118,9 +126,7 @@ Besides the events available from its superclass AppleView, AppleScrollView feat
   
 **DoubleTap**(_Gesture As AppleTapGestureRecognizer on AppleScrollViewer control_): The user doubletapped the view.  
   
-**OrientationChanged**(): A synthesized event firing when the view's frame changes which is the case when the user changes the orientation of the device.  
-  
-**ScrollingEnded**(): The content scrolling animation finished.  
+**ScrollingAnimationEnded**(): The content scrolling animation finished.  
   
 **TwoFingerTap**(_Gesture As AppleTapGestureRecognizer on AppleScrollViewer control_): The user made a two-finger-tap on the view.   
   
@@ -130,7 +136,8 @@ Besides the events available from its superclass AppleView, AppleScrollView feat
   
 **WillEndDrag** (Velocity As NSPoint / xojo.core.point, TargetContentOffset As NSPoint / xojo.Core.Point): The user finished scrolling the control. The control has a speed vector of velocity and is estimated to come to a rest at TargetContentOffset away from its 0 position.  
   
-**WillScrollToTop**(): The user doubletapped of the status bar and the content will now scroll to the top.  
-  
 **WillZoom** (View As AppleView): The scrollview is about to zoom. View is simply its contentView.  
+ 
+> WillScrollToTop is not implemented because you can rely on the _ScrollsToTop_ Property. If you need this event, please let me know.  
+
   
