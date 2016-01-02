@@ -1,15 +1,19 @@
-This extension brings back some missing features the desktop HTML viewers offer and even adds a few more. For full access, address the _iOSLibWebView_ property.  
+This extension brings back some missing features the desktop HTML viewers offer and even adds a few more. For full access, address the _AppleWebView_ property or use the _iOLibHTMLViewer_ custom control.   
   
 ## Properties
-**AllowInlineMediaPlayback** As Boolean: If true, can play embedded videos.  
-  
 **AllowAirPlay** As Boolean: If True, can stream to AirPlay.
 
+**AllowInlineMediaPlayback** As Boolean: If true, can play embedded videos.  
+  
+**AllowLinkPreview** As Boolean: Whether pressing on a link displays a preview of the destination for the link. _Available since iOS 9.0 on 3D Touch devices._  
+   
+**AllowPictureInPicturePlayback** As Boolean: Whether Picture in Picture playback is allowed from this view. _Available since iOS 9.0._	
+  
 **CanGoBack** As Boolean (read-only): True if the user can return to a previously visited site.  
   
 **CanGoForward** As Boolean (read-only): True if you can use the _GoForward_ method.  
   
-**iOSLibWebView** As iOSLibWebView: Lets you address the [iOSLibWebView / UIWebView](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibWebView) instance of the HTLViewer for full access to its features.
+**View** As AppleWebView: Lets you address the [AppleWebView / UIWebView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleWebView) instance of the HTLViewer for full access to its features.
   
 **IsLoading** As Boolean (read-only): True if the Viewer is currently loading data.  
   
@@ -17,7 +21,7 @@ This extension brings back some missing features the desktop HTML viewers offer 
   
 **ScalesPageToFit** As Boolean: If True, displayed content is scaled and user zoom is enabled.  
   
-**SuppressRenderWhileLoad** As Boolean: If true, will not render content while it is being loaded.  
+**SuppressRenderDuringLoad** As Boolean: If true, will not render content while it is being loaded.  
   
 ## Methods
 **GoBack**(): Goes to the site visited previously.  
@@ -30,4 +34,3 @@ This extension brings back some missing features the desktop HTML viewers offer 
   
 **StopLoading**(): Does exactly that.  
   
-
