@@ -36,7 +36,7 @@ iOSLib currently features:
   
 ## Custom Controls
 * [**iOSLibCanvas**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas): A full-featured custom control for drawings of all kind. Core is an AppleView/UIView object.   
-* [**iOSLibHTMLViewer**[(https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibHTMLViewer): A full-featured custom control replacement for Xojo’s _iOSHTMLViewer_.
+* [**iOSLibHTMLViewer**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibHTMLViewer): A full-featured custom control replacement for Xojo’s _iOSHTMLViewer_.
 * [**iOSLibImageView**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibImageView): An extended iOSImageView replacement featuring properties for highlighted state and for animations.  
 * [**iOSLabeliOSLibEnhanced**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLabeliOSLibEnhanced): A subcclass of iOSLabel with additional features.  
 * [**iOSLibTextField**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibTextField): A full-featured implementation of UITetFeild, replacement for iOSTextField.  
