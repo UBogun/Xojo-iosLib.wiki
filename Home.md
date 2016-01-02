@@ -31,7 +31,7 @@ iOSLib currently features:
 * [SpriteKit](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki): Apple's Framework for creating 2D games and physics simulations based on OpenGL ES.  
 
 ## Custom Classes
-* [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): A helper class for the _DataDetectors_ property of iOSLibWebViews.  
+* [**AppleDataDetectorType**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleDataDetectorType): A helper class for the _DataDetectors_ property of ApplebWebViews.  
 * [iOSLibKeyboardEventDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleWindow): A helper class for the keyboard related events used by AppleWindow.  
   
 ## Custom Controls
