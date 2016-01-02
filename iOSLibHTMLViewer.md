@@ -8,7 +8,11 @@ Like all iOSLib custom controls, if you want to attain maximum performance, you 
   
     
 ## General information  
-  
+[AppleWebView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleWebView)  
+
+## Inspector Properties
+![Inspector properties](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/iOSLibHTMLViewerInspector.png)  
+_Inspector behavior properties of iOSLibHTMLViewer_   
   
 ## Properties
 **AllowAirPlay** As Boolean: If True, can stream to AirPlay.
