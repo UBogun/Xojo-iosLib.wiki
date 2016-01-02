@@ -7,6 +7,7 @@ _This is an implementation of UIScrollView, a subclass of UIView that can contai
 ## General information
 A ScrollView works on another [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) as its _ContentView_. By default, there is none. The usual first action (preferable in the _Shown_ event or shortly before) will be therefore to create a new _AppleView_ and assign it to the _ContentView_ property of the ScrollView. Its bounds will determine the scrollable area.  
 You can use the convenience method *CreateContentView* (Width as Double, Height As Double) to perform this action.  
+With the usual _AddSubiew_ methods of AppleView, you can attach subviews to the ContentView which which be scrolled together with it. These can of course be controls which stay responsible as long as the Contentiew’s _UserInteractionEnabled_ property is true and its _ExclusiveTouch_ property is False.  
 
 This custom implementation features two additional standard GestureRecognizers like proposed on [this Ray Wenderlich tutorial](http://www.raywenderlich.com/10518/how-to-use-uiscrollview-to-scroll-and-zoom-content):  
 * a **DoubleTapRecognizer** for zooming into the view and  
