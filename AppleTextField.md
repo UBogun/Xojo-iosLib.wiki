@@ -30,18 +30,45 @@ Many of the properties and methods built into AppleTextField are forwarded trans
 **AttributedPlaceholder** As AppleAttributedString: The styled string that is displayed when there is no other text in the text field.  
   
 **AutoCapitalizationType** As UITextAutocapitalizationType: The auto-capitalization style for the text object.  
+### UITextAutocapitalizationType
+Value | Description
+---- | ---------
+None | No autocapitalization
+Words | Each word’s beginning character is capitalized 
+Sentences | The beginning of each sentence is capitalized
+AllCharacters | All in capitals
   
 **AutoCorrectionType** As UITextAutoCorrectionType: The autocorrection style for the text object.  
+### UITextAutoCorrectionType
+Value | Description
+---- | ---------
+Default | Like system setting  
+No | No correction
+Yes | Correction on
   
 **BackgroundImage** As AppleImage: The image that represents the background appearance of the text field when it is enabled.   
   
 **BorderRect** As FoundationFramework.NSRect (read-only): The receiver’s border rectangle. A shortcut for _BorderRectForBounds_ (_Bounds_).  
   
 **BorderStyle** As UITextFieldBorderStyle: The border style used by the text field.  
+### UITextFieldBorderStyle 
+Value | Description
+---- | ---------  
+None | No border
+Line | 
+Bezel |
+RoundedRect | 
   
 **Caption** As Text: The text displayed by the text field.  
   
 **ClearButtonMode** As UITextFieldViewMode: When the standard clear button appears in the text field.  
+### UITextFieldViewMode 
+Value | Description
+---- | --------- 
+Never | View is never shown.
+WhileEditing | View is shown when cursor is inside TextField.
+UnlessEditing  | View is shown unless cursor is inside TextField.
+Always | View is permanently displayed.
   
 **ClearButtonRect** As FoundationFRamework.NSRect (read-only): The drawing rectangle for the built-in clear button. Shortcut for _ClearButtonRectForBounds_ (_Bounds_).  
   
