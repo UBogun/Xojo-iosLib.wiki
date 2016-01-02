@@ -11,8 +11,10 @@ You can use the convenience method *CreateContentView* (Width as Double, Height 
 This custom implementation features two additional standard GestureRecognizers like proposed on [this Ray Wenderlich tutorial](http://www.raywenderlich.com/10518/how-to-use-uiscrollview-to-scroll-and-zoom-content):  
 * a **DoubleTapRecognizer** for zooming into the view and  
 * a **TwoFingerTapRecognizer** for zooming out again.  
-
-To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollView** which is described here too. In addition to being a simple scroll/zoomview, AppleScrollViewer features a SetMultiViewScrollContent custom method too which enables you to use it for displaying vertically scrolling user interfaces._  
+You can disable their features by returning True in the _DoubleTap_ and _TwoFingerTap_ event handlers.  
+  
+## Xojo integration
+To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollView**. In addition to being a simple scroll/zoomview, iOSLibScrollView features a SetMultiViewScrollContent custom method too which enables you to use it for displaying vertically scrolling user interfaces._  
   
 
 ## Constructor
