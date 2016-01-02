@@ -23,7 +23,7 @@ Like all iOSLib custom controls, if you want to attain maximum performance, you 
   
 **CanGoForward** As Boolean (read-only): True if you can use the _GoForward_ method.  
   
-**View** As AppleWebView: Lets you address the [AppleWebView / UIWebView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleWebView) instance of the HTLViewer for full access to its features.
+**ID** As AppleWebView: Lets you address the [AppleWebView / UIWebView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleWebView) instance of the HTLViewer for full access to its features.
   
 **IsLoading** As Boolean (read-only): True if the Viewer is currently loading data.  
   
