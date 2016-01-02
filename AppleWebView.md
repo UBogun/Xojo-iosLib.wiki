@@ -4,7 +4,7 @@
 
 This is an implementation of UIWebView, the iOS class Xojo uses for a HTMLViewer. This class brings missing features from Desktop to iOS and even adds some more. For easy access, use the HTMLViewerExtension methods. Necessary notifications can be registered via a AppleNotificationCenter.  
   
-Xojo integration
+## Xojo integration
 In most cases, using the HTMLViewerExtension will be sufficient for work with a Xojo HTMLViewer. A full featured custom control is available as _iOSLibHTMLViewer_.  
   
 ## Constructors
