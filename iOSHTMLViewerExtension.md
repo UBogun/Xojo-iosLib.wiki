@@ -1,4 +1,4 @@
-This extension brings back some missing features the desktop HTML viewers offer and even adds a few more. For full access, address the _AppleWebView_ property or use the _iOLibHTMLViewer_ custom control.   
+This extension brings back some missing features the desktop HTML viewers offer and even adds a few more. For full access, address the [**AppleWebView**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleWebView) property or use the _iOLibHTMLViewer_ custom control.   
   
 ## Properties
 **AllowAirPlay** As Boolean: If True, can stream to AirPlay.
