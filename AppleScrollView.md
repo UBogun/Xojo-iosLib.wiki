@@ -100,7 +100,7 @@ To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollVi
   
 **SetContentInset** (Top, Left, bottom, right as double): Sets the distance of the content to the outer borders. _AppleScrollViewer convenience method for contentInset._ 
   
-**SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview. _AppleScrollViewer convenience method for contentOffset/AnimateContentOffset._  
+**SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview.  
 
 **ScrollToRect** (Rect As NSRect / X, Y, W, H As Double (AppleScrollViewer): Animates the visible content to the defined rect if within the zoom parameters.  
   
@@ -110,7 +110,7 @@ To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollVi
    
   
 ## Events
-Besides the events available from its superclass AppleView, AppleScrollView features these events:  
+Besides the events available from its superclass AppleView (but not _Draw_ and _LayoutSubViews_ as well as the Touch_ events which are handled by the instance, AppleScrollView features these events:  
   
 **DidDecelerate**(): The contentview has stopped its scrolling motion.  
   
@@ -124,11 +124,11 @@ Besides the events available from its superclass AppleView, AppleScrollView feat
   
 **DidZoom**(): The scrollview's zoomfactor changed.  
   
-**DoubleTap**(_Gesture As AppleTapGestureRecognizer on AppleScrollViewer control_): The user doubletapped the view.  
+**DoubleTap**() As Boolean: The user doubletapped the view. Return True if you do not want the view to zoom in.   
   
 **ScrollingAnimationEnded**(): The content scrolling animation finished.  
   
-**TwoFingerTap**(_Gesture As AppleTapGestureRecognizer on AppleScrollViewer control_): The user made a two-finger-tap on the view.   
+**TwoFingerTap**() As Boolean: The user made a two-finger-tap on the view. Return true if you do not want to zoom out.    
   
 **WillDecelerate**(): The user started a scroll and his finger has left the view now which starts decelerating.  
   
