@@ -15,7 +15,7 @@ With the help of a resizable _AppleImage_, you can create your own custom contro
 
 ## Xojo integration
 Many of the properties and methods built into AppleTextField are forwarded transparently and converted to Xojo classes by the iOSTextFieldExtension of iOSLib that integrates into each Xojo iOSTextField. See the remarks about integration in the  [AppleView class](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) too.  
-**For full access to events too, use the iOSLibTextField custom control.**  
+**For full access to events too, use the [iOSLibTextField](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibTextField) custom control.**  
   
 ## Constructors
 **Constructor** (aFrame As FoundationFramework.NSRect: Creates a TextField with the specified dimensions.  
