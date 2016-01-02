@@ -55,9 +55,9 @@ Yes | Correction on
 Value | Description
 ---- | ---------  
 None | No border
-Line | 
-Bezel |
-RoundedRect | 
+Line | ![Line border](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TetFieldLineBorder.png)  
+Bezel |![Bezel border](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TextFieldBezelBorder.png)  
+RoundedRect | ![RoundedRect](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TextFieldRoundedRect.png)  
   
 **Caption** As Text: The text displayed by the text field.  
   
