@@ -1,14 +1,18 @@
 **Inherits from [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView)**  
 **Memory leak check: untested.**  
-**Status: incomplete**
+**Status: complete**
 
-This is an implementation of UIWebView, the iOS class Xojo uses for a HTMLViewer. This class brings missing features from Desktop to iOS and even adds some more. For easy access, use the HTMLViewerExtension methods. Private notifications must be enabled via a delegate; this is not done yet. For general HTML notifications please see the Notifications demo view where one notification of WebKit is captured to inform about the load progress.  
+This is an implementation of UIWebView, the iOS class Xojo uses for a HTMLViewer. This class brings missing features from Desktop to iOS and even adds some more. For easy access, use the HTMLViewerExtension methods. Necessary notifications can be registered via a AppleNotificationCenter.  
   
 ## Constructors
-**Constructor** (anId as Ptr): Gets the Handle from a Xojo HTMLviwer or an API call. Currently there is no other constructor for this class; use the Xojo control instead.  
+**Constructor** (aFrame as foundationframework.NSRect): Creates a new AppleWebView with the specified dimensions.  
   
 ## Properties
 **AllowsInlineMediaPlayback** As Boolean: If true and the HTML source owns a webkit-playinline attribute, contained videos are played inline.  
+  
+**AllowsLinkPreview** As Boolean: Whether pressing on a link displays a preview of the destination for the link. _Available since iOS 9.0 on 3D Touch devices._  
+  
+**AllowsPictureInPicturePlayback** As Boolean: Whether Picture in Picture playback is allowed from this view. _Available since iOS 9.0._	  
   
 **CanGoBack** As Boolean (read-only): True if you cn use the _GoBack_ method.  
   
@@ -31,10 +35,25 @@ This is an implementation of UIWebView, the iOS class Xojo uses for a HTMLViewer
 **PageLength** As Double: The size of each page in points in flow direction of the view. See _PaginationMode_.  
   
 **PaginationBreakingMode** As UIWebViewPaginationMode: Determines how certain CSS properties regarding column and page breaking are honored.  
+### UIWebPaginationBreakingMode
+Value | Description
+----- | ------
+Page | Content respects CSS properties related to page-breaking.
+Column | Content respects CSS properties related to column-breaking.
   
 **PaginationMode** As UIWebPaginationMode: Determines how and if the web contents are broken into pages.  
+### UIWebPaginationMode
+Value | Description
+----- | ------
+Unpaginated | Content appears as one long scrolling view with no distinct pages.
+LeftToRight | Content is broken up into pages that flow from top to bottom.
+TopToBottom | Content is broken up into pages that flow from top to bottom.
+BottomToTop | Content is broken up into pages that flow from bootn to top.
+RightToLeft | Content is broken up into pages that flow from right to left.
   
 **ScalesPageToFit** As Boolean: If True, the website is scaled to fit the view and the user can zoom in and out.  
+  
+**ScrollView** As AppleScrollView (read-only): Lets you access the underlying scrollview.  
   
 **SuppressesIncrementalRendering** As Boolean: If True, website content is not rendered while it is being loaded.  
   
@@ -48,3 +67,21 @@ This is an implementation of UIWebView, the iOS class Xojo uses for a HTMLViewer
 **RunJavaScript** (AScript As Text) As Text: Runs a JavaScript and returns its result. JavaScript must be less than 10 MB.  
   
 **StopLoading**(): Stops the current load process.
+  
+## Events
+**LoadFailed** (Error As AppleError): Fires if loading content fails.  
+  
+**LoadFinished**(): The control finished loading content.  
+  
+**LoadStarted**(): The control started loading content.  
+  
+**SuppressLoad**(Request As AppleURLRequest, NavigationType As UIWebViewNavigationType): Fires when a request is started. Return true if you want to suppress answering the request.
+### UIWebViewNavigationType
+Value | Description
+---- | ------
+LinkClicked | User tapped a web link.
+FormSubmitted | User submitted a form.
+BackForward | User used navigation history button.
+Reload | User tapped the reload button.
+FormResubmitted | User resubmitted a form.
+Other | Some other type.
