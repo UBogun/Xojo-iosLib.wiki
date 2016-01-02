@@ -4,6 +4,9 @@
 
 This is an implementation of UIWebView, the iOS class Xojo uses for a HTMLViewer. This class brings missing features from Desktop to iOS and even adds some more. For easy access, use the HTMLViewerExtension methods. Necessary notifications can be registered via a AppleNotificationCenter.  
   
+Xojo integration
+In most cases, using the HTMLViewerExtension will be sufficient for work with a Xojo HTMLViewer. A full featured custom control is available as _iOSLibHTMLViewer_.  
+  
 ## Constructors
 **Constructor** (aFrame as foundationframework.NSRect): Creates a new AppleWebView with the specified dimensions.  
   
@@ -75,7 +78,7 @@ RightToLeft | Content is broken up into pages that flow from right to left.
   
 **LoadStarted**(): The control started loading content.  
   
-**SuppressLoad**(Request As AppleURLRequest, NavigationType As UIWebViewNavigationType): Fires when a request is started. Return true if you want to suppress answering the request.
+**SuppressLoad**(Request As AppleURLRequest, NavigationType As UIWebViewNavigationType) As Boolean: Fires when a request is started. Return true if you want to suppress answering the request.
 ### UIWebViewNavigationType
 Value | Description
 ---- | ------
