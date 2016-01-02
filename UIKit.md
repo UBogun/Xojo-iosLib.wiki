@@ -20,7 +20,7 @@ UIKit is iOS' main framework for the graphical user interface and connected clas
 * [AppleSearchBar](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSearchBar): UISearchbar implementation together with a custom control **AppleSearchBarControl**. 
 * AppleSlider
 * AppleSwitch
-* AppleTextField   
+* [AppleTextField](https://github.com/UBogun/Xojo-iosLib/wiki/AppleTextField): Im plementation of UITextField, the class that iOSTextField is built upon.     
 * AppleTextInputMode
 * [AppleTraitCollection](https://github.com/UBogun/Xojo-iosLib/wiki/AppleTraitCollection): A class managing traits for handling device orientation.  
 * [**AppleTouch**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleTouch): Implementation of UITouch, a class containing touch event information.  
