@@ -14,4 +14,4 @@ When one of the properties is True and you assing this DatadetectorType to an iO
 **Address, CalendarEvent, Link and PhoneNumber**  
 
 ## Shared Properties
-**AllTypes** As iOSLibDataDetectorType: Returns a Type with all four features activated.
+**AllTypes** As AppleDataDetectorType: Returns a Type with all four features activated.
