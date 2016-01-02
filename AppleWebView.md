@@ -21,7 +21,7 @@ In most cases, using the HTMLViewerExtension will be sufficient for work with a 
   
 **CanGoForward** As Boolean (read-only): True if you can use the _GoForward_ method.  
   
-**DataDetectors** As [iOSLibDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibDataDetectorType): Allows you to toggle the internal HTML data detectors.  
+**DataDetectors** As [AppleDataDetectorType](https://github.com/UBogun/Xojo-iosLib/wiki/AppleDataDetectorType): Allows you to toggle the internal HTML data detectors.  
   
 **GapBetweenPages** As Double: The gap in points between pages.  
   
