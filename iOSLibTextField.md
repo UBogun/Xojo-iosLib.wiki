@@ -21,6 +21,7 @@ A special note on
 **aFontType** which features System, SystemSmall and Custom as Options.  
 The silly name because Xojo’s Inspector behavior seems to sort alphabetically. The **FontSize** and **FontName** properties are syntactic sugar; they create an AppleFont from name and size.  
 > **FontName and FontSize in iOSLibTextField are only respected if aFontType is set to _Custom_. If it is set to _System_ or _SystemSmall_, FontSize and FontName are disregarded.**   
+  
 In order to keep that working, aFontType has to be instantiated before FontName and FontSize – that’s why there is an "a" at the beginning of the name.  
   
 Sadly I cannot access the font list built-in classes like iOSTextField offer, so I tried to build a somewhat solution around that.
