@@ -14,6 +14,15 @@ This custom implementation features two additional standard GestureRecognizers l
 * a **TwoFingerTapRecognizer** for zooming out again.  
 You can disable their features by returning True in the _DoubleTap_ and _TwoFingerTap_ event handlers or by changing the _ZoomOnDoubleTap_ Boolean property.  
   
+### In short:
+> **Use an AppleScrollView to**  
+> * **scroll content** that is bigger than the current view bounds,  
+> * **magnify and minify** content via twitch gestures or code or
+> * **magnify** content via double tap and  
+> * **minify** content via two finger taps.  
+  
+You can also use the convenience methods of the wrapper control class _iOSLibScrollView_ to automatically create a vertical scrolling row of several iOSViews and create a scrollable UI.  
+  
 ## Xojo integration
 To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollView**. In addition to being a simple scroll/zoomview, iOSLibScrollView features a SetMultiViewScrollContent custom method too which enables you to use it for displaying vertically scrolling user interfaces._  
   
