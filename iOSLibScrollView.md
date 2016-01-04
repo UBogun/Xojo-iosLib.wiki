@@ -1,13 +1,17 @@
 **Native class: [AppleScrollView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleScrollView)**  
 **Inherits froms: [iOSLibCanvas](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibCanvas)**  
 
-_This is an implementation of UIScrollView, a subclass of UIView that can contain a ContentView that is bigger than its own bounds which it can scroll and zoom. It is the base class for other scrollable views too._  
-  
+iOSLibScrollView is the custom control of iOSLib containing an AppleScrollView as object. As long as there is no native Xojo scrollview it's the only iOSLib way of using a scrollable control.  
+    
+Like all iOSLib custom controls, the control is a wrapper that contains the view and performs translations between Xojo and iOS classes / data types transparently whereever possible.  
+Like all iOSLib custom controls, if you want to attain maximum performance, you can always address the iOSClass itself via the Controls **ID** object. The _ID_ object is always the View subclass itself, in this case AppleScrollView. The iOS class expects Apple native objects and data types of course. You can always use the included translation methods to bridge from Xojo types and classes to iOS.  
+    
 ## General information
-A ScrollView works on another [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) as its _ContentView_. By default, there is none. The usual first action (preferable in the _Shown_ event or shortly before) will be therefore to create a new _AppleView_ and assign it to the _ContentView_ property of the ScrollView. Its bounds will determine the scrollable area.  
-You can use the convenience method *CreateContentView* (Width as Double, Height As Double) to perform this action.  
-With the usual _AddSubiew_ methods of AppleView, you can attach subviews to the ContentView which which be scrolled together with it. These can of course be controls which stay responsible as long as the Contentiew’s _UserInteractionEnabled_ property is true and its _ExclusiveTouch_ property is False.  
-
+[AppleScrollView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleScrollView)  
+  
+A ScrollView works on another [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView) as its _ContentView_. By default, there is none. The usual first action (preferably in the _Shown_ event or shortly before) will be therefore to create a new _ContentView_ with the convenience method *CreateContentView* (Width as Double, Height As Double).  
+With the usual _EmbedControl_ methods of iOSLibScrollView or the _AddSubviews_ method of the underlying _AppleScrollView_, you can attach subviews to the ContentView which which be scrolled together with it.  
+  
 This custom implementation features two additional standard GestureRecognizers like proposed on [this Ray Wenderlich tutorial](http://www.raywenderlich.com/10518/how-to-use-uiscrollview-to-scroll-and-zoom-content):  
 * a **DoubleTapRecognizer** for zooming into the view and  
 * a **TwoFingerTapRecognizer** for zooming out again.  
@@ -20,7 +24,14 @@ You can disable their features by returning True in the _DoubleTap_ and _TwoFing
 > * **magnify** content via double tap and  
 > * **minify** content via two finger taps.  
   
-You can also use the convenience methods of the wrapper control class _iOSLibScrollView_ to automatically create a vertical scrolling row of several iOSViews and create a scrollable UI.  
+You can also use the _SetMultiViewScrollContent_ method to automatically create a vertical scrolling row of several iOSViews and create a scrollable UI.    
+  
+## Inspector Properties
+![Inspector properties](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/iOSLibCanvasInspectorBehavior.png)  
+_Inspector behavior properties of iOSLibCanvas_  
+  
+## General information
+
   
 ## Xojo integration
 To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollView**. In addition to being a simple scroll/zoomview, iOSLibScrollView features a SetMultiViewScrollContent custom method too which enables you to use it for displaying vertically scrolling user interfaces._  
