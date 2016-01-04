@@ -1,4 +1,5 @@
 **Native class: [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView)**  
+**inherits from: [iOSLibResponder](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibResponder)** 
 
 iOSLibCanvas is the custom control of iOSLib containing an AppleView as object. You should use it whenever you need a Canvas with all available events – in most cases, using the Xojo canvas and employing the iOSControlExtension module will do perfectly fine.  
 Like all iOSLib custom controls, the control is a wrapper that contains the view and performs translations between Xojo and iOS classes / data types transparently whereever possible.  
