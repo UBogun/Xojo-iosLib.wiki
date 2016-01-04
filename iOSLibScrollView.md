@@ -27,8 +27,8 @@ You can disable their features by returning True in the _DoubleTap_ and _TwoFing
 You can also use the _SetMultiViewScrollContent_ method to automatically create a vertical scrolling row of several iOSViews and create a scrollable UI.    
   
 ## Inspector Properties
-![Inspector properties](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/iOSLibCanvasInspectorBehavior.png)  
-_Inspector behavior properties of iOSLibCanvas_  
+![Inspector properties](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/iOSLibScrollViewInspector.png)  
+_Inspector behavior properties of iOSLibScrollView_  
  
   
 ## Properties
