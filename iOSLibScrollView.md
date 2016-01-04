@@ -103,7 +103,7 @@ _Inspector behavior properties of iOSLibCanvas_
 ## Methods
 **AnimateContentOffset** (X as Double, y as double): Animates the contentOffset change.  
   
-**CreateContentView (Width as double, Height as Double): Creates a new contentview and assigns it to the property of the scrollview.   
+**CreateContentView** (Width as double, Height as Double): Creates a new contentview and assigns it to the property of the scrollview.   
   
 **CenterContentView**(): a convenience method for centering the contentView after a rescale of the content so that a minification will not push the content to the upper left corner. Called automatically by the _DidZoom_ event. Override informOnDidZoom or didZoom if you don't want this to happen.  
   
@@ -135,38 +135,36 @@ _Inspector behavior properties of iOSLibCanvas_
    
   
 ## Events
-Besides the events available from its superclass AppleView (but not _Draw_ and _LayoutSubViews_ as well as the Touch_ events which are handled by the instance, AppleScrollView features these events:  
+Besides the events available from its superclass AppleView (but not _Draw_ and _LayoutSubViews_ as well as the _Touch_ events which are handled by the instance, AppleScrollView features these events:  
   
 **Decelerated**(): The contentview has stopped its scrolling motion.  
   
-**DecelerateStarted**(): The user has move his finger from the view and the scrollview will start scrolling unti it comes to rest.  
+**DecelerateStarted**(): The user has moved his finger from the view and the scrollview will start scrolling unti it comes to rest.  
   
 **DoubleTap**() As Boolean: User has doubletapped on the view. Return True to cancel zooming in.  
   
-**DidDrag** (WillDecelerate As Boolean): The user stopped dragging the content. If WillDecelerate is True, the scroll motion will continue and fade. If False, is has stopped already.  
+**DragEnded** (WillDecelerate As Boolean): The user stopped dragging the content. If WillDecelerate is True, the scroll motion will continue and fade. If False, is has stopped already.  
   
-**DidEndZoom**(View As AppleView, Scale As Double): Fires when the Zoom gesture has completed. View is the portion of the content to scale and scale the new scalefactor.  
-  
-**DidScroll**(): That user has scrolled the content.  
-  
-**DidScrollToTop**(): Fires when the view was moved to top by a double-tap on the status bar.  
-  
-**DidZoom**(): The scrollview's zoomfactor changed.  
-  
+**DragStarted**(): The scroll view is about to start scrolling its content.  
+    
 **DoubleTap**() As Boolean: The user doubletapped the view. Return True if you do not want the view to zoom in.   
+  
+**Scrolled**(): The user has scrolled the content.  
+  
+**ScrolledToTop**(): Fires when the view was moved to top by a double-tap on the status bar.  
   
 **ScrollingAnimationEnded**(): The content scrolling animation finished.  
   
 **TwoFingerTap**() As Boolean: The user made a two-finger-tap on the view. Return true if you do not want to zoom out.    
   
-**WillDecelerate**(): The user started a scroll and his finger has left the view now which starts decelerating.  
+**UserDragEnded** (Velocity As xojo.core.point, TargetContentOffset As  xojo.Core.Point): The user finished scrolling the control. The control has a speed vector of velocity and is estimated to come to a rest at TargetContentOffset away from its 0 position.  
   
-**WillDrag**(): The scroll view is about to start scrolling its content.  
+**ZoomEnded**(View As AppleView, Scale As Double): Fires when the Zoom gesture has completed. View is the portion of the content to scale and scale the new scalefactor.  
+
+**ZoomFactorChanged**(): The scrollview's zoomfactor changed.  
   
-**WillEndDrag** (Velocity As NSPoint / xojo.core.point, TargetContentOffset As NSPoint / xojo.Core.Point): The user finished scrolling the control. The control has a speed vector of velocity and is estimated to come to a rest at TargetContentOffset away from its 0 position.  
-  
-**WillZoom** (View As AppleView): The scrollview is about to zoom. View is simply its contentView.  
- 
+**ZoomStarted** (View As AppleView): The scrollview is about to zoom. View is simply its contentView.  
+
 > WillScrollToTop is not implemented because you can rely on the _ScrollsToTop_ Property. If you need this event, please let me know.  
 
   
