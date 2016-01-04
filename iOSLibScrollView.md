@@ -29,16 +29,7 @@ You can also use the _SetMultiViewScrollContent_ method to automatically create 
 ## Inspector Properties
 ![Inspector properties](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/iOSLibCanvasInspectorBehavior.png)  
 _Inspector behavior properties of iOSLibCanvas_  
-  
-## General information
-
-  
-## Xojo integration
-To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollView**. In addition to being a simple scroll/zoomview, iOSLibScrollView features a SetMultiViewScrollContent custom method too which enables you to use it for displaying vertically scrolling user interfaces._  
-  
-
-## Constructor
-**Constructor** (aFrame AS NSRect): Creates a new UIScrollView with the dimensions in aFrame. Adds two custom GestureRecognizers to itself to enable double-tap in- and two-finger-tap out-zooming.  
+ 
   
 ## Properties
 **AlwaysBounceHorizontal** As Boolean: Whether bouncing always occurs when horizontal scrolling reaches the end of the content view. Default False.  
@@ -53,9 +44,9 @@ To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollVi
   
 **ContentInset** As UIEdgeInsets: The distance that the content view is inset from the enclosing scroll view.  
   
-**ContentOffset** As NSPoint: The point at which the origin of the content view is offset from the origin of the scroll view.  
+**ContentOffset** As xojo.core.point: The point at which the origin of the content view is offset from the origin of the scroll view.  
   
-**ContentSize** As NSSize / Xojo.Core.Size: The size of the content.  
+**ContentSize** As xojo.core.size / Xojo.Core.Size: The size of the content.  
   
 **ContentView** As AppleView: This is the content the Scrollview should display.  
   
@@ -63,15 +54,13 @@ To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollVi
   
 **DecelerationRate** As Double: The rate at which the content is stopped from moving after the user lifted his finger. Default is 0.998.  
   
-**DelaysContentTouches** As Boolean: If true, the scrollview delays handling the touch-down gesture until it can determine if scrolling is the intent. If False , the scroll view immediately calls touchesShouldBegin:withEvent:inContentView:. Default is True.  
+**DelaysContentTouches** As Boolean: If true, the scrollview delays handling the touch-down gesture until it can determine if scrolling is the intent. If False, the scroll view immediately calls touchesShouldBegin:withEvent:inContentView:. Default is True.  
   
 **DirectionalLock** As Boolean: If True, the user cannot change from horizontal to vertical scroll direction until the move stopped.  Default False.  
   
 **DoubleTapRecognizer** As AppleTapRecognizer (read-only): This is the Recognizer used to recognize double taps for zooming in on them.  
   
 **Dragging** As Boolean (read-only): True if the user is currently scrolling content.  
-  
-**ForwardTouchesToViewController** As Boolean (AppleScrollView only): If True, forwards touches from a touchesShouldBegin Event to the AppleScrollViewer control.  
   
 **IndicatorStyle** As UIScrollViewIndicatorStyle: Lets you switch the appearance of the scroll indicators between default, black and white.  
   
@@ -112,19 +101,33 @@ To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollVi
 **ZoomScale** As Double: The scale factor of the contentView.  
   
 ## Methods
-**AnimateContentOffset** (Offset As NSPoint): Animates the contentOffset change.  
+**AnimateContentOffset** (X as Double, y as double): Animates the contentOffset change.  
+  
+**CreateContentView (Width as double, Height as Double): Creates a new contentview and assigns it to the property of the scrollview.   
   
 **CenterContentView**(): a convenience method for centering the contentView after a rescale of the content so that a minification will not push the content to the upper left corner. Called automatically by the _DidZoom_ event. Override informOnDidZoom or didZoom if you don't want this to happen.  
   
 **CreateContentView** (Width as double, height as Double): Creates a ContentView with the specified dimensions.  
   
+**EmbedControl** (c as iOSControl, _opt._ x as double, _opt._ y as double, _opt._ width as Double, _opt._ height as Double): Assigns a control as a subview to the _ContentView_ property, with optional position or frame. Will crash if there is no _ContentView_ attached to the scrollView.  
+  
+**EmbedControlFixed** (c as iOSControl, _opt._ x as double, _opt._ y as double, _opt._ width as Double, _opt._ height as Double): The same as above, but in this case assigns a new _AutoResizingMask_ to the property with a value of 0, which mens the embedded control will not resize during orientation or its content changes.  
+  
 **FlashScrollIndicators**(): Makes the scrollbars show shortly.  
+  
+**ScrollContent** (value as iOSControl / iOSImage / iOSView) (write-only): makes the respective object the current _ContentView_  
   
 **SetContentInset** (Top, Left, bottom, right as double): Sets the distance of the content to the outer borders. _AppleScrollViewer convenience method for contentInset._ 
   
-**SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview.  
-
 **ScrollToRect** (Rect As NSRect / X, Y, W, H As Double (AppleScrollViewer): Animates the visible content to the defined rect if within the zoom parameters.  
+  
+**SetContentInset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the distance that the contentview is inset from is enclosing scroll view.  
+    
+**SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview.  
+  
+**SetMultiViewScreenSontent** (ParamArray Value() As iOSView): Takes several iOSViews, puts them together to one horizontal scrolling view and assigns it to the contentview. Sets paging, therefore ideal for creating a UI that spans several pages vertically. 
+  
+**SetScrollIndictaorInsets** (Left As Double, Top as Double, Bottom as Double, Right as Double): Sets the scroll indicator insets.  
   
 **SetZoomScale** (Value As Double): Animates _ZoomScale_ to the new value.  
   
@@ -134,7 +137,11 @@ To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollVi
 ## Events
 Besides the events available from its superclass AppleView (but not _Draw_ and _LayoutSubViews_ as well as the Touch_ events which are handled by the instance, AppleScrollView features these events:  
   
-**DidDecelerate**(): The contentview has stopped its scrolling motion.  
+**Decelerated**(): The contentview has stopped its scrolling motion.  
+  
+**DecelerateStarted**(): The user has move his finger from the view and the scrollview will start scrolling unti it comes to rest.  
+  
+**DoubleTap**() As Boolean: User has doubletapped on the view. Return True to cancel zooming in.  
   
 **DidDrag** (WillDecelerate As Boolean): The user stopped dragging the content. If WillDecelerate is True, the scroll motion will continue and fade. If False, is has stopped already.  
   
