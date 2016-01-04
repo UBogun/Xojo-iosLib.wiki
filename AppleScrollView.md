@@ -12,7 +12,7 @@ With the usual _AddSubiew_ methods of AppleView, you can attach subviews to the 
 This custom implementation features two additional standard GestureRecognizers like proposed on [this Ray Wenderlich tutorial](http://www.raywenderlich.com/10518/how-to-use-uiscrollview-to-scroll-and-zoom-content):  
 * a **DoubleTapRecognizer** for zooming into the view and  
 * a **TwoFingerTapRecognizer** for zooming out again.  
-You can disable their features by returning True in the _DoubleTap_ and _TwoFingerTap_ event handlers.  
+You can disable their features by returning True in the _DoubleTap_ and _TwoFingerTap_ event handlers or by changing the _ZoomOnDoubleTap_ Boolean property.  
   
 ## Xojo integration
 To make easy use of a Scrollview, instantiate the customcontrol **iOSLibScrollView**. In addition to being a simple scroll/zoomview, iOSLibScrollView features a SetMultiViewScrollContent custom method too which enables you to use it for displaying vertically scrolling user interfaces._  
