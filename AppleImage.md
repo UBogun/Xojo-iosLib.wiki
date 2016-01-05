@@ -152,7 +152,7 @@ _You can override this method to forward a meaningful object (a dictionary maybe
 **ImageFromContext** (asize as FoundationFrameWork.nssize, paintmethod as ptr, opaque as boolean = false, scale as double = 1) As AppleImage: A Convenience method that enables you to create a custom image from context drawing code. Given a size and the address of a paint method that takes width and height of the Context as Doubles, this method is called with a AppleCGBitmap context prefabricated. You can use context drawing methods and will receive a new image in return. _Be aware of possible difficulties with different scale factors!_  
 > Example:  
 > This is the draw event handler of an IosLibCanvas:  
->  `Dim pic as  AppleImage = AppleImage.ImageFromContext (FoundationFrameWork.nsmakesize(300,350), AddressOf contextpaint)`    >  `pic.DrawAtPoint FoundationFrameWork.NSMakePoint (20,20)`  
+>  `Dim pic as  AppleImage = AppleImage.ImageFromContext (FoundationFrameWork.nsmakesize(300,350), AddressOf contextpaint)`      >  `pic.DrawAtPoint FoundationFrameWork.NSMakePoint (20,20)`  
 >  
 > And this the contextpaint method:  
 >  `dim p as  AppleBezierPath = AppleBezierPath.PathWithOval (FoundationFrameWork.NSMakeRect (0,0,Width, height))`   
