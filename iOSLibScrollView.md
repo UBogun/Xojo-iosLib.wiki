@@ -125,7 +125,7 @@ _Inspector behavior properties of iOSLibScrollView_
     
 **SetContentOffset** (Left As Double, Top as Double, _opt._ animated as boolean = true: Sets the offset of the contentview's content to the bounds’ origin of the contentview.  
   
-**SetMultiViewScreenSontent** (ParamArray Value() As iOSView): Takes several iOSViews, puts them together to one horizontal scrolling view and assigns it to the contentview. Sets paging, therefore ideal for creating a UI that spans several pages vertically. 
+**SetMultiViewScreenContent** (ParamArray Value() As iOSView): Takes several iOSViews, puts them together to one vertical scrolling view and assigns it to the contentview. Sets paging, therefore ideal for creating a UI that spans several pages vertically. 
   
 **SetScrollIndictaorInsets** (Left As Double, Top as Double, Bottom as Double, Right as Double): Sets the scroll indicator insets.  
   
