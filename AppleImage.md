@@ -155,7 +155,7 @@ _You can override this method to forward a meaningful object (a dictionary maybe
 >  `Dim pic as  AppleImage = AppleImage.ImageFromContext (FoundationFrameWork.nsmakesize(300,350), AddressOf contextpaint)`  
 >  `pic.DrawAtPoint FoundationFrameWork.NSMakePoint (20,20)`  
 >  
-> And this the contextpaint method:  
+> And this the contextpaint method. It takes Width and height as Doubles as input parameters. They define the height of the current BitMapContext:    
 >  `dim p as  AppleBezierPath = AppleBezierPath.PathWithOval (FoundationFrameWork.NSMakeRect (0,0,Width, height))`   
 >  `AppleColor.GreenColor.SetStrokeAndFill`  
 >  `p.FillWithBlendMode (CoreGraphicsFramework.CGBlendMode.Multiply, 0.6)`   
