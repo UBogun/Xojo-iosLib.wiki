@@ -160,6 +160,7 @@ _You can override this method to forward a meaningful object (a dictionary maybe
 >  `AppleColor.GreenColor.SetStrokeAndFill`  
 >  `p.FillWithBlendMode (CoreGraphicsFramework.CGBlendMode.Multiply, 0.6)`   
   
+This method paints a green oval wit 40% transparency that’s multiplied over whatever is already painted on the canvas.  
   
 ## Events
 **PhotoSaved** (context as ptr): Fires when a WriteToPhotoAlbum call was successful. _Context_ can be set in a custom WriteToPhotoAlbum method you'd have to create.  
