@@ -24,7 +24,8 @@ iOSLib currently features:
  * [LibSystem](https://github.com/UBogun/Xojo-iosLib/wiki/LibSystem): Low level C functions, mainly for handling frameworks, and a few global convenience methods.  
  * [ObjectiveCRuntime](https://github.com/UBogun/Xojo-iosLib/wiki/ObjectiveCRuntime): A framework module holding external methods and constants for Objective C Runtime calls.   
  * [QuartzCore](https://github.com/UBogun/Xojo-iosLib/wiki/QuartzCore): A framework module holding constants, external methods and structures for QuartzCore API calls, especially for CATransform3D structures.  
-     
+  
+* [Security](https://github.com/UBogun/Xojo-iosLib/wiki/Security): The framework that features Keychain access, a way to store important user data unavailable to others. Technically not really part of Security, you will find here the description for **TouchID** handling too.      
 * [UIKit](https://github.com/UBogun/Xojo-iosLib/wiki/UIKit): The main graphical framework of iOS, containing most of the controls and higher-level classes you will handle in a typical iOS app. 
   
 **Optional (you can remove this folder)**
