@@ -10,7 +10,7 @@ It is common practice to use a Service identifier in the form of a bundle identi
   
 The KeychainItem is in itself just an AppleDictionary. I have provided iOSLib’s implementation **AppleKeychainItem** with all the constants that are allowed as keys in a keychainitem and built computed properties around them. You should therefore not confuse Integer properties that show a 0 in debugger with those that really exist. Clarity brings you a closer examination of either the _DebugDescription_ or the _StringsFileFormat_ property that _AppleKeychainItem_ inherits from its super classes.  
   
-In most of the cases, you will restrict yourself two a few properties, mostly the password itself and a few additions. Pardon my if the current documentation lists only these. Other methods have not been tested yet and as written before I wouldn’t even know what to look for. Again: If you need more features or encounter problems, please tell me. Security/KeychainItem is not that easy to handle. I tried to make the entry point easy but there will be tons of features missing for more advanced uses.  
+In most of the cases, you will restrict yourself two a few properties, mostly the password itself and a few additions. Pardon me if the current documentation lists only these. Other methods have not been tested yet and as written before I wouldn’t even know what to look for. Again: If you need more features or encounter problems, please tell me. Security/KeychainItem is not that easy to handle. I tried to make the entry point easy but there will be tons of features missing for more advanced uses.  
   
 Let‘s examine the KeychainItem‘s main features:  
 # AppleKeychainItem
