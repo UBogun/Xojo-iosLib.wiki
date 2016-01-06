@@ -15,7 +15,7 @@ In most of the cases, you will restrict yourself two a few properties, mostly th
 Let‘s examine the KeychainItem‘s main features:  
 # AppleKeychainItem
 ## Constructor
-**Constructor(): Creates a new, empty Keychainitem.  
+**Constructor()**: Creates a new, empty Keychainitem.  
   
 ## Main Properties
 > **See above. There’s a lot of more virtual properties to easily read and write the contents. You find a full description of the possible values under [Apple’s Keychain Reference](https://developer.apple.com/library/ios/documentation/Security/Reference/keychainservices/#//apple_ref/doc/constant_group/Attribute_Item_Keys).  
@@ -54,6 +54,18 @@ If Result is 0, everything went well. If it is not, use
 to get a clue on what went wrong.
   
 # Reading a KeychainItem
-> `Dim ResultItem As AppleKeychainitem = SecurityFramework.ReadKeychainItem (ServiceName as Text, Account as Text, _optional_ result as int 32)`  
+> `Dim ResultItem As AppleKeychainitem = SecurityFramework.ReadKeychainItem (_ServiceName as Text, Account as Text_, _optional_ result as int 32)`  
+  
 is all to get the resulting keychainitem registerd for service and account. Again you can examine the optional result integer if it should not be 0 with _SecurityFramework.OSStatusErrorText_.  
+  
+# Updating a KeychainItem
+> * Create a new KeychainItem: `Dim myitem As new AppleKeychainItem`  
+> * **Do not set ServiceName and Account! Do only set the Item properties you want to modify!**: `myItem.Description = "New description"`**  
+> * Create another QueryKeychainitem: `Dim Query as AppleKeychainitem = SecurityFramework.MakeQueryKeychainItem (_ServiceName as Text_, _Account As Text_)`  
+> Call the update method: `Dim Result As Int32 = myItem.UpdateItem (Query)`  
+  
+Again, Result can be interpreted by _SecurityFramework.OSStatusErrorText_.  
+  
+# Deleting a KeychainItem
+> Dim Result As Int32 = SecurityFramework.DeleteKeychainItem (_ServiceName As Text, Account As Text_)
   
