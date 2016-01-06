@@ -40,7 +40,7 @@ Let‘s examine the KeychainItem‘s main features:
 
 **UpdateItem** (QueryDictionary As AppleKeychainItem) As Int32: Tries to modify the keychainitem it gets after querying with the content of the current KeychainItem. This item must only contain "real" keychaindata, no metadata like _ServiceName_ or _Account_. Returns a Result, 0 if successful. 
 
-# Saving a KeychainItem
+## Saving a KeychainItem
 For saving a password and a description, do the following:
 > * Create a new KeychainItem: `Dim myitem As new AppleKeychainItem`  
 > * Set its identifier properties: `myItem.ServiceName = "com.satzservice.iOSLibUnified"`  
@@ -53,12 +53,12 @@ If Result is 0, everything went well. If it is not, use
 > `Dim ErrorText As Text = SecurityFramework.OSStatusErrorText (Result)`  
 to get a clue on what went wrong.
   
-# Reading a KeychainItem
+## Reading a KeychainItem
 > `Dim ResultItem As AppleKeychainitem = SecurityFramework.ReadKeychainItem (_ServiceName as Text, Account as Text_, _optional_ result as int 32)`  
   
 is all to get the resulting keychainitem registerd for service and account. Again you can examine the optional result integer if it should not be 0 with _SecurityFramework.OSStatusErrorText_.  
   
-# Updating a KeychainItem
+## Updating a KeychainItem
 > * Create a new KeychainItem: `Dim myitem As new AppleKeychainItem`  
 > * **Do not set ServiceName and Account! Do only set the Item properties you want to modify!**: `myItem.Description = "New description"`**  
 > * Create another QueryKeychainitem: `Dim Query as AppleKeychainitem = SecurityFramework.MakeQueryKeychainItem (_ServiceName as Text_, _Account As Text_)`  
@@ -66,6 +66,6 @@ is all to get the resulting keychainitem registerd for service and account. Agai
   
 Again, Result can be interpreted by _SecurityFramework.OSStatusErrorText_.  
   
-# Deleting a KeychainItem
+## Deleting a KeychainItem
 > Dim Result As Int32 = SecurityFramework.DeleteKeychainItem (_ServiceName As Text, Account As Text_)
   
