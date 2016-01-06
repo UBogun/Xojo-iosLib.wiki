@@ -58,4 +58,30 @@ This is an implementation of UITouch, a subclass of NSObject carrying informatio
 **PreviousLocationInView** (View As AppleView) As FoundationFramework.NSPoint: Returns the previous location of the receiver in the coordinate system of the given view.  
   
 ## Enumerations
-See [Constants](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UITouch_Class/index.html#//apple_ref/c/tdef/UIForceTouchCapability)
+### UITouchPhase
+Value | Definition
+---- | ----
+Began | The touch just started.
+Moved | The location of the touch has moved.
+Stationary | The Touch location has not moved.
+Ended | The touch has ended.
+Cancelled | The touch was cancelled, perhaps by a low memory or other system event.  
+  
+### UITouchType
+Value | Definition
+---- | ----
+Direct | A direct touch with a finger on the screen
+Indirect | An indirect touch, not on a screen.
+Stylus | A Touch with a stylus on screen.
+  
+More information see [Constants](https://developer.apple.com/library/ios/documentation/UIKit/Reference/UITouch_Class/index.html#//apple_ref/c/tdef/UIForceTouchCapability)  
+  
+## Helper class
+### AppleTouchProperties
+AppleTouchProperties is another integer wrapper with a bitmap mask that is used to inform about estimated touch property changes. It contains the binary **properties**:  
+**Altitude**  
+**Azimuth**  
+**Force**  
+**Location**  
+
+
