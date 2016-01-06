@@ -47,8 +47,13 @@ For saving a password and a description, do the following:
 > `myItem.Account = "myAccountName"`  
 > * Set a password: `myItem.Password = "mySecretPassword"`  
 > * Set a Description: `myItem.Description = "This is the password I need to access the hidden Server"`  
-> * Add it to the Keychain: `Dim Result as Int32 = myItem.Addiem`  
+> * Add it to the Keychain: `Dim Result as Int32 = myItem.Additem`  
  
 If Result is 0, everything went well. If it is not, use
 > `Dim ErrorText As Text = SecurityFramework.OSStatusErrorText (Result)`  
 to get a clue on what went wrong.
+  
+# Reading a KeychainItem
+> `Dim ResultItem As AppleKeychainitem = SecurityFramework.ReadKeychainItem (ServiceName as Text, Account as Text, _optional_ result as int 32)`  
+is all to get the resulting keychainitem registerd for service and account. Again you can examine the optional result integer if it should not be 0 with _SecurityFramework.OSStatusErrorText_.  
+  
