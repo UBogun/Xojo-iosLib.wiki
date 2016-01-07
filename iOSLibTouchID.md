@@ -34,7 +34,7 @@ PasscodeNotSet | No password is set up.
 TouchIDNotAvailable | TouchId is not available on this device.
 TouchIDNotEnrolled | TouchID is available, but the user has not registered his fingerprint.
 NoError | Success.
-SimulatorNotSupported | You are running on a simulator deice that does not support TouchID.  
+SimulatorNotSupported | You are running on a simulator device that does not support TouchID.  
     
 **UnavailabilityReason()** As Text: Gives you the reason for unavailability of TouchId as localized text.
 
