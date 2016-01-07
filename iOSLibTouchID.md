@@ -4,6 +4,9 @@
 
 This is an iOSLib wrapper class for [**AppleLAContext**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleLAContext), the iOS native class for unlocking a device via fingerprint recognition.    
   
+![TouchID](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TouchIDTest.png)  
+_A TouchID authentication view_  
+  
 ## General information
 The simplest use is to drop an instance of iOSLibTouchID into your view in Xojo’s editor. Then you can use its events and methods as a view property.
   
@@ -33,4 +36,3 @@ SimulatorNotSupported | You are running on a simulator deice that does not suppo
  
 **Success**(): Fires when the device was unlocked via TouchID.
   
-
