@@ -5,7 +5,7 @@
 This is an implementation of LAContext, the iOS native class for unlocking a device via fingerprint recognition.    
   
 ## Xojo integration
-LAContext has no visible representation you can influence. It’s use is mainly in checking for the availability of TouchID on the current device and then displaying a built-in view to start the authentication. You can use it directly or use the **iOSLibTouchID** wrapper class. 
+LAContext has no visible representation you can influence. It’s use is mainly in checking for the availability of TouchID on the current device and then displaying a built-in view to start the authentication. You can use it directly or use the **[**iOSLibTouchID**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibTouchID)** wrapper class. 
   
 ## Constructor
 **Constructor** (): Creates a new AppleLAContext.  
