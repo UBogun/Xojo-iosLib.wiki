@@ -8,7 +8,14 @@ This is an iOSLib wrapper class for [**AppleLAContext**](https://github.com/UBog
 _A TouchID authentication view_  
   
 ## General information
-The simplest use is to drop an instance of iOSLibTouchID into your view in Xojo’s editor. Then you can use its events and methods as a view property.
+The simplest use is to drop an instance of iOSLibTouchID into your view in Xojo’s editor. Then you can use its events and methods as a view property.  
+  
+## Testing on Simulator
+Apple‘s iOS Simulator is prepared for TouchID tests. You should:  
+* Use a simulator device that is TouchId capable.
+* When running simulator, check "Touch ID Enrolled" under "Hardware"
+* While you are running the authentication method, select "Matching" or "Non-Matching" from the "Simulate Finger Touch" entry just below the last in the "Hardware" menu.
+  
   
 ## Methods
 **Available** As Boolean: Returns the availability of TouchID on the device.   
