@@ -42,6 +42,7 @@ iOSLib currently features:
 * [**iOSLibImageView**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibImageView): An extended iOSImageView replacement featuring properties for highlighted state and for animations.  
 * [**iOSLabeliOSLibEnhanced**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLabeliOSLibEnhanced): A subcclass of iOSLabel with additional features.  
 * [**iOSLibTextField**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibTextField): A full-featured implementation of UITetFeild, replacement for iOSTextField.  
+* [**iOSLibTouchID**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibTouchID): Custom class for easy unlocking by fingerprint.  
 
 ## Extension Modules
 * [iOSControlExtension](https://github.com/UBogun/Xojo-iosLib/wiki/iOSControlExtension): Frequently used UIView/animation features and access to the UIView/iOSLIbView object for every iOSControl.  
