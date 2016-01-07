@@ -26,11 +26,11 @@ iOSLib currently features:
  * [ObjectiveCRuntime](https://github.com/UBogun/Xojo-iosLib/wiki/ObjectiveCRuntime): A framework module holding external methods and constants for Objective C Runtime calls.   
  * [QuartzCore](https://github.com/UBogun/Xojo-iosLib/wiki/QuartzCore): A framework module holding constants, external methods and structures for QuartzCore API calls, especially for CATransform3D structures.  
   
-* [Security](https://github.com/UBogun/Xojo-iosLib/wiki/Security): The framework that features **Keychain** access, a way to store important user data unavailable to others. Technically not really part of Security, you will find here the description for **TouchID** handling too.      
-* [UIKit](https://github.com/UBogun/Xojo-iosLib/wiki/UIKit): The main graphical framework of iOS, containing most of the controls and higher-level classes you will handle in a typical iOS app. 
+* [**UIKit**](https://github.com/UBogun/Xojo-iosLib/wiki/UIKit): The main graphical framework of iOS, containing most of the controls and higher-level classes you will handle in a typical iOS app. 
   
-**Optional (you can remove this folder)**
-* [SpriteKit](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki): Apple's Framework for creating 2D games and physics simulations based on OpenGL ES.  
+**Optional (you can remove these folders)**
+* [**Security**](https://github.com/UBogun/Xojo-iosLib/wiki/Security): The framework that features **Keychain** access, a way to store important user data unavailable to others. Technically not really part of Security, you will find here the description for **TouchID** handling too.  
+* [**SpriteKit**](https://github.com/UBogun/Xojo-iOSLibSpriteKit/wiki): Apple's Framework for creating 2D games and physics simulations based on OpenGL ES.   
 
 ## Custom Classes
 * [**AppleDataDetectorType**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleDataDetectorType): A helper class for the _DataDetectors_ property of ApplebWebViews.  
