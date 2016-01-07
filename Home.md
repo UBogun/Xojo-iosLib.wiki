@@ -1,7 +1,7 @@
 Welcome to the Xojo-iOSLib wiki!
 
 ## iOSLib Use
-Just copy the project folder (iOSLib) into your Xojo iOS project.
+Just copy the project folder (iOSLib) into your Xojo iOS project.  **Do not drag it over like written before! This may lead to renaming problems. Copy it into your clipboard and paste it into your app, that’s safe.**  
 That's all you need to get started. You do not have to care about iOS classes and objects. For many frequently used features, you can use the Class Extension Modules together with Xojo objects and data types. There is of course some conversion involved in this. So whenever you like, you can also address the iOS Classes directly. You will find many hints on the demo views that are inluded.  
   
 **Please note: This documentation is under (re-)construction. In the end, everything should be sorted by its framework. Currently it's a bit messy. Sorry – feel free to ask me if you find yourself confused.**  
