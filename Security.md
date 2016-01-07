@@ -18,7 +18,7 @@ Let‘s examine the KeychainItem‘s main features:
 **Constructor()**: Creates a new, empty Keychainitem.  
   
 ## Main Properties
-> **See above. There’s a lot of more virtual properties to easily read and write the contents. You find a full description of the possible values under [Apple’s Keychain Reference](https://developer.apple.com/library/ios/documentation/Security/Reference/keychainservices/#//apple_ref/doc/constant_group/Attribute_Item_Keys).  
+> See above. There’s a lot of more virtual properties to easily read and write the contents. You find a full description of the possible values under [Apple’s Keychain Reference](https://developer.apple.com/library/ios/documentation/Security/Reference/keychainservices/#//apple_ref/doc/constant_group/Attribute_Item_Keys).  
 > The following are tha main properties that are read and written in the Secuirty/Keychain Demo view in the _Control extensions_ demo project.     
   
 **Account** As Text: The account name for Security access. That’s one of the two main properties describes above.  
