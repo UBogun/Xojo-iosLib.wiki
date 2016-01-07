@@ -1,7 +1,7 @@
 Apple’s Security framework contains the class **KeychainItem**, technically just a dictionary that is being used for transmitting data between the accessible part of iOS and the encrypted sensitive data that is stored unaccessible to the programmer and anyone else, and a lot of methods and special pointers for certificates and key pairs.  
 > Currently, only the most frequently needed methods are implemented, namely writing and reading passwords and additional data. iOSLib is prepared for the other Security features too, but I personally have no use for them currently. Please contact me if you need more advanced features.  
   
-Being more or less a framework in itself, I included _AppleLAContext_ and its convenience wrapper **iOSLibTouchID** here too. With them you can unlock a TouchID enabled device via the user’s fingerprint.  
+Being more or less a framework in itself, I included [**AppleLAContext**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleLAContext) and its convenience wrapper [**iOSLibTouchID**](https://github.com/UBogun/Xojo-iosLib/wiki/iOSLibTouchID) here too. With them you can unlock a TouchID enabled device via the user’s fingerprint.  
   
 ## General information
 The key to a keychainItem are a Service and an Account Text identifier. These unlock access to the respective keychainitem much like a username/password combination. 
