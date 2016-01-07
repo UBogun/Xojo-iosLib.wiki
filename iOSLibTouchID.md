@@ -4,7 +4,7 @@
 
 This is an iOSLib wrapper class for [**AppleLAContext**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleLAContext), the iOS native class for unlocking a device via fingerprint recognition.    
   
-![TouchID](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TouchIDTest.png)  
+![TouchID](https://github.com/UBogun/Xojo-iosLib/blob/master/WikiImages/TouchIDtest.png)  
 _A TouchID authentication view_  
   
 ## General information
