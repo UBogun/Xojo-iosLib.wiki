@@ -147,9 +147,11 @@ Besides the events available from its superclass AppleView (but not _Draw_ and _
 **WillDrag**(): The scroll view is about to start scrolling its content.  
   
 **WillEndDrag** (Velocity As NSPoint / xojo.core.point, TargetContentOffset As NSPoint / xojo.Core.Point): The user finished scrolling the control. The control has a speed vector of velocity and is estimated to come to a rest at TargetContentOffset away from its 0 position.  
-  
+   
+**WillScrollToTop**() As Boolean: If the user doubletaps on the status bar, this event fires. Return true if you want to intercept the behavior defined by the _ScrollsToTop_ property.  
+ 
 **WillZoom** (View As AppleView): The scrollview is about to zoom. View is simply its contentView.  
  
-> WillScrollToTop is not implemented because you can rely on the _ScrollsToTop_ Property. If you need this event, please let me know.  
+
 
   
