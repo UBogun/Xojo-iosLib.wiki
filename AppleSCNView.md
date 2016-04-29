@@ -1,6 +1,12 @@
 **Inherits from [AppleView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleView)**  
 **Memory leak check: not yet done.**  
-**Status: in progress.**
+**Status: incomplete.**
+> In Renderer Protocol: Metal Functions and AudioEnvironmentNode missing.  
+> Needs a custom subclass to implement OverlaySKScene as a property and presentScene method. 
+> SCNTechnique support not implemented.
+> UICoordinateSpace and UIAppearanceContainer Protocols not yet implemented
+
+
 
 _This is an implementation of SCNView, a UIView subclass that is the basic view subclass for displaying 3D content created by SceneKit.    
 For easier access, you will usually want to use the **iOSLibSCNView** custom control._  
