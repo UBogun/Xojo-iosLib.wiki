@@ -53,10 +53,16 @@ Shared constructors for NoOptions and AllOptions are available too.
   
 **PreferredFramesPerSecond** As Integer: SceneKit chooses an actual frame rate that is as close as possible to your preferred frame rate based on the capabilities of the screen the view is displayed on. Default 60.  
   
+**RenderingAPI** As SceneKitFramework.RenderingAPI: The graphics technology SceneKit uses to render the scene. (read-only). Available since iOS 9.0.  
+  
+RenderingAPI | Definition
+------ | --------
+Metal | Use the Metal framework for SceneKit rendering. Metal provides improved graphics performance on supported devices, allows you to integrate GPU-compute tasks into a rendering workflow, and provides the same API in both iOS and OS X.
+OpenGLES2 | Use the OpenGL ES 2.0 API for SceneKit rendering in iOS. This option is available on all iOS devices supporting SceneKit. If you request the Metal rendering API for an SCNView object on a device that does not support Metal, SceneKit falls back to the OpenGL ES 2.0 API.  
+  
 **Scene** As AppleSCNScene: The scene to be displayed in the view.  
   
 **SceneTime** As Double: The current scene time.  
   
 **ShowsStatistics** As Boolean: Whether SceneKit displays rendering performance statistics in an accessory view.
-
 
