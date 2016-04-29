@@ -98,3 +98,7 @@ Any node containing a camera or spotlight may serve as a point of view (see the 
   
 **UnprojectPoint** (aPoint As SCNVector3) As SCNVector3: Unprojects a point from the 2D pixel coordinate system of the renderer to the 3D world coordinate system of the scene.  
   
+## Shared Methods
+**Appearance**() As AppleSCNView: Returns the appearance proxy for the AppleSCNView class.  
+  
+**Appearance** (Collection As AppleTraitCollection) As AppleSCNView: Returns the appearance proxy for the AppleSCNView class that has the passed trait collection.
