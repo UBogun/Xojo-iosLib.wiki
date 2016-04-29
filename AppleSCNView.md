@@ -29,6 +29,10 @@ None | No antialiasing
 Multi2x | Antialiasing with 2 samples per pixel
 Multi4x | Antialiasing with 4 samples per pixel
   
+**AudioEngine** As AppleAVAudioengine: The audio engine SceneKit uses for playing scene sounds. (read-only). Available since iOS 9.0.  
+  
+**AudioListener** As AppleSCNNode: The node representing the listener’s position in the scene for use with positional audio effects.  
+  
 **AutoEnablesDefaultLighting** As Boolean: If true, SceneKit automatically adds and places an omnidirectional light source when rendering scenes that contain no lights or only contain ambient lights. Default False.  
   
 **Context** As AppleEAGLCOntext: The OpenGL rendering context that SceneKit uses for rendering the scene. (read-only)  
@@ -94,4 +98,3 @@ Any node containing a camera or spotlight may serve as a point of view (see the 
   
 **UnprojectPoint** (aPoint As SCNVector3) As SCNVector3: Unprojects a point from the 2D pixel coordinate system of the renderer to the 3D world coordinate system of the scene.  
   
-
