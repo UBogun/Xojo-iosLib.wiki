@@ -69,9 +69,9 @@ OpenGLES2 | Use the OpenGL ES 2.0 API for SceneKit rendering in iOS. This option
 **ShowsStatistics** As Boolean: Whether SceneKit displays rendering performance statistics in an accessory view.
   
 ##Methods
-**HitTest** (aPoint As FoundationFramework.NSPoint, _opt._ options as AppleSCNHitTestingDictionary) As AppleArray of AppleSCNHitTestResult: Searches the renderer’s scene for objects corresponding to a point in the rendered image. If you specify no HitTestingDictionary, a standard dictionary for the view will be used.  
+**HitTest** (aPoint As FoundationFramework.NSPoint, _opt._ options as [AppleSCNHitTestingDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestingDictionary)) As AppleArray of AppleSCNHitTestResult: Searches the renderer’s scene for objects corresponding to a point in the rendered image. If you specify no HitTestingDictionary, a standard dictionary for the view will be used.  
   
-**PrepareObject** (AnObject As AppleSCNObject, _opt._Block As AppleBlock) As Boolean: Prepares a SceneKit object (An SCNScene, SCNNode, SCNGeometry, or SCNMaterial instance) for rendering. Returns the preparation result. If you do not define a custom block, the default PreparationCancelBlock of the class will be used. This checks the _AbortObjectPreparation_ Property periodically and aborts preparations if it is true.   
+**PrepareObject** (AnObject As AppleSCNObject, _opt._ Block As AppleBlock) As Boolean: Prepares a SceneKit object (An SCNScene, SCNNode, SCNGeometry, or SCNMaterial instance) for rendering. Returns the preparation result. If you do not define a custom block, the default PreparationCancelBlock of the class will be used. This checks the _AbortObjectPreparation_ Property periodically and aborts preparations if it is true.   
   
-PrepareObjects (Objects As Paramarray/AppleArray of AppleSCNObject, _opt._ Block As AppleBlock: Prepares an array ofSceneKit objects (SCNScene, SCNNode, SCNGeometry, or SCNMaterial instances) for rendering.  If you do not define a custom block, the default CompletionHandlerTemplate of the class will be used and the ObjectsPreparationEnded event will fire after completion.  
+PrepareObjects (Objects As Paramarray/AppleArray of AppleSCNObject, _opt._ Block As AppleBlock): Prepares an array ofSceneKit objects (SCNScene, SCNNode, SCNGeometry, or SCNMaterial instances) for rendering.  If you do not define a custom block, the default CompletionHandlerTemplate of the class will be used and the ObjectsPreparationEnded event will fire after completion.  
      
