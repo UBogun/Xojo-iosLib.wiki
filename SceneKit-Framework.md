@@ -5,5 +5,5 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNView): The core class of SceneKit, the view for rendering and displaying SceneKit content. 
   
 ## Helper Classes
-[AppleSCNHitTestingDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestingDictionary): A dictionary subclass for hittests.  
+* [AppleSCNHitTestingDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestingDictionary): A dictionary subclass for hittests.  
 
