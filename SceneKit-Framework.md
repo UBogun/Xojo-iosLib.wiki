@@ -2,7 +2,8 @@ SceneKit is Apple’s 3D engine. It makes programming 3D and physics simulations
 Like with SpriteKit, you will usually not use this class directly but the custom control iOSLibSCNView instead. It receives the view events directly forwarded by the view and offers convenience methods to manipulate the view. As usual, you can addres the view directly via the ID property of iOSLibSCNView, but its internal events will not fire but instead be forwarded to the control.  
   
 ## Classes
-* [AppleSCNView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNView): The core class of SceneKit, the view for rendering and displaying SceneKit content. 
+* [AppleSCNView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNView): The core class of SceneKit, the view for rendering and displaying SceneKit content.  
+* [AppleSCNMorpher](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMorpher): A class for transitioning nodes between different geometries.  
   
 ## Helper Classes
 * [AppleSCNHitTestingDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestingDictionary): A dictionary subclass for hittests.  
