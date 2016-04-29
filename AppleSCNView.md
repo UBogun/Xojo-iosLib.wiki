@@ -17,6 +17,8 @@ For easier handling, the custom control **iOSLibSCNView** is available.
 _Options for selecting an engine, availabe from iOS 9.0 onwards, are not yet implemented_  
   
 ## Properties
+**AbortObjectPreparation** As Boolean: A helper property for use in conjunction with the PrepareObject method. Set to true if you want to cancel preparations. Don’t forget to set to False again or following preparations will be cancelled too. Works in conjunction with the standard PreparationCancelBlock.   
+  
 **AllowsCameraControl** As Boolean: If True, the user can change the camera with gestures. Default False.  
   
 **AntialiasingMode** As SCNAntialiasingMode: Lets you select between different type of smoothing. Default None.  
@@ -65,4 +67,11 @@ OpenGLES2 | Use the OpenGL ES 2.0 API for SceneKit rendering in iOS. This option
 **SceneTime** As Double: The current scene time.  
   
 **ShowsStatistics** As Boolean: Whether SceneKit displays rendering performance statistics in an accessory view.
-
+  
+##Methods
+**HitTest** (aPoint As FoundationFramework.NSPoint, _opt._ options as AppleSCNHitTestingDictionary) As AppleArray of AppleSCNHitTestResult: Searches the renderer’s scene for objects corresponding to a point in the rendered image. If you specify no HitTestingDictionary, a standard dictionary for the view will be used.  
+  
+**PrepareObject** (AnObject As AppleSCNObject, _opt._Block As AppleBlock) As Boolean: Prepares a SceneKit object (An SCNScene, SCNNode, SCNGeometry, or SCNMaterial instance) for rendering. Returns the preparation result. If you do not define a custom block, the default PreparationCancelBlock of the class will be used. This checks the _AbortObjectPreparation_ Property periodically and aborts preparations if it is true.   
+  
+PrepareObjects (Objects As Paramarray/AppleArray of AppleSCNObject, _opt._ Block As AppleBlock: Prepares an array ofSceneKit objects (SCNScene, SCNNode, SCNGeometry, or SCNMaterial instances) for rendering.  If you do not define a custom block, the default CompletionHandlerTemplate of the class will be used and the ObjectsPreparationEnded event will fire after completion.  
+     
