@@ -6,7 +6,7 @@ is a subclass of AppleMutableDictionary, prepared with the keys and values as ex
 **Constructor**(): Creates a new Dictionary with the default values for the shape.  
   
 ## Properties
-** KeepAsCompound** As Boolean: Whether to create a group of independent shapes or combine them into a single shape. Default True.  
+**KeepAsCompound** As Boolean: Whether to create a group of independent shapes or combine them into a single shape. Default True.  
   
 **Scale** As SCNVector3: The key for selecting the scale factor of the shape relative to the local coordinate space of the node containing it. Default (1.0, 1.0, 1.0)  
   
