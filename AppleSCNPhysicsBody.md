@@ -9,6 +9,7 @@ _An SCNPhysicsBody object is used to add physics simulation to a node. When Scen
 If you pass nil for the shape parameter, SceneKit automatically creates a physics shape for the body when you attach it to a node, based on that node’s geometry property.  
   
 > The following constructors are available as class (shared) methods:  
+  
 **DynamicBody**() As AppleSCNPhysicsBody: Creates a physics body that can be affected by forces and collisions.  
   
 **KinematicBody**() As AppleSCNPhysicsBody: Creates a physics body that is unaffected by forces or collisions but that can cause collisions affecting other bodies when moved.  
