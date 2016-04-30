@@ -57,7 +57,7 @@ The default half-extent is the vector {INFINITY, INFINITY, INFINITY}, specifying
 SCNPhysicsFieldScope | Definition
 ----- | ------
 InsideExtent | The area inside the field is affected.
-OutsideExtent | The area outside teh field is affected.
+OutsideExtent | The area outside the field is affected.
   
 **Strength** As Double: A multiplier for the force that the field applies to objects in its area of effect.  
   
