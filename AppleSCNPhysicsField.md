@@ -2,7 +2,7 @@
 **Memory leak check: not yet done.**  
 **Status: complete.**
   
-_ An SCNPhysicsField object applies forces to objects in an area of effect within a scene. You can create many types of field effects, such as gravitation, electromagnetism, and turbulence. To add a field effect to a scene, you create a physics field of the type you want to use and then attach it to the physicsField property of a node in the scene._  
+_An SCNPhysicsField object applies forces to objects in an area of effect within a scene. You can create many types of field effects, such as gravitation, electromagnetism, and turbulence. To add a field effect to a scene, you create a physics field of the type you want to use and then attach it to the physicsField property of a node in the scene._  
   
 _Physics fields can affect both SCNPhysicsBody objects and the particles spawned by SCNParticleSystem objects._  
   
