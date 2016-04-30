@@ -4,6 +4,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 ## Classes
 * [AppleSCNView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNView): The core class of SceneKit, the view for rendering and displaying SceneKit content.  
 * [AppleSCNMorpher](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMorpher): A class for transitioning nodes between different geometries.  
+* [AppleSCNPhysicsShape](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsShape): The class to define collision boundaries for nodes.
   
 ## Helper Classes
 * [AppleSCNHitTestingDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestingDictionary): A dictionary subclass for hittests.  
