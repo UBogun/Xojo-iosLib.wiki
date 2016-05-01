@@ -10,15 +10,64 @@ _An SCNNode object represents a portion of a scene graph. A node by itself has n
 **Constructor** (Geometry As AppleSCNGeometry): Creates a node object with the specified geometry attached.  
   
 ## Properties 
+**AudioPlayers** As AppleArray of AppleSCNAudioPlayer: The audio players currently attached to the node. (read-only) Available in iOS 9.0 and later.  
+  
 **Camera** As AppleSCNCamera: The camera attached to the node.  
 To use a camera for displaying a scene, set the the pointOfView property of the view (or layer or renderer) displaying the scene to the node containing the camera. A camera looks in the direction of the node’s negative z-axis, so you aim the camera by changing the position and orientation of the node containing it. You control geometric and optical parameters of the camera—projection, field of view, and depth of field—using the attached SCNCamera object.  
   
+**CastsShadow** As Boolean: Whether SceneKit renders the node’s contents into shadow maps.  
+  
+**CategoryBitMask** As UInteger: A mask that defines which categories the node belongs to.  
+  
+**ChildNodes** As AppleArray of AppleSCNNode: An array of the node’s children in the scene graph hierarchy. (read-only)  
+  
 **Constraints** As AppleArray of AppleSCNConstraint: A list of constraints affecting the node’s transformation.  
+  
+**EulerAngles** As SCNVector3: The node’s orientation, expressed as pitch, yaw, and roll angles, each in radians. Animatable.  
+  
+**Filters* As AppleArray of AppleCIFIlter: An array of Core Image filters to be applied to the rendered contents of the node.  
   
 **Geometry** As AppleSCNGeometry: The geometry attached to the node.  
 A node can have only one geometry attached to it. To combine geometries so they can be controlled or animated together, create a node with no geometry and add other nodes to it.  
   
+**Hidden** As Boolean: A Boolean value that determines the visibility of the node’s contents. Animatable.  
+  
 **Light** As AppleSCNLight: The light attached to the node.    
+  
+**Morpher** As AppleSCNMorpher: The morpher object responsible for blending the node’s geometry.  
   
 **Name** As Text: A name associated with the node.  
   
+**Opacity** As Double: The opacity value of the node. Animatable.  
+  
+**Orientation** As SCNVector4: The node’s orientation, expressed as a quaternion. Animatable.  
+  
+**ParentNode** As AppleSCNNode: The node’s parent in the scene graph hierarchy. (read-only)  
+  
+**ParticleSystems** As AppleArray Of AppleSCNParticleSystem: The particle systems attached to the node. (read-only)  
+  
+**Paused** As Boolean: Whether to run actions and animations attached to the node and its child nodes.  
+  
+**PhysicsBody** As AppleSCNPhysicsBody: The physics body associated with the node.  
+  
+**PhysicsField** As AppleSCNPhysicsField: The physics field associated with the node.  
+  
+**Pivot** As SCNMatrix4: The pivot point for the node’s position, rotation, and scale. Animatable.  
+  
+**Position** As SCNVector3: The translation applied to the node. Animatable.  
+  
+**RendererDelegate** As AppleObject: An optional object responsible for rendering custom contents for the node using Metal or OpenGL.  
+  
+**RenderingOrder** As Integer: The order the node’s content is drawn in relative to that of other nodes.  
+  
+**Rotation** As AppleSCNVector4: The node’s orientation, expressed as a rotation angle about an axis. Animatable.  
+  
+**Scale** As SCNVector3: The scale factor applied to the node. Animatable.  
+  
+**Skinner** As AppleSCNSkinner: The skinner object responsible for skeletal animations of node’s contents.  
+  
+**Transform** As SCNMatrix4: The transformation applied to the node relative to its parent. Animatable.  
+  
+**WorldTransform** As SCNMatrix4: The world transform applied to the node. (read-only)  
+  
+
