@@ -78,6 +78,10 @@ A node can have only one geometry attached to it. To combine geometries so they 
   
 **AddParticleSystem** (ParticleSystem As AppleSCNParticleSystem): Attaches a particle system to the node.  
   
+**BoundingBox** (Byref Min As SCNVector3, Byref Max as SCNVector3) As Boolean: Gets the minimum and maximum corner points of the object’s bounding box. Returns True if the node has a valid volume.  
+  
+**BoundingSphereCenter** (Byref Center As SCNVector3, Byref Radius as Double) As Boolean: Gets the center point and radius of the object’s bounding sphere. Returns True if the node has a valid volume.    
+  
 **ChildNode** (Name As CFStringRef, _opt._ Recursively As Boolean = true) As AppleSCNNode: Returns the first node in the node’s child node subtree with the specified name. Will search the whole child node subtree if recursively is true.  
   
 **ChildNodesPassingTest** (Block As AppleBlock) As AppleArray Of AppleSCNNode: Returns all nodes in the node’s child node subtree that satisfy the test applied by a block. See the _ChildNodeTestTemplate_ method for the block structure.  
@@ -118,5 +122,7 @@ If you plan for a portion of your scene’s node hierarchy to remain static (wit
 **RemoveParticleSystem** (ParticleSystem As AppleSCNParticleSystem): Removes a particle system attached to the node.  
   
 **ReplaceChildNode** (OldChild as AppleSCNNode, NewChild as AppleSCNNode): Removes a child from the node’s array of children and inserts another node in its place.
- 
   
+**RunAction** (Action As AppleSCNAction): Adds an action to the list of actions executed by the node.  
+  
+**SetBoundingBox** (Min As SCNVector3, Max as SCNVector3): Gets the minimum and maximum corner points of the object’s bounding box. Returns True if the node has a valid volume.  
