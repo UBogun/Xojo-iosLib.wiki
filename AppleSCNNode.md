@@ -111,7 +111,7 @@ If you plan for a portion of your scene’s node hierarchy to remain static (wit
   
 **RemoveAllParticleSystems**(): Removes any particle systems directly attached to the node.  
   
-**RemoveAudioPlayer (Player As AppleSCNAudioPlayer): Removes the specified audio player from the node, stopping playback. _Available in iOS 9.0 and later._  
+**RemoveAudioPlayer** (Player As AppleSCNAudioPlayer): Removes the specified audio player from the node, stopping playback. _Available in iOS 9.0 and later._  
   
 **RemoveFromParentNode**(): Removes the node from its parent’s array of child nodes.  
   
