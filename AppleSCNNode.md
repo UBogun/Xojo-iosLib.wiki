@@ -1,6 +1,6 @@
 **Inherits from [AppleSCNObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNObject)**  
 **Memory leak check: not yet done.**  
-**Status: incomplete.**
+**Status: incomplete, NodeWithMDLObject constructor missing**
   
 _An SCNNode object represents a portion of a scene graph. A node by itself has no visible content when the scene containing it is rendered—it represents only a position in space (and transformation of coordinate spaces) relative to its parent node. To construct a scene, you use a hierarchy of nodes to create its structure, then add lights, cameras, and geometry to nodes to create visible content._  
   
@@ -10,7 +10,7 @@ _An SCNNode object represents a portion of a scene graph. A node by itself has n
 **Constructor** (Geometry As AppleSCNGeometry): Creates a node object with the specified geometry attached.  
   
 ## Properties 
-**AudioPlayers** As AppleArray of AppleSCNAudioPlayer: The audio players currently attached to the node. (read-only) Available in iOS 9.0 and later.  
+**AudioPlayers** As AppleArray of AppleSCNAudioPlayer: The audio players currently attached to the node. (read-only) _Available in iOS 9.0 and later._  
   
 **Camera** As AppleSCNCamera: The camera attached to the node.  
 To use a camera for displaying a scene, set the the pointOfView property of the view (or layer or renderer) displaying the scene to the node containing the camera. A camera looks in the direction of the node’s negative z-axis, so you aim the camera by changing the position and orientation of the node containing it. You control geometric and optical parameters of the camera—projection, field of view, and depth of field—using the attached SCNCamera object.  
@@ -70,4 +70,53 @@ A node can have only one geometry attached to it. To combine geometries so they 
   
 **WorldTransform** As SCNMatrix4: The world transform applied to the node. (read-only)  
   
-
+  
+## Methods
+**AddAudioPlayer** (Player As AppleSCNAudioPlayer): Adds the specified auto player to the node and begins playback. _Available in iOS 9.0 and later._  
+  
+**AddChildNode** (Child As AppleSCNNode): Adds a node to the node’s array of children.  
+  
+**AddParticleSystem** (ParticleSystem As AppleSCNParticleSystem): Attaches a particle system to the node.  
+  
+**ChildNode** (Name As CFStringRef, _opt._ Recursively As Boolean = true) As AppleSCNNode: Returns the first node in the node’s child node subtree with the specified name. Will search the whole child node subtree if recursively is true.  
+  
+**ChildNodesPassingTest** (Block As AppleBlock) As AppleArray Of AppleSCNNode: Returns all nodes in the node’s child node subtree that satisfy the test applied by a block. See the _ChildNodeTestTemplate_ method for the block structure.  
+  
+**Clone**() As AppleSCNNode: Creates a copy of the node and its children.
+This method recursively copies the node and its child nodes. For a nonrecursive copy, use the inherited copy method, which creates a copy of the node without any child nodes.  
+Cloning or copying a node creates a duplicate of the node object, but not the geometries, lights, cameras, and other SceneKit objects attached to it—instead, each copied node shares references to these objects.  
+  
+**ConvertPositionFromNode** (Position as SCNVector3, Node as AppleSCNNode) As SCNVector3: Converts a position to the node’s coordinate space from that defined by another node.  
+  
+**ConvertPositionToNode** (Position as SCNVector3, Node as AppleSCNNode) As SCNVector3: Converts a position from the node’s coordinate space to that defined by another node.  
+  
+**ConvertTransformFromNode** (Transform as SCNVector4, Node as AppleSCNNode) As SCNVector4: Converts a transformation to the node’s coordinate space from that defined by another node.   
+  
+**ConvertTransformToNode** (Transform as SCNVector4, Node as AppleSCNNode) As SCNVector4: Converts a transformation from the node’s coordinate space to that defined by another node.  
+  
+**Copy**() As AppleSCNNode: Creates a copy of the node without children.  
+  
+**EnumerateChildNodes** (Block As AppleBlock): Executes the specified block for each of the node’s child and descendant nodes. See the _ChildNodeEnumerationTemplate_ method for the block structure.  
+  
+**FlattenedClone**() As AppleSCNNode: Creates an optimized copy of the node and its children.  
+If you plan for a portion of your scene’s node hierarchy to remain static (with respect to itself, if not the rest of the scene), use this method to create a single node containing all elements of that node hierarchy that SceneKit can render using fewer draw commands.   
+  
+**HitTest** (PointA As SCNVector3, PointB As SCNVector3, Options As AppleSCNHitTestingDictionary = nil) As AppleArray of AppleSCNNode: Searches the node’s child node subtree for objects intersecting a line segment between two specified points. If you define no hit testing dictionary, a standard dictionary for the node will be created.  
+  
+**InsertChildNode** (Child as AppleSCNNode, Index as UInteger): Adds a node to the node’s array of children at a specified index.  
+  
+**PresentationNode**() As AppleSCNNode: Returns a node object representing the state of the node as it currently appears onscreen.  
+  
+**RemoveAllAudioPlayers**(): Removes all audio players attached to the node, stopping playback. _Available in iOS 9.0 and later._  
+  
+**RemoveAllParticleSystems**(): Removes any particle systems directly attached to the node.  
+  
+**RemoveAudioPlayer (Player As AppleSCNAudioPlayer): Removes the specified audio player from the node, stopping playback. _Available in iOS 9.0 and later._  
+  
+**RemoveFromParentNode**(): Removes the node from its parent’s array of child nodes.  
+  
+**RemoveParticleSystem** (ParticleSystem As AppleSCNParticleSystem): Removes a particle system attached to the node.  
+  
+**ReplaceChildNode** (OldChild as AppleSCNNode, NewChild as AppleSCNNode): Removes a child from the node’s array of children and inserts another node in its place.
+ 
+  
