@@ -4,7 +4,6 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 ## Classes
 * [**AppleSCNView**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNView): The core class of SceneKit, the view for rendering and displaying SceneKit content.   
 * [**AppleSCNNode**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNNode): While the view is the control counterpart, a SCNNode is the core class that builds the node structure everything in SceneKit is attached to.
-    
 * [AppleSCNAudioPlayer](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAudioPlayer): An audio player specialized for SceneKit directional sounds that works with AVAudio or its own source.
 * [AppleSCNAudioSource](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAudioSource): A container for sound effect or music files.   
 * [AppleSCNMorpher](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMorpher): A class for transitioning nodes between different geometries.  
