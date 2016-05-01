@@ -25,7 +25,7 @@ To use a camera for displaying a scene, set the the pointOfView property of the 
   
 **EulerAngles** As SCNVector3: The node’s orientation, expressed as pitch, yaw, and roll angles, each in radians. Animatable.  
   
-**Filters* As AppleArray of AppleCIFIlter: An array of Core Image filters to be applied to the rendered contents of the node.  
+**Filters** As AppleArray of AppleCIFilter: An array of Core Image filters to be applied to the rendered contents of the node.  
   
 **Geometry** As AppleSCNGeometry: The geometry attached to the node.  
 A node can have only one geometry attached to it. To combine geometries so they can be controlled or animated together, create a node with no geometry and add other nodes to it.  
