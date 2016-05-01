@@ -10,6 +10,8 @@ _An SCNNode object represents a portion of a scene graph. A node by itself has n
 **Constructor** (Geometry As AppleSCNGeometry): Creates a node object with the specified geometry attached.  
   
 ## Properties 
+**ActionKeys** As AppleArray Of CFStringRef: The list of keys for which the node has attached actions. (read-only)  
+  
 **AudioPlayers** As AppleArray of AppleSCNAudioPlayer: The audio players currently attached to the node. (read-only) _Available in iOS 9.0 and later._  
   
 **Camera** As AppleSCNCamera: The camera attached to the node.  
@@ -29,6 +31,8 @@ To use a camera for displaying a scene, set the the pointOfView property of the 
   
 **Geometry** As AppleSCNGeometry: The geometry attached to the node.  
 A node can have only one geometry attached to it. To combine geometries so they can be controlled or animated together, create a node with no geometry and add other nodes to it.  
+  
+**HasActions** As Boolean: Whether the node is currently executing any actions. (read-only)  
   
 **Hidden** As Boolean: A Boolean value that determines the visibility of the node’s contents. Animatable.  
   
@@ -72,6 +76,8 @@ A node can have only one geometry attached to it. To combine geometries so they 
   
   
 ## Methods
+**Action* (Key As Text) As AppleSCNAction: Returns an action associated with a specific key.  
+  
 **AddAudioPlayer** (Player As AppleSCNAudioPlayer): Adds the specified auto player to the node and begins playback. _Available in iOS 9.0 and later._  
   
 **AddChildNode** (Child As AppleSCNNode): Adds a node to the node’s array of children.  
@@ -111,6 +117,10 @@ If you plan for a portion of your scene’s node hierarchy to remain static (wit
   
 **PresentationNode**() As AppleSCNNode: Returns a node object representing the state of the node as it currently appears onscreen.  
   
+**RemoveAction** (ActionKey As Text): Removes an action associated with a specific key.  
+  
+**RemoveAllActions**(): Ends and removes all actions from the node.  
+  
 **RemoveAllAudioPlayers**(): Removes all audio players attached to the node, stopping playback. _Available in iOS 9.0 and later._  
   
 **RemoveAllParticleSystems**(): Removes any particle systems directly attached to the node.  
@@ -125,4 +135,10 @@ If you plan for a portion of your scene’s node hierarchy to remain static (wit
   
 **RunAction** (Action As AppleSCNAction): Adds an action to the list of actions executed by the node.  
   
+**RunAction** (Action As AppleSCNAction, Block As AppleBlock): Adds an action to the list of actions executed by the node. SceneKit calls the specified block when the action completes. This block takes and returns no values.  
+  
+**RunAction** (Action As AppleSCNAction, Key As Text): Adds an identifiable action to the list of actions executed by the node.  
+  
+**RunAction** (Action As AppleSCNAction, Key As Text, Block As AppleBlock): Adds an identifiable action to the list of actions executed by the node. SceneKit calls the specified block when the action completes.  
+     
 **SetBoundingBox** (Min As SCNVector3, Max as SCNVector3): Gets the minimum and maximum corner points of the object’s bounding box. Returns True if the node has a valid volume.  
