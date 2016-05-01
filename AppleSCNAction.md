@@ -62,6 +62,19 @@ Please note GCD is not really set-up in iOSLib, therefore just a ptr for the que
   
 **Wait** (Duration as Double, _opt._ DurationRange as double): Creates an action that idles for a period of time. Randomizes this delay if you define DurationRange.  
   
+  
+# Properties
+**Duration** As Double: The duration in seconds required to complete the action.  
+  
+**Speed** As Double: A speed factor that modifies how fast an action runs. 2.0 means twice as fast.  
+  
+**TimingMode** As SCNActionTimingMode: The timing mode used to execute an action. See UIView basics for an explanation.  
+  
+## Methods
+**ReversedAction**() As AppleSCNAction: Creates an action that reverses the behavior of the current action if possible.  
+  
+**SetTimingFunctionBlock** (Block As AppleBlock): Gives a way to add a block that SceneKit calls to determine the action’s animation timing. See the TimingFunctionBlockTemplate method for its structure.
+
 
   
 
