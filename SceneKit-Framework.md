@@ -2,7 +2,8 @@ SceneKit is Apple’s 3D engine. It makes programming 3D and physics simulations
 Like with SpriteKit, you will usually not use this class directly but the custom control iOSLibSCNView instead. It receives the view events directly forwarded by the view and offers convenience methods to manipulate the view. As usual, you can addres the view directly via the ID property of iOSLibSCNView, but its internal events will not fire but instead be forwarded to the control.  
   
 ## Classes
-* [AppleSCNView](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNView): The core class of SceneKit, the view for rendering and displaying SceneKit content.   
+* [**AppleSCNView**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNView): The core class of SceneKit, the view for rendering and displaying SceneKit content.   
+* [**AppleSCNNode**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNNode): While the view is the control counterpart, a SCNNode is the core class that builds the node structure everything in SceneKit is attached to.
     
 * [AppleSCNAudioPlayer](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAudioPlayer): An audio player specialized for SceneKit directional sounds that works with AVAudio or its own source.
 * [AppleSCNAudioSource](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAudioSource): A container for sound effect or music files.   
