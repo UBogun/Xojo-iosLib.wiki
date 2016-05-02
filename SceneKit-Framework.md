@@ -14,5 +14,6 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNPhysicsShape](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsShape): The class to define collision boundaries for nodes.
   
 ## Helper Classes
+* [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject): Is a subclass of AppleObject used as an Interface kind superclass to integrate SCNAnimatable protocol methods and properties into several classes.
 * [AppleSCNHitTestingDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestingDictionary): A dictionary subclass for hittests.  
 * [AppleSCNPhysicsShapeOptionDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsShapeOptionDictionary):  A dictionary subclass for AppleSCNPhysicsShape constructors.
