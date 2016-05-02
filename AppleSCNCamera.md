@@ -1,6 +1,6 @@
 **Inherits from [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject)**  
 **Memory leak check: not yet done.**  
-**Status: incomplete, cameraWithMDMLCamera construcor missing. SecureCoding & SCNTechniqueSupport not implemented.**
+**Status: incomplete, cameraWithMDMLCamera constructor missing. SecureCoding & SCNTechniqueSupport not implemented.**
   
 _An SCNCamera object manages camera attributes attached to a node. To display a scene, you must designate a node whose camera property contains a camera object as the point of view._
 
