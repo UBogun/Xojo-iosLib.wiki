@@ -8,6 +8,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNAudioPlayer](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAudioPlayer): An audio player specialized for SceneKit directional sounds that works with AVAudio or its own source.
 * [AppleSCNAudioSource](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAudioSource): A container for sound effect or music files.   
 * [AppleSCNCamera](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNCamera): A camera object that can be attached to nodes.
+* [AppleSCNGeometryElement](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNGeometryElement): A class for defining how vertices are connected to form a geometry.
 * [AppleSCNLight](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNLight): A class responsible for lighting scenes.
 * [AppleSCNMaterial](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterial): A class for managing lighting and shading properties associated with a geometry.
 * [AppleSCNMaterialProperty](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterialProperty): A class for managing the visual properties of a AppleSCNMaterial.
