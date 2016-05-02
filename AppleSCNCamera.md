@@ -2,9 +2,9 @@
 **Memory leak check: not yet done.**  
 **Status: incomplete, cameraWithMDMLCamera construcor missing. SecureCoding & SCNTechniqueSupport not implemented.**
   
-_An SCNCamera object manages camera attributes attached to a node. To display a scene, you must designate a node whose camera property contains a camera object as the point of view.
+_An SCNCamera object manages camera attributes attached to a node. To display a scene, you must designate a node whose camera property contains a camera object as the point of view._
 
-The SCNNode object containing a camera defines a point of view—that is, the position and orientation of the camera. A camera’s direction of view is always along the negative z-axis of the node’s local coordinate system. To point the camera at different parts of your scene, use the position, rotation, or transform property of the node containing it. (Alternatively, to ensure that a camera always points at a particular element of your scene even when that element moves, attach a SCNLookAtConstraint object to the node containing the camera.)._  
+_The SCNNode object containing a camera defines a point of view—that is, the position and orientation of the camera. A camera’s direction of view is always along the negative z-axis of the node’s local coordinate system. To point the camera at different parts of your scene, use the position, rotation, or transform property of the node containing it. (Alternatively, to ensure that a camera always points at a particular element of your scene even when that element moves, attach a SCNLookAtConstraint object to the node containing the camera.)._  
   
 > SCNCamera includes the SCNAnimatable Interface, which means you can use AppleCAAnimations to animate these properties. Convenience methods have not been introduced to this class. Please check out the Animate… methods of the AppleView class to get an idea of how to create own property animations for this class.  
   
