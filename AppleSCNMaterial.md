@@ -84,7 +84,7 @@ RGBZero | SceneKit derives transparency information from the luminance of colors
    
 **Transparent** As AppleSCNMaterialProperty: An object that determines the opacity of each point in a material. (read-only)  
   
-**WritesToDepthBuffer** ASs Boolean: Whether SceneKit produces depth information when rendering the material.  
+**WritesToDepthBuffer** As Boolean: Whether SceneKit produces depth information when rendering the material.  
   
 
   
