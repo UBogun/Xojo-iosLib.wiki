@@ -6,6 +6,7 @@ _An SCNLight object represents a light source. SceneKit provides four types of l
   
 _You set a light’s type using its type property. Depending on a light’s type, its position and direction may affect its behavior—you control the light’s position and direction through the node that the light is attached to. The direction of a light, if applicable to its type, is along the negative z-axis of its node’s local coordinate system._   
    
+> SCNLight includes the [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject) Interface, which means you can use AppleCAAnimations to animate these properties. Convenience methods have not been introduced to this class. Please check the Animate… methods of the AppleView class to get an idea of how to create own property animations for this class. 
   
 ## Constructors
 **Constructor**(): Creates a new light object.  
@@ -66,10 +67,9 @@ Spot | A light source that illuminates a cone-shaped area. The position and orie
  
 **zNear** As Double: The minimum distance between the light and a visible surface for casting shadows. Default 100.0.  
 
-
+**See the methods and property of the [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject) class too!**
 
 
   
 
   
-
