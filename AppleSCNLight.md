@@ -19,6 +19,8 @@ _You set a light’s type using its type property. Depending on a light’s type
   
 **CastsShadow** As Boolean: Whether the light casts shadows.  
   
+**CategoryBitMask** As Uinteger: A mask that defines which categories this light belongs to.  
+  
 **Gobo** As AplleSCNMaterialProperty: An image or other visual content affecting the shape and color of a light’s illuminated area. (read-only)  
   
 **LightColor** As AppleColor: The color of the light. Animatable.  
@@ -70,5 +72,4 @@ Spot | A light source that illuminates a cone-shaped area. The position and orie
   
 
   
-
 
