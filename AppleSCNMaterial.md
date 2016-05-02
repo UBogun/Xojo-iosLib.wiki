@@ -69,7 +69,7 @@ ConstantLighting | Uniform shading that incorporates ambient lighting only.
   
 **SelfIllumination** As AppleSCNMaterialProperty: An object that provides color values to be added to the lighting contribution of the surface. (read-only) _Available in iOS 9.0 and later._  
   
-**Shininess* As Double: The sharpness of specular highlights. Animatable.  
+**Shininess** As Double: The sharpness of specular highlights. Animatable.  
   
 **Specular** As AppleSCNMaterialProperty: An object that manages the material’s specular response to lighting. (read-only)
   
