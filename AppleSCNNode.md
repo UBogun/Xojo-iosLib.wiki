@@ -76,7 +76,7 @@ A node can have only one geometry attached to it. To combine geometries so they 
   
   
 ## Methods
-**Action* (Key As Text) As AppleSCNAction: Returns an action associated with a specific key.  
+**Action** (Key As Text) As AppleSCNAction: Returns an action associated with a specific key.  
   
 **AddAudioPlayer** (Player As AppleSCNAudioPlayer): Adds the specified auto player to the node and begins playback. _Available in iOS 9.0 and later._  
   
