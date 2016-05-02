@@ -6,7 +6,7 @@ _An SCNCamera object manages camera attributes attached to a node. To display a 
 
 _The SCNNode object containing a camera defines a point of view—that is, the position and orientation of the camera. A camera’s direction of view is always along the negative z-axis of the node’s local coordinate system. To point the camera at different parts of your scene, use the position, rotation, or transform property of the node containing it. (Alternatively, to ensure that a camera always points at a particular element of your scene even when that element moves, attach a SCNLookAtConstraint object to the node containing the camera.)._  
   
-> SCNCamera includes the SCNAnimatable Interface, which means you can use AppleCAAnimations to animate these properties. Convenience methods have not been introduced to this class. Please check out the Animate… methods of the AppleView class to get an idea of how to create own property animations for this class.  
+> SCNCamera includes the [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject) Interface, which means you can use AppleCAAnimations to animate these properties. Convenience methods have not been introduced to this class. Please check out the Animate… methods of the AppleView class to get an idea of how to create own property animations for this class.  
   
   
 ## Constructors
@@ -40,3 +40,5 @@ _The SCNNode object containing a camera defines a point of view—that is, the p
 **zFar** As Double: The camera's far depth limit. Animatable.  
   
 **zNear** As Double: The camera's near depth limit. Animatable.
+  
+**See the [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject) for Animation properties and methods too.!**
