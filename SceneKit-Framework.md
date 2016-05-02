@@ -7,6 +7,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNAction](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAction): A class to add actions and animations to nodes.
 * [AppleSCNAudioPlayer](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAudioPlayer): An audio player specialized for SceneKit directional sounds that works with AVAudio or its own source.
 * [AppleSCNAudioSource](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAudioSource): A container for sound effect or music files.   
+* [AppleSCNMaterial](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterial): A class for managing lighting and shading properties associated with a geometry.
 * [AppleSCNMorpher](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMorpher): A class for transitioning nodes between different geometries.  
 * [AppleSCNPhysicsBody](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsBody): A class necessary to add physical force calculations and collision detections to nodes.  
 * [AppleSCNPhysicsShape](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsShape): The class to define collision boundaries for nodes.
