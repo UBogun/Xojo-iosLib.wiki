@@ -78,11 +78,17 @@ A node can have only one geometry attached to it. To combine geometries so they 
 ## Methods
 **Action** (Key As Text) As AppleSCNAction: Returns an action associated with a specific key.  
   
+**AddAnimation** (Animation As AppleCAAnimation, Key As Text): Adds an animation object for the specified key.  
+  
 **AddAudioPlayer** (Player As AppleSCNAudioPlayer): Adds the specified auto player to the node and begins playback. _Available in iOS 9.0 and later._  
   
 **AddChildNode** (Child As AppleSCNNode): Adds a node to the node’s array of children.  
   
 **AddParticleSystem** (ParticleSystem As AppleSCNParticleSystem): Attaches a particle system to the node.  
+  
+**Animation** (Key as Text) As AppleCAAnimation: Returns the animation with the specified key.  
+  
+**AnimationPaused** (Key As Text) As Boolean: Returns a Boolean value indicating whether the animation attached to the object with the specified key is paused.  
   
 **BoundingBox** (Byref Min As SCNVector3, Byref Max as SCNVector3) As Boolean: Gets the minimum and maximum corner points of the object’s bounding box. Returns True if the node has a valid volume.  
   
@@ -115,15 +121,21 @@ If you plan for a portion of your scene’s node hierarchy to remain static (wit
   
 **InsertChildNode** (Child as AppleSCNNode, Index as UInteger): Adds a node to the node’s array of children at a specified index.  
   
+**PauseAnimation** (Key As Text): Pauses the animation attached to the object with the specified key.  
+  
 **PresentationNode**() As AppleSCNNode: Returns a node object representing the state of the node as it currently appears onscreen.  
   
 **RemoveAction** (ActionKey As Text): Removes an action associated with a specific key.  
   
 **RemoveAllActions**(): Ends and removes all actions from the node.  
   
+**RemoveAllAnimations**(): Removes all the animations currently attached to the object.  
+  
 **RemoveAllAudioPlayers**(): Removes all audio players attached to the node, stopping playback. _Available in iOS 9.0 and later._  
   
 **RemoveAllParticleSystems**(): Removes any particle systems directly attached to the node.  
+  
+**RemoveAnimation** (Key As Text, _opt._ FadeOutDuration As Double): Removes the animation attached to the object with the specified key. If you specify a _FadeOutDuration_, smoothly transitioning out of the animation’s effect.  
   
 **RemoveAudioPlayer** (Player As AppleSCNAudioPlayer): Removes the specified audio player from the node, stopping playback. _Available in iOS 9.0 and later._  
   
@@ -132,6 +144,8 @@ If you plan for a portion of your scene’s node hierarchy to remain static (wit
 **RemoveParticleSystem** (ParticleSystem As AppleSCNParticleSystem): Removes a particle system attached to the node.  
   
 **ReplaceChildNode** (OldChild as AppleSCNNode, NewChild as AppleSCNNode): Removes a child from the node’s array of children and inserts another node in its place.
+  
+**ResumeAnimation** (Key As Text): Resumes a previously paused animation attached to the object with the specified key.  
   
 **RunAction** (Action As AppleSCNAction): Adds an action to the list of actions executed by the node.  
   
