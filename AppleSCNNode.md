@@ -4,6 +4,9 @@
   
 _An SCNNode object represents a portion of a scene graph. A node by itself has no visible content when the scene containing it is rendered—it represents only a position in space (and transformation of coordinate spaces) relative to its parent node. To construct a scene, you use a hierarchy of nodes to create its structure, then add lights, cameras, and geometry to nodes to create visible content._  
   
+> SCNMaterialNode includes the SCNAnimatable Interface, which means you can use AppleCAAnimations to animate these properties. Convenience methods have not been introduced to this class. Please check out the Animate… methods of the AppleView class to get an idea of how to create own property animations for this class.  
+  
+  
 ## Constructors
 **Constructor**(): Creates a node object.  
   
@@ -11,6 +14,8 @@ _An SCNNode object represents a portion of a scene graph. A node by itself has n
   
 ## Properties 
 **ActionKeys** As AppleArray Of CFStringRef: The list of keys for which the node has attached actions. (read-only)  
+  
+**AnimationKeys** As AppleArray Of CFStringRef: An array containing the keys of all animations currently attached to the object. (read-only)  
   
 **AudioPlayers** As AppleArray of AppleSCNAudioPlayer: The audio players currently attached to the node. (read-only) _Available in iOS 9.0 and later._  
   
