@@ -10,7 +10,7 @@ _A material property’s contents can be either a color, which provides a unifor
 * An image object, or a path or URL to an image file
 * An array of six images to be used as a cube map
 * A Core Animation layer or layer hierarchy, which itself may contain animated content
-* A Sprite Kit texture providing a static image, or an entire Sprite Kit scene rendering animated 2D content._
+* A Sprite Kit texture providing a static image, or an entire Sprite Kit scene rendering animated 2D content.
   
 > SCNMaterialProperty includes the SCNAnimatable Interface, which means you can use AppleCAAnimations to animate these properties. Convenience methods have not been introduced to this class. Please check out the Animate… methods of the AppleView class to get an idea of how to create own property animations for this class.  
   
