@@ -141,4 +141,4 @@ If you plan for a portion of your scene’s node hierarchy to remain static (wit
   
 **RunAction** (Action As AppleSCNAction, Key As Text, Block As AppleBlock): Adds an identifiable action to the list of actions executed by the node. SceneKit calls the specified block when the action completes.  
      
-**SetBoundingBox** (Min As SCNVector3, Max as SCNVector3): Gets the minimum and maximum corner points of the object’s bounding box. Returns True if the node has a valid volume.  
+**SetBoundingBox** (Min As SCNVector3, Max as SCNVector3): Sets the minimum and maximum corner points of the object’s bounding box.  
