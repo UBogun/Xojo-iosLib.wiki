@@ -10,6 +10,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNCamera](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNCamera): A camera object that can be attached to nodes.
 * [AppleSCNGeometry](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNGeometry):The base class for a 3-dimensional shape.
  * [AppleSCNBox](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNBox): A Geometry subclass for six-sided polyhedrons whose faces are all rectangles. The edges and corners of a box may be square or rounded.
+ * [AppleSCNCapsule](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNCapsule): A geometry subclass that models a right circular cylinder whose ends are capped with hemispheres.
 * [AppleSCNGeometryElement](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNGeometryElement): A class for defining how vertices are connected to form a geometry.
 * [AppleSCNLight](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNLight): A class responsible for lighting scenes.
 * [AppleSCNMaterial](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterial): A class for managing lighting and shading properties associated with a geometry.
