@@ -19,6 +19,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
  * [AppleSCNShape](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNShape): A geometry subclass that models a geometry from a BezierPath, optionally extruding it.
  * [AppleSCNSphere](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNSphere): A geometry subclass that models a sphere / ball.
  * [AppleSCNText](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNText): A geometry subclass that creates an object from text and optionally extrudes it.
+ * [AppleSCNTorus](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNTorus): A geometry subclass that models a ring or donut shaped object.
 * [AppleSCNGeometryElement](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNGeometryElement): A class for defining how vertices are connected to form a geometry.
 * [AppleSCNLight](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNLight): A class responsible for lighting scenes.
 * [AppleSCNMaterial](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterial): A class for managing lighting and shading properties associated with a geometry.
