@@ -20,7 +20,7 @@ _An SCNText object is a geometry that creates its contents from a string of text
   
 **ExtrusionDepth** As Double: The thickness of the extruded string shape along the z-axis. Animatable.    
   
-**Flatness* As Double: A number that determines the accuracy or smoothness of the text geometry. Default 0.6.  
+**Flatness** As Double: A number that determines the accuracy or smoothness of the text geometry. Default 0.6.  
   
 **Font** As AppleFont: The font that SceneKit uses to create geometry from the text.  
   
