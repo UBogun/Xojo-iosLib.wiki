@@ -6,7 +6,7 @@ _An SCNGeometry object represents a three-dimensional shape—a collection of ve
   
 _In most cases, you will want to use one of the subclasses of AppleSCNGeometry like AppleSCNBox or -Floor which make using common geometric forms easy._  
   
-> SCNGeometry includes the [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject) Interface, which means you can use AppleCAAnimations to animate these properties. Convenience methods have not been introduced to this class. Please check out the Animate… methods of the AppleView class to get an idea of how to create own property animations for this class.  
+> SCNGeometry includes the [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject) Interface, which means you can use AppleCAAnimations to animate these properties. Convenience methods have not been introduced to this class. Please check out the Animate… methods of the AppleView class to get an idea of how to create own property animations for this class.**  
   
   
 ## Constructors
