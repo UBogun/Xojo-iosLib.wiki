@@ -2,7 +2,7 @@
 **Memory leak check: not yet done.**  
 **Status: completed**
   
-_An SCNBox is a geometry subclass used for building dices and boxes. The edges and corners of a box may be square or rounded.  
+_An SCNBox is a geometry subclass used for building dices and boxes. The edges and corners of a box may be square or rounded._  
 > **Please see the superclass for more properties and methods** 
   
 ## Constructors
