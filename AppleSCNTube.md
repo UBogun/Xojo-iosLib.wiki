@@ -17,7 +17,7 @@ _An SCNTube geometry models a tube or pipe—a right circular cylinder with a ci
   
 **OuterRadius** As Double: The radius of the tube’s outer circular cross section. Animatable.  
   
-**RadialSegmentCount** As Integer: The number of subdivisions around the circumference of the cylinder. Animatable.  
+**RadialSegmentCount** As Integer: The number of subdivisions around the circumference of the tube. Animatable. 
   
   
 
