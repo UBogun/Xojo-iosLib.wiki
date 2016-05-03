@@ -1,5 +1,5 @@
 SceneKit is Apple’s 3D engine. It makes programming 3D and physics simulations as well as games quite easy. If you have programmed with SpriteKit before, you will find many similarities. Basically, everything depends on the SCNView, a UIView subclass for displaying SceneKit scenes, in iOSLib AppleSCNView. 
-Like with SpriteKit, you will usually not use this class directly but the custom control iOSLibSCNView instead. It receives the view events directly forwarded by the view and offers convenience methods to manipulate the view. As usual, you can addres the view directly via the ID property of iOSLibSCNView, but its internal events will not fire but instead be forwarded to the control.  
+Like with SpriteKit, you will usually not use this class directly but the custom control iOSLibSCNView instead. It receives the view events directly forwarded by the view and offers convenience methods to manipulate the view. As usual, you can address the view directly via the ID property of iOSLibSCNView, but its internal events will not fire but instead be forwarded to the control.  
   
 ## Classes
 * [**AppleSCNView**](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNView): The core class of SceneKit, the view for rendering and displaying SceneKit content.   
