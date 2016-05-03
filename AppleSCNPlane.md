@@ -15,7 +15,7 @@ _An SCNPlane geometry models a rectangular, one-sided plane of specified width a
   
 **Height** As Double: The extent of the plane along its vertical axis. Animatable.  
   
-**HeightSegmentCount** As Integer: TThe number of subdivisions in the plane’s surface along its vertical axis. Animatable.    
+**HeightSegmentCount** As Integer: The number of subdivisions in the plane’s surface along its vertical axis. Animatable.    
   
 **Width** As Double: The extent of the plane along its horizontal axis. Animatable.  
   
