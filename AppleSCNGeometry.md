@@ -1,6 +1,6 @@
 **Inherits from [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject)**  
 **Memory leak check: not yet done.**  
-**Status: incomplete, cameraWithMDMLCamera constructor missing. SecureCoding & SCNTechniqueSupport not implemented.**
+**Status: incomplete, geometryWithMDLMesh constructor missing, Shadable protocol missing**
   
 _An SCNGeometry object represents a three-dimensional shape—a collection of vertices, normals and texture coordinates that define a surface, also known as a model or mesh. In SceneKit, geometries attached to SCNNode objects form the visible elements of a scene, and SCNMaterial objects attached to a geometry determine its appearance._  
   
