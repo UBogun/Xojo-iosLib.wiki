@@ -53,4 +53,4 @@ _In most cases, you will want to use one of the subclasses of AppleSCNGeometry l
 **SetBoundingBox** (min as SCNVector3, max as SCNVector3): Sets a custom bounding box for the object.  
     
   
-** See the [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject) class for more properties and methods of this class.
+**See the [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject) class for more properties and methods of this class.
