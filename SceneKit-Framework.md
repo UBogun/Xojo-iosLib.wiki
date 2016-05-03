@@ -13,6 +13,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
  * [AppleSCNCapsule](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNCapsule): A geometry subclass that models a right circular cylinder whose ends are capped with hemispheres.
  * [AppleSCNCone](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNCone): A geometry subclass that models a right circular cone or frustum.
  * [AppleSCNCylinder](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNCylinder): A geometry subclass that models a right circular cylinder.
+ * [AppleSCNFloor](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNFloor): A geometry sublass for creating an endless floor geometry.
 * [AppleSCNGeometryElement](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNGeometryElement): A class for defining how vertices are connected to form a geometry.
 * [AppleSCNLight](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNLight): A class responsible for lighting scenes.
 * [AppleSCNMaterial](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterial): A class for managing lighting and shading properties associated with a geometry.
