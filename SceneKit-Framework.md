@@ -28,6 +28,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNMorpher](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMorpher): A class for transitioning nodes between different geometries.  
 * [AppleSCNPhysicsBehavior](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsBehavior): A class for defining the results of phyiscs simulations, like joints working together or a rolling wheel. This class is only a frame for its subclasses and has no properties nor methods.
 * [AppleSCNPhysicsBody](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsBody): A class necessary to add physical force calculations and collision detections to nodes.  
+* [AppleSCNPhysicsContact](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsContact): An event object SceneKit creates to describe collisions between node’s PhysicsBodies.
 * [AppleSCNPhysicsShape](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsShape): The class to define collision boundaries for nodes.
   
 ## Helper Classes
