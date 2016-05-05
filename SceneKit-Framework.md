@@ -34,4 +34,5 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 ## Helper Classes
 * [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject): Is a subclass of AppleObject used as an Interface kind superclass to integrate SCNAnimatable protocol methods and properties into several classes.
 * [AppleSCNHitTestingDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestingDictionary): A dictionary subclass for hittests.  
+* [AppleSCNPhysicsWorldContactTestOptionsDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsWorldContactTestOptionsDictionary): A dictionary subclass for contact tests on the AppleCSNPhysicsWorld object.
 * [AppleSCNPhysicsShapeOptionDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsShapeOptionDictionary):  A dictionary subclass for AppleSCNPhysicsShape constructors.
