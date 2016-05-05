@@ -30,6 +30,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNPhysicsBody](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsBody): A class necessary to add physical force calculations and collision detections to nodes.  
 * [AppleSCNPhysicsContact](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsContact): An event object SceneKit creates to describe collisions between node’s PhysicsBodies.
 * [AppleSCNPhysicsShape](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsShape): The class to define collision boundaries for nodes.
+* [AppleSCNPhysicsWorld](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsWorld): The objects that simulates physical forces and checks for collisions in a scene.  
   
 ## Helper Classes
 * [AppleSCNAnimatableObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAnimatableObject): Is a subclass of AppleObject used as an Interface kind superclass to integrate SCNAnimatable protocol methods and properties into several classes.
