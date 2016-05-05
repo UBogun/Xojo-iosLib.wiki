@@ -1,6 +1,6 @@
 **Inherits from [AppleObject](https://github.com/UBogun/Xojo-iosLib/wiki/AppleObject)**  
 **Memory leak check: not yet done.**  
-**Status: complete.**
+**Status: incomplete, sceneWithMDLAsset constructor missing.**
   
 _An SCNScene object represents a three-dimensional scene. A scene contains a hierarchy of nodes with attached geometries, lights, and cameras—referred to as a scene graph. To render a scene for display, see the AppleSCNView class. The SCNScene class also provides an interface for reading and writing scene files._  
   
