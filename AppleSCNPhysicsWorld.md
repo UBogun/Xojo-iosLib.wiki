@@ -4,6 +4,7 @@
   
 _An SCNPhysicsWorld object simulates collisions and other physical properties in a scene._
 > **You do not create SCNPhysicsWorld objects directly; instead, read the physicsWorld property of an SCNScene object.**  
+  
 Use physics world object to perform the following tasks:  
 * Manage global properties of the simulation, such as its speed and constant gravity. (For more precise control of gravity and similar effects, see the SCNPhysicsField class.)
 * Register behaviors that modify interactions between the scene’s physics bodies, such as joints and vehicles. For more details, see SCNPhysicsBehavior Class Reference.
