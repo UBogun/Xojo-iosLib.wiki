@@ -38,3 +38,4 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNHitTestingDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestingDictionary): A dictionary subclass for hittests.  
 * [AppleSCNPhysicsWorldContactTestOptionsDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsWorldContactTestOptionsDictionary): A dictionary subclass for contact tests on the AppleCSNPhysicsWorld object.
 * [AppleSCNPhysicsShapeOptionDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsShapeOptionDictionary):  A dictionary subclass for AppleSCNPhysicsShape constructors.
+* [AppleSCNViewInitializationDictionary](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNViewInitializationDictionary): A dictionary for the constructor of AppleSCNView objects.
