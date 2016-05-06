@@ -15,7 +15,7 @@ _An SCNBillboardConstraint object automatically adjusts a node’s orientation s
 **FreeAxes** As AppleSCNBillboardAxis: An option that specifies which degrees of freedom the constraint affects.
 
 ### AppleSCNBillboardAxis
-is a helper class that wraps around an UInteger value, the real property behind FreeAxes. Use it for easier manipulation of the axes:
+is a helper class that wraps around an UInteger value, the real property behind FreeAxes. Use it for easier manipulation of the axes:  
 **XAxis** As Boolean: Align an affected node such that its x-axis is always parallel to that of the view, leaving it free to rotate otherwise.  
   
 **YAxis** As Boolean: Align an affected node such that its y-axis is always parallel to that of the view, leaving it free to rotate otherwise.  
