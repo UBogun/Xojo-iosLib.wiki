@@ -12,6 +12,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
  * [AppleSCNBillboardConstraint](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNBillboardConstraint): Automatically adjusts a node’s orientation so that it always points toward the pointOfView node currently being used to render the scene. 
  * [AppleSCNLookAtConstraint](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNLookAtConstraint): A constraint to align a node’s orientation always to another node.
  * [AppleSCNIKConstraint](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNIKConstraint): A constraint for applying inverse kinematics to nodes connected as joints.
+ * [AppleSCNTransformConstraint](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNTransformConstraint): A constraint class for custom constraints.
 * [AppleSCNGeometry](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNGeometry):The base class for a 3-dimensional shape.
  * [AppleSCNBox](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNBox): A Geometry subclass for six-sided polyhedrons whose faces are all rectangles. The edges and corners of a box may be square or rounded.
  * [AppleSCNCapsule](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNCapsule): A geometry subclass that models a right circular cylinder whose ends are capped with hemispheres.
