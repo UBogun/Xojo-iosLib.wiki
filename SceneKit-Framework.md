@@ -9,6 +9,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNAudioSource](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNAudioSource): A container for sound effect or music files.   
 * [AppleSCNCamera](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNCamera): A camera object that can be attached to nodes.
 * [AppleSCNConstraint](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNConstraint): Like a layoutconstraint, a SCNconstraint makes auto-positioning (and rotating) of nodes possible. Abstract superclass, only usable by one of its subclasses:
+ * [AppleSCNBillboardConstraint](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNBillboardConstraint): Automatically adjusts a node’s orientation so that it always points toward the pointOfView node currently being used to render the scene. 
  * [AppleSCNLookAtConstraint](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNLookAtConstraint): A constraint to align a node’s orientation always to another node.
 * [AppleSCNGeometry](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNGeometry):The base class for a 3-dimensional shape.
  * [AppleSCNBox](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNBox): A Geometry subclass for six-sided polyhedrons whose faces are all rectangles. The edges and corners of a box may be square or rounded.
