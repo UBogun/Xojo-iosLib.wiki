@@ -7,6 +7,6 @@ _An SCNTransformConstraint object runs a block that you specify to compute a new
 > See the superclass for additional features of constraints
   
 ##Constructor
-**Constructor** (EvaluteInWorldSpace As Boolean, Block As AppleBlock): Creates a new transform constraint. If EvaluteInWorldSpace is False, evaluets the sonstraint relatic to the local coordinate space of each constrained node. If true, evaluates in the scene's world coordinates.  
+**Constructor** (EvaluteInWorldSpace As Boolean, Block As AppleBlock): Creates a new transform constraint. If EvaluteInWorldSpace is False, evaluates the constraint relative to the local coordinate space of each constrained node. If true, evaluates in the scene's world coordinates.  
   
 > See the private TransformBlockTemplate method for the block structure.
