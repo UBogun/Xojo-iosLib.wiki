@@ -19,8 +19,8 @@ For easier access, you will usually want to use the **iOSLibSCNView** custom con
 For easier handling, the custom control **iOSLibSCNView** is available.     
   
 ## Constructor
-**Constructor** (Frame As FoundationFramework.NSRect): Creates a new SCNView object.  
-_Options for selecting an engine, availabe from iOS 9.0 onwards, are not yet implemented_  
+**Constructor** (Frame As FoundationFramework.NSRect, dict as AppleSCNViewInitializationOptionDictionary = nil): Creates a new SCNView object.  
+> **Only pass an Initialization dictionary on a device running iOS 9.0 or later!**  
   
 ## Properties
 **AbortObjectPreparation** As Boolean: A helper property for use in conjunction with the PrepareObject method. Set to true if you want to cancel preparations. Don’t forget to set to False again or following preparations will be cancelled too. Works in conjunction with the standard PreparationCancelBlock.   
