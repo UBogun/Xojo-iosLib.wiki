@@ -31,6 +31,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
 * [AppleSCNMaterial](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterial): A class for managing lighting and shading properties associated with a geometry.
 * [AppleSCNMaterialProperty](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterialProperty): A class for managing the visual properties of a AppleSCNMaterial.
 * [AppleSCNMorpher](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMorpher): A class for transitioning nodes between different geometries.  
+* [AppleSCNParticlePropertyController](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNParticlePropertyController): A class for modifying Particles created by a ParticleSystem with CAAnimations.
 * [AppleSCNPhysicsBehavior](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsBehavior): A class for defining the results of phyiscs simulations, like joints working together or a rolling wheel. This class is only a frame for its subclasses and has no properties nor methods.
 * [AppleSCNPhysicsBody](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsBody): A class necessary to add physical force calculations and collision detections to nodes.  
 * [AppleSCNPhysicsContact](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNPhysicsContact): An event object SceneKit creates to describe collisions between node’s PhysicsBodies.
