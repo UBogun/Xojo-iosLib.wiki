@@ -19,17 +19,17 @@ _An SCNParticleSystem object automatically creates, animates, and renders a syst
 **AffectedByPhsicsField** As Boolean: Whether physics fields in the scene affect the motion of particles. Default False.  
   
 **BirthDirection** As SCNParticleBirthDirection: The possible initial directions for newly spawned particles, relative to the emitter shape. Default is ConstantDirection.  
-  
+   
 SCNParticleBirthDirection | Definition
--- | ----
+------- | ----
 Constant | The emitting direction is the same for all particles. When using this mode, the emittingDirection property determines the base direction for all particles, and the spreadingAngle property adds random variation to this direction.
 SurfaceNormal | The emitting direction for each particle is along the surface normal vector at the point where the particle is emitted. The particle system creates new particles at points in space defined by the emitterShape geometry. When a new particle is emitted, the geometry’s surface normal vector at the point nearest the particle determines the particle’s initial direction. (Note that the birthLocation property defines where particles may be created relative to the emitterShape geometry.) This value has no effect if the emitterShape property value is nil.
 RandomDirection | SceneKit randomizes the emitting direction for each particle.  
   
 **BirthLocationn** As SCNParticleBirthLocation: The possible locations for newly spawned particles, relative to the emitter shape. Default is surface.  
-  
+   
 SCNParticleBirthLocation | Definition
--- | ----
+---- | ----
 Surface | New particles can be created at any location on the surface of the emitter shape.
 Volume | New particles can be created at any location within the volume of the emitter shape. This value applies only when the emitterShape property specifies one of SceneKit’s built-in basic geometries (SCNPlane, SCNBox, SCNSphere, SCNPyramid, SCNCone, SCNCylinder, SCNCapsule, SCNTube, and SCNTorus).
 Vertex | New particles can be created at only at the locations of the vertices in the emitter shape.
