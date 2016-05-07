@@ -50,3 +50,31 @@ Multiply | The source color is multiplied by the destination color.
 Screen | The source color is added to the destination color times the inverted source color.
 Alpha | The source and destination colors are blended by multiplying the source alpha value.
 Replace | The source color replaces the destination color.
+  
+**ColliderNodes** As AppleArray Of AppleSCNNode: The nodes whose geometry the system’s particles can collide with.  
+  
+**DampingFactor** As Double: A factor that slows particles relative to their velocity. Animatable.  
+A value of 0.0 (the default) specifies no slowing—that is, each particle maintains a constant speed (unless affected by gravity, acceleration, physics fields, or other influences). A value of 1.0 prevents particles from moving.   
+  
+**EmissionDuration** As Double: The duration, in seconds, over which the system spawns new particles. Animatable. Default 1.0.    
+  
+**EmissionDurationVariation** As Double: The range, in seconds, of randomized emission duration values. Animatable.  
+  
+**EmitterShape** As AppleSCNGeometry: The shape of the region of space where the system spawns new particles. Default NIL –  a single point.  
+  
+**EmittingDirection** As AppleSCNVector3: The initial direction for newly spawned particles. Animatable. Default {0.0, 0.0, 1.0} – spawning in positive z direction.  
+  
+**FresnelExponent** As Double: The reflectivity exponent SceneKit uses when rendering the particle’s image as a cube map. Animatable.  
+  
+**IdleDuration** As Double: The duration, in seconds, of periods when the system emits no particles. Animatable. Default 0.0.  
+  
+**IdleDurationVariation** As Double: The range, in seconds, of randomized idle duration values. Animatable.  
+  
+**ImageSequenceAnimationMode** As SCNParticleImageSequenceAnimationMode: The animation mode for particle image animation.  
+  
+SCNParticleImageSequenceAnimationMode | Definition
+---- | ----
+Repeat | The animation loops after displaying all of its images.
+Clamp | The animation stops after displaying all of its images. After animation ends, the particle continues to display the last image of the sequence. (Or the first, if the animation is playing in reverse.)
+AutoReverse | After the animation displays all of its images, it plays again in reverse order.
+  
