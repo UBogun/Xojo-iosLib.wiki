@@ -78,3 +78,34 @@ Repeat | The animation loops after displaying all of its images.
 Clamp | The animation stops after displaying all of its images. After animation ends, the particle continues to display the last image of the sequence. (Or the first, if the animation is playing in reverse.)
 AutoReverse | After the animation displays all of its images, it plays again in reverse order.
   
+**ImageSequenceColumnCount** As Uinteger: The number of columns for treating the particle image as a grid of animation frames.  
+  
+**ImageSequenceFrameRate** As Double: The rate, in frames per second, of particle image animation. Animatable. Default 0.0.  
+  
+**ImageSequenceFrameRateVariation** As Double: The rate, in frames per second, of particle image animation. Animatable.  
+  
+**ImageSequenceInitialFrame** As Double: The index of the first frame in a particle image animation. Animatable. Fractional values produce tween images. Default 0.0, top left image.  
+  
+**ImageSequenceInitialFrameVariation** As Double: The range of randomized initial frames for particle image animation. Animatable.  
+  
+**ImageSequenceRowCount** As UInteger: The number of rows for treating the particle image as a grid of animation frames.  
+  
+**LightingEnabled** As Boolean: Whether SceneKit applies lighting to particle images when rendering.  
+  
+**Local** As Boolean: Whether the particle simulation runs in the local coordinate space of the node containing it. Default False.  
+  
+**Loops** As Boolean: Whether the system repeats its emission and idle periods. Default True.  
+  
+**Orientationmode** As SCNParticleOrientationMode: The mode defining whether and how particles may rotate. Default ScreenAligned.  
+  
+SCNParticleOrientationMode | Definition
+---- | ----
+ScreenAligned | Each particle’s orientation is always fixed with respect to the point of view camera. Use this mode for simple particle images whose individual appearance has no relation to scene space, such as spheres, circles, and “sparkle” artwork.
+ViewAligned | Each particle always faces the point of view camera (but may rotate about an axis parallel to the view direction). Use this mode for particle images whose individual appearance depends on a location and orientation in scene space, such as “impostor” images representing trees or clouds in a scene. 
+Free | Particle orientations are not restricted; they may rotate freely in all axes. When using this mode, you can modify the rotation axis of each particle with the SCNParticlePropertyRotationAxis key. 
+YAligned | The y-axis direction of each particle is always fixed with respect to the point of view camera. Use this mode to allow each particle to rotate freely about its y-axis (as determined by the particleAngle and particleAngularVelocity properties or the SCNParticlePropertyAngle key), but prevent it from rotating around any other axis.
+  
+
+
+  
+
