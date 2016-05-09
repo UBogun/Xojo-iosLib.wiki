@@ -183,7 +183,31 @@ YoungestFirst | Particles emitted more recently are rendered before particles em
 **WarmupDuration** As Double: The duration, in seconds, for which particles are spawned before the system is first rendered. Animatable. Default 0.0.  
   
 
+## Methods
+**AddModifiers** (Properties As AppleArray, Stage As SCNParticleModifierStage, Block As AppleBlock): Adds a block that modifies particle properties, to be executed each time SceneKit renders a frame. See the SCNParticleModifierBlockTemplate private method of this class for the block structure.  
   
+SCNParticleModifierStage | Definition
+------ | -------
+PreDynamics | The stage before SceneKit simulates the motion of particles. Insert a modifier block at this stage to alter the inputs to the dynamics simulation. For example, if you modify the velocities of particles during this stage, SceneKit computes new positions for each particle based on its modified velocity.
+PostDynamics | The stage after SceneKit simulates the motion of particles. Insert a modifier block at this stage to alter the output of the dynamics simulation. For example, if you modify the positions of particles during this stage, the modified positions override those determined by SceneKit’s simulation.
+PreCollision | The stage before SceneKit simulates the results of collisions between particles and scene geometry. Insert a modifier block at this stage to alter the inputs to collision resolution. For example, if you modify the bounce factors of particles during this stage, SceneKit uses the modified factors to compute the bounce velocity of each particle.
+PostCollision | The stage after SceneKit simulates the results of collisions between particles and scene geometry. Insert a modifier block at this stage to alter the output of collision resolution. For example, if you modify the velocities of particles during this stage, the modified velocities override the bounce velocity determined by SceneKit’s simulation.
+  
+**AddParticleEvent** (ParticleEvent As SCNParticleEvent, Properties as AppleArray, Block As AppleBlock): Adds a block that modifies particle properties, to be executed at a specified event in the lifetimes of particles in the system.  
+See the SCNParticleEventBlockTemplate private method of this class for the block structure.  
+  
+SCNParticleEvent | Definition
+----- | ---------
+Birth | Occurs when new particles spawn. Use a handler for this event to override the initial properties of each particle.
+Death | Occurs when particles reach the end of their life span. SceneKit calls your event handler block immediately before removing dead particles from the scene.
+Collision | Occurs when particles collide with scene geometry. SceneKit calls your event handler block immediately after resolving the collision.
+  
+**RemoveAllModifiers**(): Removes all particle modifier blocks associated with the particle system.  
+  
+**RemoveModifiers** (Stage As SCNModifierStage): Removes particle modifier blocks for the specified stage of the particle simulation.  
+  
+**Reset**(): Returns the particle system to its initial state.
+
  
 
 
