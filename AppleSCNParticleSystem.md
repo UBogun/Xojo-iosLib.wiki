@@ -105,7 +105,93 @@ ViewAligned | Each particle always faces the point of view camera (but may rotat
 Free | Particle orientations are not restricted; they may rotate freely in all axes. When using this mode, you can modify the rotation axis of each particle with the SCNParticlePropertyRotationAxis key. 
 YAligned | The y-axis direction of each particle is always fixed with respect to the point of view camera. Use this mode to allow each particle to rotate freely about its y-axis (as determined by the particleAngle and particleAngularVelocity properties or the SCNParticlePropertyAngle key), but prevent it from rotating around any other axis.
   
+**ParticleAngle** As Double: The rotation angle, in degrees, of newly spawned particles. Animatable.  
+  
+**ParticleAngleVariation** As Double: The range, in degrees, of randomized initial particle angles. Animatable.  
+  
+**ParticleAngularVelocity** As Double: The initial spin rate, in degrees per second, of newly spawned particles. Animatable.   
+  
+**ParticleAngularVelocityVariation** As Double: The range, in degrees per second, of randomized initial angular velocities for particles. Animatable.  
+  
+**ParticleBounce** As Double: The restitution coefficient of each particle in the system. Animatable.  
+A value of 1.0 specifies that a particle loses no energy in a collision (for example, a particle that falls from a certain height onto a flat surface bounces back to the same height). Larger values specify energy gained, and smaller values specify a loss of energy. A value of 0.0 prevents particles from bouncing. You can randomize the bounce factors of particles in the system with the particleBounceVariation property. Default 0.7.  
+  
+**ParticleBounceVariation** As Double: The restitution coefficient of each particle in the system. Animatable.  
+  
+**ParticleCharge** As Double: The electric charge, in coulombs, of each particle in the system. Animatable.  
+  
+**ParticleChargeVariation** As Double: **ParticleCharge** As Double: The electric charge, in coulombs, of each particle in the system. Animatable.   
+  
+**ParticleColor** As AppleColor: The color of newly spawned particles. Animatable.  
+  
+**ParticleColorVariation** As SCNVector4: The ranges of randomized particle color components. Animatable. Values are hue, saturation, brightness and alpha (in this order).  
+  
+**ParticleDiesOnCollision** As Boolean: Whether particles are removed from the scene upon colliding with another object.  
+  
+**ParticleFriction** As Double: The friction coefficient of each particle in the system. Animatable.  
+  
+**ParticleFriction** As Double: The friction coefficient of each particle in the system. Animatable.   
+The default of 1.0 allows a particle to slide freely, and a value of 0.0 prevents a particle from sliding.  
+  
+**ParticleFrictionVariation** As Double: The range of randomized friction coefficients for particles. Animatable.  
+  
+**ParticleImage** As AppleObject: The texture image SceneKit uses to render each particle.  
+The particleColor property colorizes the image before rendering. You may specify an  AppleImage, or a Text or AppleURLURL instance containing the path or URL to an image file. If the value is nil (the default), SceneKit renders each particle as a small white square (colorized by the particleColor property).  
+To specify a sequence of frames for animating each particle, arrange the frames as a grid in a single image, then use the properties listed in Animating Particle Images to identify frames in the grid and set the speed and style of the animation.  
+  
+**ParticleLifeSpan** As Double: The duration, in seconds, for which each particle is rendered before being removed from the scene. Animatable. Default 1.0.  
+  
+**ParticleLifeSpanVariation** As Double: The range, in seconds, of randomized particle life spans. Animatable.  
+  
+**ParticleMass** As Double: The mass, in kilograms, of each particle in the system. Animatable. Default 1.0.  
+  
+**ParticleMassVariation** As Double: The range, in kilograms, of randomized particle masses. Animatable.  
+  
+**ParticleSize** As Double: The rendered size, in units of the scene’s world coordinate space, of the particle image. Animatable.  Default 1.0.  
+  
+**ParticleSizeVariation** As Double: The rendered size, in units of the scene’s world coordinate space, of the particle image. Animatable.  
+  
+**ParticleVelocity** As Double: The initial speed, in units per second, for newly spawned particles. Animatable. Default 0.0.  
+  
+**ParticleVelocityVariation** As Double: The initial speed, in units per second, for newly spawned particles. Animatable.  
+  
+**PropertyControllers** As AppleDictionary: A dictionary that optionally associates particle properties with objects that animate a property’s value for each particle.   
+Each key in this dictionary is one of the constants available as shared text properties of this class, and the value for each key is a SCNParticlePropertyController object responsible for varying that property over time.   
+  
+**SortingMode** As SCNSortingMode: The mode defining the order in which SceneKit renders the system’s particles.  
+  
+SCNSortingMode | Definition
+------ | -------
+None | Particles are not sorted; they may be rendered in any order.
+ProjectedDepth | Particles farther from the point of view (as measured using projected depth) are rendered before closer particles.
+Distance | Particles farther from the point of view (as measured using distance from the camera in scene space) are rendered before closer particles.
+OldestFirst | Particles emitted earlier are rendered before particles emitted more recently.
+YoungestFirst | Particles emitted more recently are rendered before particles emitted earlier.
+  
+**SpeedFactor** As Double: A multiplier for the speed at which SceneKit runs the particle simulation. Animatable.  
+  
+**SpreadingAngle** As Double: The range, in degrees, of randomized initial particle directions. Animatable. Default 0.0. Has no effect if _BirthDirection_ is SCNParticleBirthDirection.Random.  
+  
+**StretchFactor** As Double: A multiplier for stretching particle images along their direction of motion. Animatable.  
+  
+**SystemSpawnedOnCollision** As AppleSCNParticleSystem: Another particle system to be added to the scene when a particle collides with scene geometry.  
+  
+**SystemSpawnedOnDying** As AppleSCNParticleSystem: Another particle system to be added to the scene when a particle dies.  
+  
+**SystemSpawnedOnLyvingg** As AppleSCNParticleSystem: Another particle system to be added to the scene for each living particle in the system.    
+  
+**WarmupDuration** As Double: The duration, in seconds, for which particles are spawned before the system is first rendered. Animatable. Default 0.0.  
+  
+
+  
+ 
+
 
 
   
 
+
+
+
+
+  
