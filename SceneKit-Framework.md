@@ -27,6 +27,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
  * [AppleSCNTorus](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNTorus): A geometry subclass that models a ring or donut shaped object.
  * [AppleSCNTube](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNTube): A geometry subclass that models a tube or pipe.
 * [AppleSCNGeometryElement](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNGeometryElement): A class for defining how vertices are connected to form a geometry.
+* [i/AppleSCNHitTestResult](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestResult): The result returned from a HitTest method.
 * [AppleSCNLight](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNLight): A class responsible for lighting scenes.
 * [AppleSCNMaterial](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterial): A class for managing lighting and shading properties associated with a geometry.
 * [AppleSCNMaterialProperty](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterialProperty): A class for managing the visual properties of a AppleSCNMaterial.
