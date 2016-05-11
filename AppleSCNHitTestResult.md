@@ -2,7 +2,7 @@
 **Memory leak check: not yet done.**  
 **Status: completed.**
   
-_Hit-testing is the process of finding elements of a scene located at a specified point, or along a specified line segment (or ray). An SCNHitTestResult object provides details about one result from a hit-test search. There are three ways to perform a hit-test search. Use the hitTest:options: method of an SCNView object (or other scene renderer), the hitTestWithSegmentFromPoint:toPoint:options: method of a node, or the rayTestWithSegmentFromPoint:toPoint:options: method of your scene’s physics world. Each of these tests returns a HitTestResult for each geometry that is touched._  
+_Hit-testing is the process of finding elements of a scene located at a specified point, or along a specified line segment (or ray). An SCNHitTestResult object provides details about one result from a hit-test search. There are three ways to perform a hit-test search. Use the hitTest method of an AppleSCNView object, the hitTest method of a node, or the rayTest method of your scene’s physics world. Each of these tests returns a HitTestResult for each geometry that is touched._  
   
 
   
