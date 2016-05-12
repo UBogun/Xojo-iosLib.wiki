@@ -29,6 +29,7 @@ Like with SpriteKit, you will usually not use this class directly but the custom
  * [AppleSCNTube](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNTube): A geometry subclass that models a tube or pipe.
 * [AppleSCNGeometryElement](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNGeometryElement): A class for defining how vertices are connected to form a geometry.
 * [AppleSCNHitTestResult](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNHitTestResult): The result returned from a HitTest method.
+* [AppleSCNLevelOfDetail](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNLevelOfDetail): A LevelOfDetail object allows you to use lower resoluted geometries for different camera distances.
 * [AppleSCNLight](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNLight): A class responsible for lighting scenes.
 * [AppleSCNMaterial](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterial): A class for managing lighting and shading properties associated with a geometry.
 * [AppleSCNMaterialProperty](https://github.com/UBogun/Xojo-iosLib/wiki/AppleSCNMaterialProperty): A class for managing the visual properties of a AppleSCNMaterial.
